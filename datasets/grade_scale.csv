@@ -1,0 +1,7 @@
+MinScore,Grade,GPA,Remark
+0,F,0.0,Fail
+50,D,1.0,Pass
+60,C,2.0,Satisfactory
+70,B,3.0,Good
+80,A,3.7,Very Good
+90,A+,4.0,Excellent

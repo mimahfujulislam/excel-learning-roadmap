@@ -1,0 +1,37 @@
+Department,Category,AnnualBudget
+Sales,Travel,23000
+Sales,Software,8000
+Sales,Office Supplies,6000
+Sales,Utilities,6000
+Sales,Marketing,42500
+Sales,Training,23000
+Marketing,Travel,29500
+Marketing,Software,13000
+Marketing,Office Supplies,5500
+Marketing,Utilities,7500
+Marketing,Marketing,58500
+Marketing,Training,16000
+Finance,Travel,65000
+Finance,Software,10500
+Finance,Office Supplies,5500
+Finance,Utilities,2500
+Finance,Marketing,62000
+Finance,Training,8000
+HR,Travel,21500
+HR,Software,15500
+HR,Office Supplies,6500
+HR,Utilities,8500
+HR,Marketing,55000
+HR,Training,13000
+IT,Travel,37000
+IT,Software,18000
+IT,Office Supplies,7000
+IT,Utilities,6000
+IT,Marketing,60500
+IT,Training,12000
+Operations,Travel,32000
+Operations,Software,18500
+Operations,Office Supplies,4500
+Operations,Utilities,10500
+Operations,Marketing,34000
+Operations,Training,8500

@@ -1,0 +1,40 @@
+ProductID,ProductName,Category,SubCategory,UnitPrice,UnitCost,Supplier,LaunchDate
+P001,ProBook 14 Laptop,Electronics,Laptops,1179.99,801.41,Allied Distributors,2021-12-21
+P002,UltraSlim 13 Laptop,Electronics,Laptops,1154.99,721.0,Allied Distributors,2024-03-12
+P003,Workstation 16 Laptop,Electronics,Laptops,869.99,545.08,TechSource Inc,2021-03-30
+P004,24in Full HD Monitor,Electronics,Monitors,209.99,124.38,Allied Distributors,2021-07-23
+P005,27in 4K Monitor,Electronics,Monitors,354.99,238.73,NextGen Supply,2023-11-11
+P006,34in Curved Monitor,Electronics,Monitors,184.99,135.06,Global Office Co,2021-02-24
+P007,Tab Lite 10,Electronics,Tablets,699.99,522.36,Allied Distributors,2023-08-01
+P008,Tab Pro 12,Electronics,Tablets,459.99,336.91,NextGen Supply,2021-08-15
+P009,LaserJet Mono Printer,Electronics,Printers,284.99,168.61,Global Office Co,2024-05-25
+P010,InkJet Color Printer,Electronics,Printers,129.99,91.89,NextGen Supply,2023-01-24
+P011,Wireless Mouse,Accessories,Input Devices,24.99,16.67,Prime Furnishings,2023-06-26
+P012,Ergonomic Mouse,Accessories,Input Devices,99.99,66.54,Prime Furnishings,2023-12-17
+P013,Mechanical Keyboard,Accessories,Input Devices,64.99,46.13,Allied Distributors,2023-03-29
+P014,Wireless Keyboard Combo,Accessories,Input Devices,89.99,63.12,NextGen Supply,2023-06-03
+P015,Noise-Cancelling Headset,Accessories,Audio,179.99,120.14,Prime Furnishings,2024-06-06
+P016,USB Speakerphone,Accessories,Audio,224.99,139.24,NextGen Supply,2023-12-24
+P017,Bluetooth Earbuds,Accessories,Audio,169.99,98.97,Prime Furnishings,2022-11-10
+P018,USB-C Hub 7-in-1,Accessories,Cables & Hubs,29.99,16.95,Global Office Co,2024-09-27
+P019,HDMI Cable 2m,Accessories,Cables & Hubs,64.99,42.84,NextGen Supply,2024-07-31
+P020,Laptop Charger 65W,Accessories,Cables & Hubs,69.99,38.5,NextGen Supply,2024-01-28
+P021,Ergonomic Office Chair,Furniture,Chairs,449.99,296.01,NextGen Supply,2021-11-11
+P022,Mesh Task Chair,Furniture,Chairs,329.99,206.82,Prime Furnishings,2023-11-19
+P023,Executive Leather Chair,Furniture,Chairs,234.99,156.88,NextGen Supply,2024-03-20
+P024,Standing Desk Electric,Furniture,Desks,409.99,228.21,Global Office Co,2022-02-24
+P025,Compact Writing Desk,Furniture,Desks,299.99,202.92,NextGen Supply,2021-11-06
+P026,L-Shaped Corner Desk,Furniture,Desks,324.99,179.48,NextGen Supply,2023-06-08
+P027,3-Drawer Filing Cabinet,Furniture,Storage,124.99,72.3,Global Office Co,2024-10-25
+P028,Bookshelf 5-Tier,Furniture,Storage,129.99,79.69,Global Office Co,2024-07-11
+P029,Mobile Pedestal,Furniture,Storage,144.99,90.28,Allied Distributors,2022-04-15
+P030,A4 Copy Paper (5 Reams),Office Supplies,Paper,29.59,18.94,Global Office Co,2021-06-08
+P031,Sticky Notes Pack,Office Supplies,Paper,42.29,24.56,Allied Distributors,2022-10-08
+P032,Spiral Notebook 5-Pack,Office Supplies,Paper,37.19,26.41,NextGen Supply,2024-02-16
+P033,Gel Pens 12-Pack,Office Supplies,Writing,8.89,6.47,Prime Furnishings,2023-11-24
+P034,Whiteboard Markers 8-Pack,Office Supplies,Writing,11.09,7.25,Prime Furnishings,2022-06-17
+P035,Highlighters 6-Pack,Office Supplies,Writing,21.19,15.85,Global Office Co,2022-09-22
+P036,Desk Organizer,Office Supplies,Desk Accessories,114.99,73.68,Allied Distributors,2024-06-24
+P037,Stapler Heavy Duty,Office Supplies,Desk Accessories,99.99,61.62,TechSource Inc,2024-07-11
+P038,Label Maker,Office Supplies,Desk Accessories,144.99,107.68,NextGen Supply,2021-11-15
+P039,Paper Shredder,Office Supplies,Desk Accessories,49.99,28.63,Global Office Co,2021-10-30

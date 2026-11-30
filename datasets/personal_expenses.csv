@@ -1,0 +1,277 @@
+Date,Description,Category,Type,Amount,PaymentMethod
+2025-01-01,Monthly salary,Salary,Income,4800.0,Bank Transfer
+2025-01-03,Apartment rent,Housing,Expense,1650.0,Bank Transfer
+2025-01-04,Supermarket,Groceries,Expense,76.31,Debit Card
+2025-01-08,Electricity & water,Utilities,Expense,169.14,Debit Card
+2025-01-09,Lunch with team,Dining Out,Expense,27.41,Credit Card
+2025-01-10,Mobile & internet,Utilities,Expense,85.0,Credit Card
+2025-01-10,Coffee shop,Dining Out,Expense,36.16,Cash
+2025-01-12,Fuel,Transport,Expense,24.26,Debit Card
+2025-01-14,Farmers market,Groceries,Expense,133.27,Credit Card
+2025-01-15,Gym membership,Health,Expense,45.0,Credit Card
+2025-01-15,Farmers market,Groceries,Expense,52.98,Cash
+2025-01-17,Fuel,Transport,Expense,41.33,Debit Card
+2025-01-18,Restaurant dinner,Dining Out,Expense,37.75,Credit Card
+2025-01-20,Concert,Entertainment,Expense,68.19,Credit Card
+2025-01-20,Clothing,Shopping,Expense,129.16,Credit Card
+2025-01-22,Grocery delivery,Groceries,Expense,81.25,Debit Card
+2025-01-22,Fuel,Transport,Expense,48.77,Debit Card
+2025-01-23,Supermarket,Groceries,Expense,52.66,Cash
+2025-01-23,Lunch with team,Dining Out,Expense,73.04,Credit Card
+2025-01-24,Restaurant dinner,Dining Out,Expense,83.99,Cash
+2025-01-28,Lunch with team,Dining Out,Expense,65.18,Credit Card
+2025-01-28,Transfer to savings,Savings,Expense,600.0,Bank Transfer
+2025-02-01,Monthly salary,Salary,Income,4800.0,Bank Transfer
+2025-02-02,Coffee shop,Dining Out,Expense,84.52,Credit Card
+2025-02-03,Apartment rent,Housing,Expense,1650.0,Bank Transfer
+2025-02-03,Ride share,Transport,Expense,49.41,Debit Card
+2025-02-04,Supermarket,Groceries,Expense,32.14,Debit Card
+2025-02-08,Electricity & water,Utilities,Expense,133.05,Debit Card
+2025-02-08,Movie tickets,Entertainment,Expense,86.83,Credit Card
+2025-02-10,Mobile & internet,Utilities,Expense,85.0,Credit Card
+2025-02-10,Farmers market,Groceries,Expense,52.27,Debit Card
+2025-02-11,Supermarket,Groceries,Expense,48.32,Cash
+2025-02-13,Supermarket,Groceries,Expense,127.34,Credit Card
+2025-02-15,Gym membership,Health,Expense,45.0,Credit Card
+2025-02-15,Fuel,Transport,Expense,48.42,Debit Card
+2025-02-16,Home decor,Shopping,Expense,214.3,Credit Card
+2025-02-18,Fuel,Transport,Expense,15.75,Credit Card
+2025-02-19,Fuel,Transport,Expense,21.88,Credit Card
+2025-02-20,Grocery delivery,Groceries,Expense,133.86,Cash
+2025-02-21,Grocery delivery,Groceries,Expense,110.56,Cash
+2025-02-22,Takeaway,Dining Out,Expense,49.89,Credit Card
+2025-02-26,Takeaway,Dining Out,Expense,56.14,Cash
+2025-02-26,Books,Entertainment,Expense,91.91,Credit Card
+2025-02-27,Farmers market,Groceries,Expense,86.77,Debit Card
+2025-02-28,Transfer to savings,Savings,Expense,600.0,Bank Transfer
+2025-03-01,Monthly salary,Salary,Income,4800.0,Bank Transfer
+2025-03-01,Grocery delivery,Groceries,Expense,85.74,Debit Card
+2025-03-01,Restaurant dinner,Dining Out,Expense,56.31,Cash
+2025-03-03,Apartment rent,Housing,Expense,1650.0,Bank Transfer
+2025-03-03,Farmers market,Groceries,Expense,136.64,Debit Card
+2025-03-04,Supermarket,Groceries,Expense,124.97,Cash
+2025-03-05,Metro card top-up,Transport,Expense,41.43,Credit Card
+2025-03-06,Lunch with team,Dining Out,Expense,51.11,Cash
+2025-03-06,Ride share,Transport,Expense,65.38,Debit Card
+2025-03-08,Electricity & water,Utilities,Expense,125.46,Debit Card
+2025-03-10,Mobile & internet,Utilities,Expense,85.0,Credit Card
+2025-03-10,Farmers market,Groceries,Expense,114.93,Credit Card
+2025-03-10,Farmers market,Groceries,Expense,103.16,Cash
+2025-03-11,Coffee shop,Dining Out,Expense,53.13,Cash
+2025-03-11,Restaurant dinner,Dining Out,Expense,68.29,Cash
+2025-03-13,Fuel,Transport,Expense,43.99,Credit Card
+2025-03-15,Gym membership,Health,Expense,45.0,Credit Card
+2025-03-18,Streaming subscription,Entertainment,Expense,118.28,Credit Card
+2025-03-19,Ride share,Transport,Expense,44.18,Credit Card
+2025-03-20,Freelance project,Side Income,Income,890.93,Bank Transfer
+2025-03-20,Farmers market,Groceries,Expense,43.85,Debit Card
+2025-03-24,Lunch with team,Dining Out,Expense,36.63,Cash
+2025-03-24,Streaming subscription,Entertainment,Expense,60.3,Credit Card
+2025-03-26,Grocery delivery,Groceries,Expense,103.84,Credit Card
+2025-03-28,Restaurant dinner,Dining Out,Expense,75.84,Cash
+2025-03-28,Transfer to savings,Savings,Expense,600.0,Bank Transfer
+2025-04-01,Monthly salary,Salary,Income,4800.0,Bank Transfer
+2025-04-01,Grocery delivery,Groceries,Expense,73.57,Credit Card
+2025-04-02,Farmers market,Groceries,Expense,52.61,Credit Card
+2025-04-03,Apartment rent,Housing,Expense,1650.0,Bank Transfer
+2025-04-03,Metro card top-up,Transport,Expense,32.84,Debit Card
+2025-04-04,Ride share,Transport,Expense,69.71,Debit Card
+2025-04-05,Restaurant dinner,Dining Out,Expense,17.55,Cash
+2025-04-07,Supermarket,Groceries,Expense,26.23,Cash
+2025-04-07,Lunch with team,Dining Out,Expense,79.29,Cash
+2025-04-08,Electricity & water,Utilities,Expense,155.88,Debit Card
+2025-04-10,Mobile & internet,Utilities,Expense,85.0,Credit Card
+2025-04-15,Gym membership,Health,Expense,45.0,Credit Card
+2025-04-15,Coffee shop,Dining Out,Expense,31.18,Credit Card
+2025-04-15,Movie tickets,Entertainment,Expense,119.3,Credit Card
+2025-04-17,Ride share,Transport,Expense,66.65,Credit Card
+2025-04-18,Metro card top-up,Transport,Expense,24.09,Credit Card
+2025-04-19,Supermarket,Groceries,Expense,108.38,Debit Card
+2025-04-20,Restaurant dinner,Dining Out,Expense,72.18,Cash
+2025-04-21,Farmers market,Groceries,Expense,91.11,Credit Card
+2025-04-21,Lunch with team,Dining Out,Expense,78.8,Cash
+2025-04-21,Concert,Entertainment,Expense,116.28,Credit Card
+2025-04-25,Takeaway,Dining Out,Expense,68.93,Cash
+2025-04-26,Grocery delivery,Groceries,Expense,77.29,Debit Card
+2025-04-26,Concert,Entertainment,Expense,70.75,Credit Card
+2025-04-28,Transfer to savings,Savings,Expense,600.0,Bank Transfer
+2025-05-01,Monthly salary,Salary,Income,4800.0,Bank Transfer
+2025-05-02,Grocery delivery,Groceries,Expense,111.84,Debit Card
+2025-05-02,Fuel,Transport,Expense,55.54,Debit Card
+2025-05-02,Clothing,Shopping,Expense,90.64,Credit Card
+2025-05-03,Apartment rent,Housing,Expense,1650.0,Bank Transfer
+2025-05-03,Movie tickets,Entertainment,Expense,27.38,Credit Card
+2025-05-08,Electricity & water,Utilities,Expense,97.6,Debit Card
+2025-05-09,Supermarket,Groceries,Expense,54.09,Debit Card
+2025-05-10,Mobile & internet,Utilities,Expense,85.0,Credit Card
+2025-05-15,Gym membership,Health,Expense,45.0,Credit Card
+2025-05-15,Takeaway,Dining Out,Expense,80.99,Credit Card
+2025-05-16,Grocery delivery,Groceries,Expense,100.98,Debit Card
+2025-05-21,Coffee shop,Dining Out,Expense,63.47,Cash
+2025-05-23,Fuel,Transport,Expense,24.77,Credit Card
+2025-05-24,Grocery delivery,Groceries,Expense,65.25,Debit Card
+2025-05-25,Lunch with team,Dining Out,Expense,71.09,Credit Card
+2025-05-25,Takeaway,Dining Out,Expense,83.37,Credit Card
+2025-05-28,Supermarket,Groceries,Expense,121.87,Debit Card
+2025-05-28,Farmers market,Groceries,Expense,79.64,Credit Card
+2025-05-28,Transfer to savings,Savings,Expense,600.0,Bank Transfer
+2025-06-01,Monthly salary,Salary,Income,4800.0,Bank Transfer
+2025-06-03,Apartment rent,Housing,Expense,1650.0,Bank Transfer
+2025-06-06,Grocery delivery,Groceries,Expense,44.49,Credit Card
+2025-06-06,Farmers market,Groceries,Expense,100.62,Cash
+2025-06-06,Restaurant dinner,Dining Out,Expense,69.01,Cash
+2025-06-06,Metro card top-up,Transport,Expense,36.32,Credit Card
+2025-06-08,Electricity & water,Utilities,Expense,114.24,Debit Card
+2025-06-09,Farmers market,Groceries,Expense,83.24,Cash
+2025-06-10,Mobile & internet,Utilities,Expense,85.0,Credit Card
+2025-06-10,Fuel,Transport,Expense,65.89,Debit Card
+2025-06-11,Metro card top-up,Transport,Expense,33.46,Credit Card
+2025-06-12,Coffee shop,Dining Out,Expense,28.06,Cash
+2025-06-12,Concert,Entertainment,Expense,85.51,Credit Card
+2025-06-15,Gym membership,Health,Expense,45.0,Credit Card
+2025-06-15,Lunch with team,Dining Out,Expense,52.28,Cash
+2025-06-16,Coffee shop,Dining Out,Expense,22.9,Cash
+2025-06-18,Coffee shop,Dining Out,Expense,49.47,Credit Card
+2025-06-20,Freelance project,Side Income,Income,655.28,Bank Transfer
+2025-06-21,Grocery delivery,Groceries,Expense,39.68,Credit Card
+2025-06-25,Grocery delivery,Groceries,Expense,50.51,Credit Card
+2025-06-25,Takeaway,Dining Out,Expense,45.22,Credit Card
+2025-06-27,Concert,Entertainment,Expense,60.59,Credit Card
+2025-06-28,Transfer to savings,Savings,Expense,600.0,Bank Transfer
+2025-07-01,Monthly salary,Salary,Income,4800.0,Bank Transfer
+2025-07-01,Metro card top-up,Transport,Expense,23.8,Credit Card
+2025-07-03,Apartment rent,Housing,Expense,1650.0,Bank Transfer
+2025-07-06,Grocery delivery,Groceries,Expense,38.22,Cash
+2025-07-07,Concert,Entertainment,Expense,26.56,Credit Card
+2025-07-08,Electricity & water,Utilities,Expense,91.06,Debit Card
+2025-07-10,Mobile & internet,Utilities,Expense,85.0,Credit Card
+2025-07-14,Restaurant dinner,Dining Out,Expense,82.18,Cash
+2025-07-15,Gym membership,Health,Expense,45.0,Credit Card
+2025-07-15,Grocery delivery,Groceries,Expense,47.22,Debit Card
+2025-07-16,Grocery delivery,Groceries,Expense,25.13,Credit Card
+2025-07-18,Takeaway,Dining Out,Expense,35.92,Credit Card
+2025-07-19,Farmers market,Groceries,Expense,114.52,Cash
+2025-07-20,Metro card top-up,Transport,Expense,59.53,Credit Card
+2025-07-21,Ride share,Transport,Expense,51.53,Credit Card
+2025-07-21,Movie tickets,Entertainment,Expense,119.34,Credit Card
+2025-07-22,Farmers market,Groceries,Expense,67.4,Debit Card
+2025-07-23,Clothing,Shopping,Expense,123.61,Credit Card
+2025-07-25,Movie tickets,Entertainment,Expense,117.68,Credit Card
+2025-07-27,Takeaway,Dining Out,Expense,43.36,Credit Card
+2025-07-28,Transfer to savings,Savings,Expense,600.0,Bank Transfer
+2025-08-01,Monthly salary,Salary,Income,4800.0,Bank Transfer
+2025-08-01,Metro card top-up,Transport,Expense,68.77,Debit Card
+2025-08-03,Apartment rent,Housing,Expense,1650.0,Bank Transfer
+2025-08-03,Supermarket,Groceries,Expense,100.59,Debit Card
+2025-08-04,Takeaway,Dining Out,Expense,42.24,Cash
+2025-08-04,Restaurant dinner,Dining Out,Expense,20.28,Cash
+2025-08-04,Ride share,Transport,Expense,65.53,Debit Card
+2025-08-06,Restaurant dinner,Dining Out,Expense,72.16,Credit Card
+2025-08-08,Electricity & water,Utilities,Expense,103.43,Debit Card
+2025-08-08,Supermarket,Groceries,Expense,69.06,Debit Card
+2025-08-08,Streaming subscription,Entertainment,Expense,99.3,Credit Card
+2025-08-10,Mobile & internet,Utilities,Expense,85.0,Credit Card
+2025-08-10,Supermarket,Groceries,Expense,27.88,Debit Card
+2025-08-10,Ride share,Transport,Expense,57.99,Credit Card
+2025-08-11,Farmers market,Groceries,Expense,118.85,Cash
+2025-08-14,Ride share,Transport,Expense,19.1,Credit Card
+2025-08-15,Gym membership,Health,Expense,45.0,Credit Card
+2025-08-17,Streaming subscription,Entertainment,Expense,69.92,Credit Card
+2025-08-21,Grocery delivery,Groceries,Expense,64.78,Debit Card
+2025-08-22,Grocery delivery,Groceries,Expense,30.34,Cash
+2025-08-22,Lunch with team,Dining Out,Expense,62.07,Credit Card
+2025-08-24,Grocery delivery,Groceries,Expense,70.68,Credit Card
+2025-08-24,Supermarket,Groceries,Expense,81.94,Debit Card
+2025-08-28,Home decor,Shopping,Expense,217.97,Credit Card
+2025-08-28,Transfer to savings,Savings,Expense,600.0,Bank Transfer
+2025-09-01,Monthly salary,Salary,Income,4800.0,Bank Transfer
+2025-09-01,Grocery delivery,Groceries,Expense,87.04,Cash
+2025-09-02,Supermarket,Groceries,Expense,29.14,Cash
+2025-09-02,Supermarket,Groceries,Expense,82.25,Cash
+2025-09-03,Apartment rent,Housing,Expense,1650.0,Bank Transfer
+2025-09-04,Lunch with team,Dining Out,Expense,50.76,Credit Card
+2025-09-04,Concert,Entertainment,Expense,77.28,Credit Card
+2025-09-05,Farmers market,Groceries,Expense,119.5,Debit Card
+2025-09-05,Home decor,Shopping,Expense,184.15,Credit Card
+2025-09-07,Books,Entertainment,Expense,21.93,Credit Card
+2025-09-08,Electricity & water,Utilities,Expense,137.4,Debit Card
+2025-09-08,Lunch with team,Dining Out,Expense,10.78,Cash
+2025-09-10,Mobile & internet,Utilities,Expense,85.0,Credit Card
+2025-09-11,Ride share,Transport,Expense,21.28,Debit Card
+2025-09-14,Supermarket,Groceries,Expense,120.8,Debit Card
+2025-09-14,Grocery delivery,Groceries,Expense,47.18,Cash
+2025-09-15,Gym membership,Health,Expense,45.0,Credit Card
+2025-09-16,Takeaway,Dining Out,Expense,44.12,Cash
+2025-09-17,Coffee shop,Dining Out,Expense,10.19,Cash
+2025-09-17,Ride share,Transport,Expense,56.19,Credit Card
+2025-09-20,Freelance project,Side Income,Income,752.92,Bank Transfer
+2025-09-20,Coffee shop,Dining Out,Expense,71.94,Cash
+2025-09-21,Grocery delivery,Groceries,Expense,133.2,Credit Card
+2025-09-21,Farmers market,Groceries,Expense,128.81,Cash
+2025-09-24,Streaming subscription,Entertainment,Expense,119.11,Credit Card
+2025-09-28,Transfer to savings,Savings,Expense,600.0,Bank Transfer
+2025-10-01,Monthly salary,Salary,Income,4800.0,Bank Transfer
+2025-10-02,Supermarket,Groceries,Expense,121.81,Cash
+2025-10-02,Restaurant dinner,Dining Out,Expense,70.4,Cash
+2025-10-03,Apartment rent,Housing,Expense,1650.0,Bank Transfer
+2025-10-03,Metro card top-up,Transport,Expense,24.84,Debit Card
+2025-10-04,Coffee shop,Dining Out,Expense,21.2,Cash
+2025-10-05,Lunch with team,Dining Out,Expense,63.13,Credit Card
+2025-10-06,Takeaway,Dining Out,Expense,44.44,Cash
+2025-10-06,Streaming subscription,Entertainment,Expense,92.53,Credit Card
+2025-10-07,Grocery delivery,Groceries,Expense,80.45,Credit Card
+2025-10-07,Supermarket,Groceries,Expense,66.63,Cash
+2025-10-08,Electricity & water,Utilities,Expense,117.24,Debit Card
+2025-10-09,Coffee shop,Dining Out,Expense,18.04,Cash
+2025-10-10,Mobile & internet,Utilities,Expense,85.0,Credit Card
+2025-10-15,Gym membership,Health,Expense,45.0,Credit Card
+2025-10-18,Movie tickets,Entertainment,Expense,19.87,Credit Card
+2025-10-20,Movie tickets,Entertainment,Expense,72.04,Credit Card
+2025-10-21,Grocery delivery,Groceries,Expense,44.9,Credit Card
+2025-10-24,Ride share,Transport,Expense,59.59,Debit Card
+2025-10-26,Takeaway,Dining Out,Expense,33.65,Cash
+2025-10-27,Farmers market,Groceries,Expense,38.22,Credit Card
+2025-10-27,Grocery delivery,Groceries,Expense,85.38,Debit Card
+2025-10-28,Transfer to savings,Savings,Expense,600.0,Bank Transfer
+2025-11-01,Monthly salary,Salary,Income,4800.0,Bank Transfer
+2025-11-01,Supermarket,Groceries,Expense,94.34,Credit Card
+2025-11-03,Apartment rent,Housing,Expense,1650.0,Bank Transfer
+2025-11-04,Concert,Entertainment,Expense,48.9,Credit Card
+2025-11-05,Restaurant dinner,Dining Out,Expense,18.04,Cash
+2025-11-08,Electricity & water,Utilities,Expense,130.69,Debit Card
+2025-11-08,Supermarket,Groceries,Expense,111.28,Cash
+2025-11-09,Grocery delivery,Groceries,Expense,105.59,Credit Card
+2025-11-10,Mobile & internet,Utilities,Expense,85.0,Credit Card
+2025-11-11,Farmers market,Groceries,Expense,107.22,Cash
+2025-11-13,Restaurant dinner,Dining Out,Expense,75.69,Credit Card
+2025-11-14,Fuel,Transport,Expense,18.93,Debit Card
+2025-11-15,Gym membership,Health,Expense,45.0,Credit Card
+2025-11-15,Grocery delivery,Groceries,Expense,99.8,Debit Card
+2025-11-16,Books,Entertainment,Expense,103.11,Credit Card
+2025-11-17,Supermarket,Groceries,Expense,52.9,Debit Card
+2025-11-19,Fuel,Transport,Expense,45.87,Credit Card
+2025-11-21,Supermarket,Groceries,Expense,88.53,Cash
+2025-11-21,Lunch with team,Dining Out,Expense,80.76,Credit Card
+2025-11-23,Movie tickets,Entertainment,Expense,108.05,Credit Card
+2025-11-28,Transfer to savings,Savings,Expense,600.0,Bank Transfer
+2025-12-01,Monthly salary,Salary,Income,4800.0,Bank Transfer
+2025-12-03,Apartment rent,Housing,Expense,1650.0,Bank Transfer
+2025-12-05,Metro card top-up,Transport,Expense,44.49,Credit Card
+2025-12-08,Electricity & water,Utilities,Expense,148.95,Debit Card
+2025-12-09,Movie tickets,Entertainment,Expense,14.36,Credit Card
+2025-12-10,Mobile & internet,Utilities,Expense,85.0,Credit Card
+2025-12-11,Fuel,Transport,Expense,25.64,Debit Card
+2025-12-11,Metro card top-up,Transport,Expense,51.82,Debit Card
+2025-12-13,Grocery delivery,Groceries,Expense,68.74,Credit Card
+2025-12-14,Movie tickets,Entertainment,Expense,52.66,Credit Card
+2025-12-15,Gym membership,Health,Expense,45.0,Credit Card
+2025-12-15,Coffee shop,Dining Out,Expense,48.49,Cash
+2025-12-17,Grocery delivery,Groceries,Expense,120.81,Cash
+2025-12-20,Freelance project,Side Income,Income,608.68,Bank Transfer
+2025-12-22,Farmers market,Groceries,Expense,130.64,Cash
+2025-12-23,Restaurant dinner,Dining Out,Expense,39.0,Credit Card
+2025-12-24,Grocery delivery,Groceries,Expense,128.46,Cash
+2025-12-25,Coffee shop,Dining Out,Expense,67.33,Credit Card
+2025-12-26,Lunch with team,Dining Out,Expense,23.14,Credit Card
+2025-12-27,Grocery delivery,Groceries,Expense,60.92,Credit Card
+2025-12-28,Transfer to savings,Savings,Expense,600.0,Bank Transfer

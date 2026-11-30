@@ -1,0 +1,801 @@
+TransactionID,CustomerID,TransactionDate,Channel,Amount,PaymentType,TransactionType
+TX-100001,C0002,2025-01-01,Online,54.55,Credit Card,Purchase
+TX-100002,C0187,2025-01-01,In-Store,55.4,Wallet,Purchase
+TX-100003,C0007,2025-01-02,In-Store,56.67,Cash,Purchase
+TX-100004,C0165,2025-01-02,In-Store,141.53,Cash,Purchase
+TX-100005,C0172,2025-01-02,Online,38.38,Cash,Purchase
+TX-100006,C0170,2025-01-03,Mobile App,56.38,Cash,Purchase
+TX-100007,C0101,2025-01-03,Mobile App,174.25,Credit Card,Purchase
+TX-100008,C0101,2025-01-03,In-Store,66.84,Credit Card,Purchase
+TX-100009,C0085,2025-01-03,Mobile App,51.05,Wallet,Purchase
+TX-100010,C0198,2025-01-03,Mobile App,169.66,Cash,Purchase
+TX-100011,C0047,2025-01-04,Online,31.83,Cash,Purchase
+TX-100012,C0040,2025-01-04,Online,83.11,Credit Card,Purchase
+TX-100013,C0024,2025-01-04,In-Store,152.76,Cash,Purchase
+TX-100014,C0030,2025-01-05,In-Store,-12.78,Wallet,Refund
+TX-100015,C0018,2025-01-06,Mobile App,80.39,Cash,Purchase
+TX-100016,C0028,2025-01-06,Mobile App,43.2,Wallet,Purchase
+TX-100017,C0114,2025-01-07,Mobile App,223.4,Cash,Purchase
+TX-100018,C0032,2025-01-07,Online,128.63,Wallet,Purchase
+TX-100019,C0158,2025-01-08,In-Store,-13.89,Cash,Refund
+TX-100020,C0012,2025-01-08,In-Store,162.74,Credit Card,Purchase
+TX-100021,C0198,2025-01-09,In-Store,142.49,Wallet,Purchase
+TX-100022,C0148,2025-01-09,Online,96.03,Cash,Purchase
+TX-100023,C0073,2025-01-09,Online,274.98,Debit Card,Purchase
+TX-100024,C0185,2025-01-10,Mobile App,98.22,Credit Card,Purchase
+TX-100025,C0111,2025-01-11,Online,114.64,Wallet,Purchase
+TX-100026,C0055,2025-01-11,Online,-14.62,Wallet,Refund
+TX-100027,C0061,2025-01-11,In-Store,-52.26,Debit Card,Refund
+TX-100028,C0067,2025-01-12,Online,228.38,Credit Card,Purchase
+TX-100029,C0155,2025-01-13,Mobile App,57.49,Wallet,Purchase
+TX-100030,C0104,2025-01-14,Mobile App,236.85,Cash,Purchase
+TX-100031,C0031,2025-01-14,Mobile App,51.35,Wallet,Purchase
+TX-100032,C0038,2025-01-14,Mobile App,-24.0,Cash,Refund
+TX-100033,C0029,2025-01-14,Online,129.2,Debit Card,Purchase
+TX-100034,C0047,2025-01-14,Mobile App,67.84,Credit Card,Purchase
+TX-100035,C0055,2025-01-15,In-Store,29.1,Debit Card,Purchase
+TX-100036,C0003,2025-01-16,Mobile App,59.7,Wallet,Purchase
+TX-100037,C0004,2025-01-16,Mobile App,79.15,Cash,Purchase
+TX-100038,C0062,2025-01-17,Mobile App,233.95,Cash,Purchase
+TX-100039,C0053,2025-01-17,In-Store,7.97,Cash,Purchase
+TX-100040,C0049,2025-01-19,Online,20.62,Debit Card,Purchase
+TX-100041,C0058,2025-01-19,Online,23.27,Debit Card,Purchase
+TX-100042,C0035,2025-01-19,Online,106.36,Cash,Purchase
+TX-100043,C0040,2025-01-20,In-Store,14.29,Credit Card,Purchase
+TX-100044,C0059,2025-01-21,Mobile App,218.39,Credit Card,Purchase
+TX-100045,C0091,2025-01-23,In-Store,87.13,Debit Card,Purchase
+TX-100046,C0116,2025-01-23,In-Store,101.54,Cash,Purchase
+TX-100047,C0049,2025-01-23,In-Store,114.75,Wallet,Purchase
+TX-100048,C0082,2025-01-23,In-Store,192.15,Debit Card,Purchase
+TX-100049,C0012,2025-01-24,Mobile App,26.38,Wallet,Purchase
+TX-100050,C0116,2025-01-24,In-Store,53.73,Debit Card,Purchase
+TX-100051,C0019,2025-01-25,Online,71.33,Cash,Purchase
+TX-100052,C0026,2025-01-26,Mobile App,21.43,Wallet,Purchase
+TX-100053,C0127,2025-01-26,Online,-28.73,Credit Card,Refund
+TX-100054,C0061,2025-01-26,Online,114.92,Wallet,Purchase
+TX-100055,C0003,2025-01-26,Mobile App,486.83,Debit Card,Purchase
+TX-100056,C0012,2025-01-26,Online,154.15,Wallet,Purchase
+TX-100057,C0079,2025-01-28,Online,84.1,Wallet,Purchase
+TX-100058,C0110,2025-01-30,Mobile App,55.92,Cash,Purchase
+TX-100059,C0020,2025-01-30,In-Store,54.8,Wallet,Purchase
+TX-100060,C0044,2025-01-30,Mobile App,56.86,Credit Card,Purchase
+TX-100061,C0087,2025-01-31,Mobile App,7.42,Debit Card,Purchase
+TX-100062,C0055,2025-01-31,In-Store,110.99,Wallet,Purchase
+TX-100063,C0104,2025-02-01,Mobile App,26.92,Credit Card,Purchase
+TX-100064,C0197,2025-02-01,In-Store,28.59,Credit Card,Purchase
+TX-100065,C0022,2025-02-01,In-Store,69.45,Debit Card,Purchase
+TX-100066,C0038,2025-02-02,Online,42.68,Cash,Purchase
+TX-100067,C0060,2025-02-04,In-Store,29.19,Debit Card,Purchase
+TX-100068,C0095,2025-02-05,Mobile App,282.34,Wallet,Purchase
+TX-100069,C0090,2025-02-05,Mobile App,211.16,Credit Card,Purchase
+TX-100070,C0197,2025-02-05,Online,74.86,Credit Card,Purchase
+TX-100071,C0003,2025-02-06,Online,69.78,Cash,Purchase
+TX-100072,C0048,2025-02-07,Online,317.01,Wallet,Purchase
+TX-100073,C0007,2025-02-08,In-Store,-34.2,Credit Card,Refund
+TX-100074,C0025,2025-02-08,Mobile App,103.22,Wallet,Purchase
+TX-100075,C0066,2025-02-09,In-Store,62.81,Cash,Purchase
+TX-100076,C0050,2025-02-09,Mobile App,62.57,Wallet,Purchase
+TX-100077,C0014,2025-02-09,Online,152.68,Cash,Purchase
+TX-100078,C0064,2025-02-10,Online,82.58,Credit Card,Purchase
+TX-100079,C0146,2025-02-10,In-Store,45.29,Cash,Purchase
+TX-100080,C0028,2025-02-11,Online,152.71,Cash,Purchase
+TX-100081,C0063,2025-02-11,In-Store,19.38,Credit Card,Purchase
+TX-100082,C0108,2025-02-12,Mobile App,68.32,Debit Card,Purchase
+TX-100083,C0128,2025-02-13,In-Store,183.17,Wallet,Purchase
+TX-100084,C0087,2025-02-13,Mobile App,90.75,Debit Card,Purchase
+TX-100085,C0048,2025-02-13,Online,122.2,Cash,Purchase
+TX-100086,C0122,2025-02-14,Online,41.51,Cash,Purchase
+TX-100087,C0028,2025-02-15,Online,109.15,Credit Card,Purchase
+TX-100088,C0169,2025-02-15,Mobile App,37.63,Debit Card,Purchase
+TX-100089,C0056,2025-02-17,In-Store,160.07,Credit Card,Purchase
+TX-100090,C0075,2025-02-18,Online,317.94,Wallet,Purchase
+TX-100091,C0076,2025-02-18,In-Store,-49.3,Wallet,Refund
+TX-100092,C0011,2025-02-19,In-Store,-41.42,Cash,Refund
+TX-100093,C0035,2025-02-19,Online,58.44,Wallet,Purchase
+TX-100094,C0165,2025-02-19,In-Store,71.77,Wallet,Purchase
+TX-100095,C0039,2025-02-19,In-Store,31.3,Cash,Purchase
+TX-100096,C0154,2025-02-20,In-Store,70.51,Cash,Purchase
+TX-100097,C0045,2025-02-20,In-Store,56.03,Credit Card,Purchase
+TX-100098,C0179,2025-02-20,In-Store,97.89,Debit Card,Purchase
+TX-100099,C0064,2025-02-21,Mobile App,24.26,Wallet,Purchase
+TX-100100,C0024,2025-02-21,Online,75.17,Cash,Purchase
+TX-100101,C0055,2025-02-21,Online,68.61,Credit Card,Purchase
+TX-100102,C0103,2025-02-23,In-Store,157.03,Cash,Purchase
+TX-100103,C0120,2025-02-23,In-Store,86.48,Debit Card,Purchase
+TX-100104,C0004,2025-02-23,Online,341.09,Credit Card,Purchase
+TX-100105,C0126,2025-02-23,In-Store,49.05,Wallet,Purchase
+TX-100106,C0043,2025-02-25,In-Store,61.78,Wallet,Purchase
+TX-100107,C0039,2025-02-25,Mobile App,84.55,Debit Card,Purchase
+TX-100108,C0102,2025-02-25,Online,57.2,Debit Card,Purchase
+TX-100109,C0081,2025-02-27,Online,275.14,Wallet,Purchase
+TX-100110,C0161,2025-02-27,In-Store,120.74,Credit Card,Purchase
+TX-100111,C0037,2025-02-28,Mobile App,-24.99,Cash,Refund
+TX-100112,C0021,2025-03-01,In-Store,14.6,Wallet,Purchase
+TX-100113,C0134,2025-03-02,Mobile App,81.46,Debit Card,Purchase
+TX-100114,C0158,2025-03-02,Mobile App,97.59,Debit Card,Purchase
+TX-100115,C0126,2025-03-02,Mobile App,15.7,Cash,Purchase
+TX-100116,C0046,2025-03-02,Online,131.3,Wallet,Purchase
+TX-100117,C0067,2025-03-03,Online,129.95,Credit Card,Purchase
+TX-100118,C0015,2025-03-03,In-Store,24.83,Cash,Purchase
+TX-100119,C0039,2025-03-04,Online,46.5,Credit Card,Purchase
+TX-100120,C0121,2025-03-04,Online,99.15,Wallet,Purchase
+TX-100121,C0083,2025-03-04,In-Store,47.45,Credit Card,Purchase
+TX-100122,C0110,2025-03-04,Mobile App,31.34,Credit Card,Purchase
+TX-100123,C0145,2025-03-05,In-Store,56.76,Credit Card,Purchase
+TX-100124,C0069,2025-03-05,In-Store,116.29,Wallet,Purchase
+TX-100125,C0135,2025-03-05,Online,118.99,Wallet,Purchase
+TX-100126,C0012,2025-03-06,Online,18.11,Cash,Purchase
+TX-100127,C0078,2025-03-06,Mobile App,157.95,Credit Card,Purchase
+TX-100128,C0003,2025-03-07,Online,566.94,Credit Card,Purchase
+TX-100129,C0199,2025-03-07,Online,30.64,Debit Card,Purchase
+TX-100130,C0115,2025-03-07,Mobile App,224.56,Cash,Purchase
+TX-100131,C0041,2025-03-07,Online,80.26,Wallet,Purchase
+TX-100132,C0002,2025-03-07,Online,37.3,Credit Card,Purchase
+TX-100133,C0194,2025-03-08,Online,-25.88,Debit Card,Refund
+TX-100134,C0121,2025-03-09,Mobile App,108.99,Cash,Purchase
+TX-100135,C0016,2025-03-09,Mobile App,71.42,Debit Card,Purchase
+TX-100136,C0128,2025-03-09,In-Store,299.09,Cash,Purchase
+TX-100137,C0063,2025-03-10,In-Store,20.4,Wallet,Purchase
+TX-100138,C0075,2025-03-10,Online,-39.77,Credit Card,Refund
+TX-100139,C0012,2025-03-10,In-Store,189.9,Wallet,Purchase
+TX-100140,C0050,2025-03-11,Mobile App,112.37,Cash,Purchase
+TX-100141,C0034,2025-03-11,Mobile App,44.7,Cash,Purchase
+TX-100142,C0157,2025-03-12,In-Store,54.97,Credit Card,Purchase
+TX-100143,C0098,2025-03-12,Online,187.9,Credit Card,Purchase
+TX-100144,C0016,2025-03-13,In-Store,-36.62,Cash,Refund
+TX-100145,C0153,2025-03-13,Online,161.26,Debit Card,Purchase
+TX-100146,C0149,2025-03-13,In-Store,75.51,Cash,Purchase
+TX-100147,C0095,2025-03-14,In-Store,26.87,Debit Card,Purchase
+TX-100148,C0020,2025-03-14,Mobile App,266.25,Cash,Purchase
+TX-100149,C0026,2025-03-14,Mobile App,-50.34,Debit Card,Refund
+TX-100150,C0020,2025-03-15,In-Store,143.52,Wallet,Purchase
+TX-100151,C0045,2025-03-15,In-Store,65.04,Cash,Purchase
+TX-100152,C0090,2025-03-15,Online,64.63,Debit Card,Purchase
+TX-100153,C0036,2025-03-15,Online,50.71,Credit Card,Purchase
+TX-100154,C0104,2025-03-15,Online,88.04,Credit Card,Purchase
+TX-100155,C0062,2025-03-16,Mobile App,90.59,Credit Card,Purchase
+TX-100156,C0075,2025-03-16,In-Store,23.52,Wallet,Purchase
+TX-100157,C0001,2025-03-17,Mobile App,54.69,Wallet,Purchase
+TX-100158,C0131,2025-03-17,Mobile App,111.3,Credit Card,Purchase
+TX-100159,C0095,2025-03-17,In-Store,279.55,Credit Card,Purchase
+TX-100160,C0111,2025-03-17,Online,70.2,Wallet,Purchase
+TX-100161,C0022,2025-03-17,Online,73.4,Cash,Purchase
+TX-100162,C0088,2025-03-17,In-Store,50.32,Wallet,Purchase
+TX-100163,C0112,2025-03-18,In-Store,27.95,Wallet,Purchase
+TX-100164,C0037,2025-03-19,Mobile App,61.04,Cash,Purchase
+TX-100165,C0058,2025-03-19,In-Store,96.3,Wallet,Purchase
+TX-100166,C0132,2025-03-20,Online,-49.59,Debit Card,Refund
+TX-100167,C0100,2025-03-21,In-Store,54.01,Credit Card,Purchase
+TX-100168,C0009,2025-03-21,In-Store,115.84,Credit Card,Purchase
+TX-100169,C0149,2025-03-22,In-Store,150.1,Debit Card,Purchase
+TX-100170,C0045,2025-03-23,In-Store,57.7,Cash,Purchase
+TX-100171,C0016,2025-03-23,Mobile App,23.18,Credit Card,Purchase
+TX-100172,C0097,2025-03-24,Mobile App,123.54,Debit Card,Purchase
+TX-100173,C0102,2025-03-24,Mobile App,17.42,Debit Card,Purchase
+TX-100174,C0050,2025-03-24,In-Store,29.4,Debit Card,Purchase
+TX-100175,C0137,2025-03-24,Online,12.62,Wallet,Purchase
+TX-100176,C0034,2025-03-25,Mobile App,28.83,Wallet,Purchase
+TX-100177,C0079,2025-03-27,Online,57.3,Wallet,Purchase
+TX-100178,C0001,2025-03-27,In-Store,-124.83,Wallet,Refund
+TX-100179,C0014,2025-03-27,Online,75.5,Debit Card,Purchase
+TX-100180,C0040,2025-03-27,Online,107.9,Debit Card,Purchase
+TX-100181,C0143,2025-03-28,Mobile App,46.52,Cash,Purchase
+TX-100182,C0087,2025-03-28,Online,153.25,Credit Card,Purchase
+TX-100183,C0105,2025-03-28,In-Store,132.73,Wallet,Purchase
+TX-100184,C0010,2025-03-28,Online,67.44,Cash,Purchase
+TX-100185,C0018,2025-03-28,In-Store,93.87,Wallet,Purchase
+TX-100186,C0080,2025-03-28,Online,25.27,Credit Card,Purchase
+TX-100187,C0038,2025-03-29,Mobile App,49.28,Credit Card,Purchase
+TX-100188,C0032,2025-03-30,Online,53.92,Wallet,Purchase
+TX-100189,C0149,2025-03-30,Online,180.35,Cash,Purchase
+TX-100190,C0187,2025-03-30,Mobile App,27.64,Debit Card,Purchase
+TX-100191,C0033,2025-03-31,In-Store,58.9,Credit Card,Purchase
+TX-100192,C0059,2025-03-31,Online,146.58,Debit Card,Purchase
+TX-100193,C0097,2025-03-31,Mobile App,-50.53,Credit Card,Refund
+TX-100194,C0148,2025-03-31,Online,-128.88,Wallet,Refund
+TX-100195,C0020,2025-04-02,Online,53.96,Credit Card,Purchase
+TX-100196,C0120,2025-04-02,In-Store,195.86,Debit Card,Purchase
+TX-100197,C0111,2025-04-03,Online,128.87,Debit Card,Purchase
+TX-100198,C0007,2025-04-04,Mobile App,39.35,Debit Card,Purchase
+TX-100199,C0071,2025-04-04,Mobile App,248.95,Credit Card,Purchase
+TX-100200,C0142,2025-04-05,Online,75.36,Wallet,Purchase
+TX-100201,C0045,2025-04-06,In-Store,67.25,Wallet,Purchase
+TX-100202,C0194,2025-04-07,In-Store,230.97,Debit Card,Purchase
+TX-100203,C0053,2025-04-07,Online,82.94,Credit Card,Purchase
+TX-100204,C0001,2025-04-08,Online,28.16,Debit Card,Purchase
+TX-100205,C0044,2025-04-08,Mobile App,43.53,Debit Card,Purchase
+TX-100206,C0027,2025-04-08,Mobile App,123.68,Wallet,Purchase
+TX-100207,C0155,2025-04-08,Online,48.06,Debit Card,Purchase
+TX-100208,C0078,2025-04-09,Online,93.24,Cash,Purchase
+TX-100209,C0003,2025-04-09,In-Store,70.99,Cash,Purchase
+TX-100210,C0022,2025-04-10,Mobile App,101.51,Wallet,Purchase
+TX-100211,C0040,2025-04-10,Mobile App,50.23,Debit Card,Purchase
+TX-100212,C0080,2025-04-11,Online,44.55,Credit Card,Purchase
+TX-100213,C0017,2025-04-12,Online,46.3,Cash,Purchase
+TX-100214,C0012,2025-04-12,Online,41.47,Debit Card,Purchase
+TX-100215,C0031,2025-04-12,Online,47.17,Credit Card,Purchase
+TX-100216,C0097,2025-04-12,In-Store,27.55,Cash,Purchase
+TX-100217,C0028,2025-04-12,In-Store,15.92,Cash,Purchase
+TX-100218,C0118,2025-04-12,Mobile App,36.99,Credit Card,Purchase
+TX-100219,C0060,2025-04-13,Mobile App,308.15,Wallet,Purchase
+TX-100220,C0114,2025-04-14,Mobile App,45.8,Debit Card,Purchase
+TX-100221,C0035,2025-04-14,Mobile App,87.28,Credit Card,Purchase
+TX-100222,C0041,2025-04-14,Mobile App,-20.9,Wallet,Refund
+TX-100223,C0098,2025-04-15,Mobile App,52.87,Credit Card,Purchase
+TX-100224,C0021,2025-04-15,Mobile App,47.81,Debit Card,Purchase
+TX-100225,C0096,2025-04-16,Online,44.85,Debit Card,Purchase
+TX-100226,C0026,2025-04-17,Online,104.75,Debit Card,Purchase
+TX-100227,C0041,2025-04-18,Mobile App,179.13,Credit Card,Purchase
+TX-100228,C0016,2025-04-18,Mobile App,61.07,Wallet,Purchase
+TX-100229,C0051,2025-04-19,Mobile App,209.08,Debit Card,Purchase
+TX-100230,C0076,2025-04-20,Online,446.03,Debit Card,Purchase
+TX-100231,C0009,2025-04-20,Online,32.73,Credit Card,Purchase
+TX-100232,C0100,2025-04-20,Online,-15.05,Debit Card,Refund
+TX-100233,C0051,2025-04-20,Online,63.38,Debit Card,Purchase
+TX-100234,C0009,2025-04-20,Online,91.14,Credit Card,Purchase
+TX-100235,C0010,2025-04-20,Online,68.7,Credit Card,Purchase
+TX-100236,C0022,2025-04-20,Mobile App,30.77,Credit Card,Purchase
+TX-100237,C0041,2025-04-20,Mobile App,63.9,Debit Card,Purchase
+TX-100238,C0064,2025-04-21,In-Store,84.13,Credit Card,Purchase
+TX-100239,C0102,2025-04-21,In-Store,18.17,Cash,Purchase
+TX-100240,C0173,2025-04-21,Mobile App,67.03,Wallet,Purchase
+TX-100241,C0084,2025-04-21,Online,43.69,Debit Card,Purchase
+TX-100242,C0187,2025-04-21,Online,21.16,Debit Card,Purchase
+TX-100243,C0014,2025-04-22,In-Store,11.9,Debit Card,Purchase
+TX-100244,C0016,2025-04-22,Mobile App,-45.08,Credit Card,Refund
+TX-100245,C0039,2025-04-22,Online,42.21,Debit Card,Purchase
+TX-100246,C0065,2025-04-22,Mobile App,64.85,Credit Card,Purchase
+TX-100247,C0120,2025-04-23,Mobile App,274.17,Credit Card,Purchase
+TX-100248,C0064,2025-04-23,Online,58.63,Debit Card,Purchase
+TX-100249,C0017,2025-04-24,In-Store,61.27,Debit Card,Purchase
+TX-100250,C0019,2025-04-24,In-Store,24.28,Debit Card,Purchase
+TX-100251,C0030,2025-04-24,Mobile App,123.08,Credit Card,Purchase
+TX-100252,C0027,2025-04-24,Mobile App,112.53,Debit Card,Purchase
+TX-100253,C0012,2025-04-24,Mobile App,33.11,Debit Card,Purchase
+TX-100254,C0070,2025-04-25,In-Store,152.0,Credit Card,Purchase
+TX-100255,C0021,2025-04-25,Online,71.93,Cash,Purchase
+TX-100256,C0075,2025-04-27,Online,275.73,Cash,Purchase
+TX-100257,C0180,2025-04-27,In-Store,11.86,Wallet,Purchase
+TX-100258,C0017,2025-04-27,Online,52.04,Credit Card,Purchase
+TX-100259,C0027,2025-04-27,Mobile App,24.17,Wallet,Purchase
+TX-100260,C0072,2025-04-27,Online,61.94,Debit Card,Purchase
+TX-100261,C0107,2025-04-27,Online,-26.5,Wallet,Refund
+TX-100262,C0081,2025-04-28,Online,-12.49,Cash,Refund
+TX-100263,C0104,2025-04-28,In-Store,72.96,Wallet,Purchase
+TX-100264,C0061,2025-04-28,Online,4.63,Cash,Purchase
+TX-100265,C0163,2025-04-29,Mobile App,216.02,Debit Card,Purchase
+TX-100266,C0031,2025-04-29,In-Store,96.8,Wallet,Purchase
+TX-100267,C0006,2025-04-30,Mobile App,36.9,Debit Card,Purchase
+TX-100268,C0119,2025-04-30,Mobile App,75.36,Cash,Purchase
+TX-100269,C0011,2025-05-01,Mobile App,41.58,Cash,Purchase
+TX-100270,C0092,2025-05-01,Mobile App,86.76,Credit Card,Purchase
+TX-100271,C0060,2025-05-01,Mobile App,99.7,Wallet,Purchase
+TX-100272,C0104,2025-05-02,Mobile App,108.05,Cash,Purchase
+TX-100273,C0038,2025-05-02,Mobile App,159.06,Credit Card,Purchase
+TX-100274,C0174,2025-05-03,Online,76.07,Cash,Purchase
+TX-100275,C0008,2025-05-03,Online,129.59,Credit Card,Purchase
+TX-100276,C0023,2025-05-03,In-Store,-24.22,Wallet,Refund
+TX-100277,C0169,2025-05-03,In-Store,92.64,Credit Card,Purchase
+TX-100278,C0011,2025-05-03,Mobile App,98.47,Cash,Purchase
+TX-100279,C0076,2025-05-03,In-Store,37.95,Debit Card,Purchase
+TX-100280,C0149,2025-05-04,Online,70.34,Wallet,Purchase
+TX-100281,C0063,2025-05-04,Mobile App,93.7,Wallet,Purchase
+TX-100282,C0027,2025-05-04,In-Store,433.85,Credit Card,Purchase
+TX-100283,C0128,2025-05-04,Online,38.53,Cash,Purchase
+TX-100284,C0167,2025-05-05,Online,73.55,Credit Card,Purchase
+TX-100285,C0086,2025-05-05,In-Store,99.32,Cash,Purchase
+TX-100286,C0139,2025-05-05,Mobile App,616.86,Debit Card,Purchase
+TX-100287,C0178,2025-05-06,In-Store,15.35,Debit Card,Purchase
+TX-100288,C0100,2025-05-06,In-Store,123.59,Debit Card,Purchase
+TX-100289,C0011,2025-05-06,In-Store,549.01,Credit Card,Purchase
+TX-100290,C0026,2025-05-07,Mobile App,31.2,Debit Card,Purchase
+TX-100291,C0053,2025-05-08,Mobile App,65.82,Debit Card,Purchase
+TX-100292,C0037,2025-05-09,Online,43.68,Credit Card,Purchase
+TX-100293,C0032,2025-05-09,Online,249.65,Cash,Purchase
+TX-100294,C0144,2025-05-09,In-Store,89.16,Credit Card,Purchase
+TX-100295,C0040,2025-05-09,In-Store,47.38,Credit Card,Purchase
+TX-100296,C0050,2025-05-10,Online,95.29,Cash,Purchase
+TX-100297,C0047,2025-05-10,Online,56.33,Credit Card,Purchase
+TX-100298,C0057,2025-05-11,In-Store,101.13,Wallet,Purchase
+TX-100299,C0117,2025-05-13,In-Store,126.87,Debit Card,Purchase
+TX-100300,C0118,2025-05-13,Mobile App,27.78,Wallet,Purchase
+TX-100301,C0068,2025-05-13,Online,249.3,Cash,Purchase
+TX-100302,C0065,2025-05-13,In-Store,26.83,Credit Card,Purchase
+TX-100303,C0014,2025-05-14,In-Store,217.77,Debit Card,Purchase
+TX-100304,C0001,2025-05-14,In-Store,109.98,Cash,Purchase
+TX-100305,C0114,2025-05-14,Online,56.3,Credit Card,Purchase
+TX-100306,C0033,2025-05-14,Online,206.34,Wallet,Purchase
+TX-100307,C0013,2025-05-14,In-Store,278.06,Debit Card,Purchase
+TX-100308,C0090,2025-05-15,Online,146.79,Wallet,Purchase
+TX-100309,C0094,2025-05-15,Online,209.67,Debit Card,Purchase
+TX-100310,C0040,2025-05-15,Online,22.93,Wallet,Purchase
+TX-100311,C0091,2025-05-17,In-Store,58.57,Credit Card,Purchase
+TX-100312,C0058,2025-05-17,Mobile App,189.88,Debit Card,Purchase
+TX-100313,C0022,2025-05-17,Online,42.18,Credit Card,Purchase
+TX-100314,C0039,2025-05-17,Online,229.04,Credit Card,Purchase
+TX-100315,C0015,2025-05-18,In-Store,40.06,Wallet,Purchase
+TX-100316,C0105,2025-05-19,In-Store,223.61,Wallet,Purchase
+TX-100317,C0083,2025-05-19,Online,35.57,Wallet,Purchase
+TX-100318,C0149,2025-05-20,Online,52.4,Credit Card,Purchase
+TX-100319,C0095,2025-05-20,In-Store,-40.88,Cash,Refund
+TX-100320,C0070,2025-05-21,In-Store,61.74,Wallet,Purchase
+TX-100321,C0121,2025-05-21,In-Store,89.15,Debit Card,Purchase
+TX-100322,C0157,2025-05-23,Mobile App,37.83,Credit Card,Purchase
+TX-100323,C0050,2025-05-23,Online,49.93,Cash,Purchase
+TX-100324,C0015,2025-05-23,Mobile App,100.9,Debit Card,Purchase
+TX-100325,C0038,2025-05-23,Mobile App,20.32,Credit Card,Purchase
+TX-100326,C0002,2025-05-24,Mobile App,103.39,Debit Card,Purchase
+TX-100327,C0048,2025-05-24,In-Store,35.42,Cash,Purchase
+TX-100328,C0197,2025-05-24,Online,140.35,Wallet,Purchase
+TX-100329,C0068,2025-05-26,In-Store,36.13,Debit Card,Purchase
+TX-100330,C0027,2025-05-26,Mobile App,131.08,Wallet,Purchase
+TX-100331,C0173,2025-05-26,Mobile App,134.29,Wallet,Purchase
+TX-100332,C0045,2025-05-27,In-Store,68.24,Cash,Purchase
+TX-100333,C0101,2025-05-27,Mobile App,45.92,Cash,Purchase
+TX-100334,C0108,2025-05-27,Online,194.41,Wallet,Purchase
+TX-100335,C0074,2025-05-27,Online,20.91,Cash,Purchase
+TX-100336,C0141,2025-05-28,Online,-109.69,Credit Card,Refund
+TX-100337,C0014,2025-05-29,Online,83.73,Wallet,Purchase
+TX-100338,C0044,2025-05-29,Online,95.4,Credit Card,Purchase
+TX-100339,C0068,2025-05-30,In-Store,73.81,Credit Card,Purchase
+TX-100340,C0013,2025-05-30,In-Store,226.87,Credit Card,Purchase
+TX-100341,C0144,2025-05-30,Online,79.76,Cash,Purchase
+TX-100342,C0077,2025-05-31,Mobile App,102.03,Debit Card,Purchase
+TX-100343,C0128,2025-05-31,Mobile App,53.19,Debit Card,Purchase
+TX-100344,C0080,2025-06-01,Mobile App,65.53,Cash,Purchase
+TX-100345,C0085,2025-06-02,In-Store,39.56,Credit Card,Purchase
+TX-100346,C0011,2025-06-02,Online,67.54,Credit Card,Purchase
+TX-100347,C0058,2025-06-03,Mobile App,23.96,Cash,Purchase
+TX-100348,C0194,2025-06-03,In-Store,29.46,Debit Card,Purchase
+TX-100349,C0063,2025-06-04,Online,-34.92,Credit Card,Refund
+TX-100350,C0052,2025-06-04,Mobile App,107.9,Wallet,Purchase
+TX-100351,C0084,2025-06-04,Online,37.38,Debit Card,Purchase
+TX-100352,C0050,2025-06-05,Online,117.69,Credit Card,Purchase
+TX-100353,C0167,2025-06-05,In-Store,62.04,Wallet,Purchase
+TX-100354,C0191,2025-06-05,Online,29.77,Cash,Purchase
+TX-100355,C0025,2025-06-06,Mobile App,279.33,Credit Card,Purchase
+TX-100356,C0082,2025-06-06,In-Store,47.74,Debit Card,Purchase
+TX-100357,C0193,2025-06-07,Online,260.9,Cash,Purchase
+TX-100358,C0087,2025-06-07,Mobile App,135.71,Credit Card,Purchase
+TX-100359,C0146,2025-06-09,In-Store,58.95,Credit Card,Purchase
+TX-100360,C0118,2025-06-09,Online,199.65,Credit Card,Purchase
+TX-100361,C0049,2025-06-10,Mobile App,98.13,Wallet,Purchase
+TX-100362,C0196,2025-06-10,Mobile App,49.09,Wallet,Purchase
+TX-100363,C0011,2025-06-10,Mobile App,110.59,Wallet,Purchase
+TX-100364,C0098,2025-06-10,Mobile App,57.35,Debit Card,Purchase
+TX-100365,C0027,2025-06-11,In-Store,82.69,Cash,Purchase
+TX-100366,C0165,2025-06-12,In-Store,306.64,Debit Card,Purchase
+TX-100367,C0060,2025-06-12,Online,159.11,Debit Card,Purchase
+TX-100368,C0097,2025-06-12,In-Store,79.4,Debit Card,Purchase
+TX-100369,C0003,2025-06-12,Online,148.82,Wallet,Purchase
+TX-100370,C0197,2025-06-12,In-Store,266.53,Debit Card,Purchase
+TX-100371,C0002,2025-06-13,Online,87.74,Cash,Purchase
+TX-100372,C0097,2025-06-13,In-Store,86.75,Credit Card,Purchase
+TX-100373,C0096,2025-06-14,Mobile App,167.57,Wallet,Purchase
+TX-100374,C0135,2025-06-14,Online,21.74,Wallet,Purchase
+TX-100375,C0069,2025-06-14,In-Store,63.1,Cash,Purchase
+TX-100376,C0041,2025-06-15,Online,29.81,Credit Card,Purchase
+TX-100377,C0154,2025-06-16,Mobile App,-26.07,Wallet,Refund
+TX-100378,C0177,2025-06-16,Online,109.42,Credit Card,Purchase
+TX-100379,C0044,2025-06-17,Online,150.43,Wallet,Purchase
+TX-100380,C0189,2025-06-17,Online,27.66,Wallet,Purchase
+TX-100381,C0058,2025-06-17,Mobile App,64.24,Credit Card,Purchase
+TX-100382,C0076,2025-06-19,In-Store,132.97,Cash,Purchase
+TX-100383,C0033,2025-06-19,In-Store,-36.22,Credit Card,Refund
+TX-100384,C0025,2025-06-20,In-Store,109.86,Debit Card,Purchase
+TX-100385,C0041,2025-06-20,Online,300.76,Debit Card,Purchase
+TX-100386,C0053,2025-06-20,Online,73.27,Cash,Purchase
+TX-100387,C0106,2025-06-21,Online,15.12,Credit Card,Purchase
+TX-100388,C0143,2025-06-22,Online,48.01,Wallet,Purchase
+TX-100389,C0048,2025-06-22,Online,43.07,Debit Card,Purchase
+TX-100390,C0023,2025-06-24,In-Store,-89.87,Cash,Refund
+TX-100391,C0145,2025-06-24,In-Store,163.79,Credit Card,Purchase
+TX-100392,C0033,2025-06-24,Online,147.34,Credit Card,Purchase
+TX-100393,C0047,2025-06-24,Mobile App,48.28,Cash,Purchase
+TX-100394,C0025,2025-06-25,Online,102.85,Credit Card,Purchase
+TX-100395,C0024,2025-06-25,In-Store,132.89,Credit Card,Purchase
+TX-100396,C0024,2025-06-25,Mobile App,71.75,Debit Card,Purchase
+TX-100397,C0007,2025-06-26,In-Store,52.33,Cash,Purchase
+TX-100398,C0017,2025-06-26,Online,95.34,Wallet,Purchase
+TX-100399,C0073,2025-06-26,Mobile App,23.44,Cash,Purchase
+TX-100400,C0050,2025-06-27,Mobile App,32.3,Cash,Purchase
+TX-100401,C0005,2025-06-27,Mobile App,165.24,Cash,Purchase
+TX-100402,C0046,2025-06-27,In-Store,28.45,Cash,Purchase
+TX-100403,C0114,2025-06-27,Mobile App,181.61,Wallet,Purchase
+TX-100404,C0056,2025-06-28,Mobile App,188.75,Cash,Purchase
+TX-100405,C0025,2025-06-28,Online,150.75,Cash,Purchase
+TX-100406,C0004,2025-06-28,Mobile App,76.99,Debit Card,Purchase
+TX-100407,C0007,2025-06-29,In-Store,114.49,Wallet,Purchase
+TX-100408,C0058,2025-06-29,Online,30.26,Wallet,Purchase
+TX-100409,C0036,2025-06-29,In-Store,31.64,Wallet,Purchase
+TX-100410,C0029,2025-06-29,Mobile App,34.07,Wallet,Purchase
+TX-100411,C0134,2025-06-29,Online,272.02,Credit Card,Purchase
+TX-100412,C0050,2025-06-30,Online,140.65,Wallet,Purchase
+TX-100413,C0101,2025-06-30,Mobile App,9.7,Wallet,Purchase
+TX-100414,C0194,2025-06-30,Online,-16.18,Cash,Refund
+TX-100415,C0066,2025-07-01,Mobile App,55.21,Cash,Purchase
+TX-100416,C0014,2025-07-01,In-Store,105.67,Credit Card,Purchase
+TX-100417,C0087,2025-07-02,In-Store,24.18,Wallet,Purchase
+TX-100418,C0101,2025-07-02,In-Store,106.77,Credit Card,Purchase
+TX-100419,C0025,2025-07-03,Mobile App,78.58,Debit Card,Purchase
+TX-100420,C0041,2025-07-03,In-Store,495.76,Debit Card,Purchase
+TX-100421,C0116,2025-07-04,Mobile App,-24.07,Credit Card,Refund
+TX-100422,C0076,2025-07-04,Mobile App,167.03,Wallet,Purchase
+TX-100423,C0036,2025-07-05,Mobile App,38.28,Credit Card,Purchase
+TX-100424,C0151,2025-07-05,In-Store,33.92,Wallet,Purchase
+TX-100425,C0171,2025-07-05,Mobile App,33.33,Credit Card,Purchase
+TX-100426,C0024,2025-07-06,In-Store,17.17,Cash,Purchase
+TX-100427,C0027,2025-07-06,Mobile App,33.12,Wallet,Purchase
+TX-100428,C0060,2025-07-06,Online,74.57,Wallet,Purchase
+TX-100429,C0028,2025-07-08,In-Store,-81.51,Debit Card,Refund
+TX-100430,C0034,2025-07-08,Mobile App,45.14,Credit Card,Purchase
+TX-100431,C0114,2025-07-08,Mobile App,133.67,Cash,Purchase
+TX-100432,C0070,2025-07-08,In-Store,127.17,Credit Card,Purchase
+TX-100433,C0061,2025-07-09,Online,43.84,Cash,Purchase
+TX-100434,C0115,2025-07-09,Online,204.69,Cash,Purchase
+TX-100435,C0091,2025-07-09,In-Store,64.33,Credit Card,Purchase
+TX-100436,C0095,2025-07-10,Mobile App,47.4,Wallet,Purchase
+TX-100437,C0054,2025-07-11,Online,14.9,Debit Card,Purchase
+TX-100438,C0097,2025-07-11,Online,51.59,Credit Card,Purchase
+TX-100439,C0196,2025-07-11,Online,32.72,Credit Card,Purchase
+TX-100440,C0060,2025-07-12,Mobile App,29.19,Cash,Purchase
+TX-100441,C0145,2025-07-13,Mobile App,-15.7,Cash,Refund
+TX-100442,C0128,2025-07-13,Online,51.53,Credit Card,Purchase
+TX-100443,C0056,2025-07-14,Mobile App,240.02,Credit Card,Purchase
+TX-100444,C0198,2025-07-14,Online,116.69,Debit Card,Purchase
+TX-100445,C0028,2025-07-15,Mobile App,-20.57,Credit Card,Refund
+TX-100446,C0187,2025-07-15,In-Store,207.17,Wallet,Purchase
+TX-100447,C0004,2025-07-16,Online,31.02,Debit Card,Purchase
+TX-100448,C0150,2025-07-17,Mobile App,144.42,Cash,Purchase
+TX-100449,C0068,2025-07-18,In-Store,100.67,Wallet,Purchase
+TX-100450,C0176,2025-07-18,Mobile App,23.6,Wallet,Purchase
+TX-100451,C0137,2025-07-18,In-Store,229.37,Cash,Purchase
+TX-100452,C0033,2025-07-18,Mobile App,122.79,Debit Card,Purchase
+TX-100453,C0064,2025-07-18,Online,56.09,Credit Card,Purchase
+TX-100454,C0132,2025-07-19,In-Store,27.87,Debit Card,Purchase
+TX-100455,C0056,2025-07-19,Mobile App,-55.76,Wallet,Refund
+TX-100456,C0044,2025-07-19,In-Store,21.7,Credit Card,Purchase
+TX-100457,C0064,2025-07-20,Mobile App,28.83,Cash,Purchase
+TX-100458,C0023,2025-07-20,Online,79.29,Cash,Purchase
+TX-100459,C0096,2025-07-20,Mobile App,157.21,Wallet,Purchase
+TX-100460,C0068,2025-07-22,In-Store,94.68,Debit Card,Purchase
+TX-100461,C0007,2025-07-23,Mobile App,52.12,Cash,Purchase
+TX-100462,C0024,2025-07-23,Mobile App,108.67,Credit Card,Purchase
+TX-100463,C0075,2025-07-24,Online,77.32,Debit Card,Purchase
+TX-100464,C0131,2025-07-24,Mobile App,50.72,Wallet,Purchase
+TX-100465,C0004,2025-07-26,In-Store,29.18,Wallet,Purchase
+TX-100466,C0013,2025-07-26,Mobile App,89.69,Cash,Purchase
+TX-100467,C0015,2025-07-28,Online,-83.32,Cash,Refund
+TX-100468,C0047,2025-07-29,Online,67.91,Cash,Purchase
+TX-100469,C0034,2025-07-29,In-Store,204.64,Credit Card,Purchase
+TX-100470,C0112,2025-07-29,Online,98.42,Debit Card,Purchase
+TX-100471,C0017,2025-07-29,Online,179.79,Wallet,Purchase
+TX-100472,C0062,2025-07-31,Online,28.13,Wallet,Purchase
+TX-100473,C0078,2025-07-31,Mobile App,248.91,Wallet,Purchase
+TX-100474,C0053,2025-07-31,Mobile App,104.6,Debit Card,Purchase
+TX-100475,C0175,2025-08-01,Mobile App,95.58,Wallet,Purchase
+TX-100476,C0130,2025-08-01,In-Store,69.98,Cash,Purchase
+TX-100477,C0008,2025-08-02,Mobile App,8.9,Wallet,Purchase
+TX-100478,C0008,2025-08-02,In-Store,16.1,Debit Card,Purchase
+TX-100479,C0062,2025-08-03,Mobile App,107.32,Debit Card,Purchase
+TX-100480,C0014,2025-08-03,Mobile App,68.4,Credit Card,Purchase
+TX-100481,C0118,2025-08-04,Online,33.9,Credit Card,Purchase
+TX-100482,C0039,2025-08-04,Mobile App,29.7,Debit Card,Purchase
+TX-100483,C0142,2025-08-05,Online,58.21,Wallet,Purchase
+TX-100484,C0080,2025-08-05,Mobile App,231.24,Credit Card,Purchase
+TX-100485,C0063,2025-08-05,Mobile App,181.22,Cash,Purchase
+TX-100486,C0037,2025-08-07,Online,126.74,Wallet,Purchase
+TX-100487,C0157,2025-08-07,Mobile App,47.43,Debit Card,Purchase
+TX-100488,C0040,2025-08-07,In-Store,89.24,Credit Card,Purchase
+TX-100489,C0031,2025-08-07,Mobile App,128.08,Credit Card,Purchase
+TX-100490,C0048,2025-08-07,Online,131.98,Debit Card,Purchase
+TX-100491,C0117,2025-08-07,In-Store,99.17,Cash,Purchase
+TX-100492,C0097,2025-08-08,Mobile App,88.69,Cash,Purchase
+TX-100493,C0089,2025-08-09,Mobile App,223.21,Cash,Purchase
+TX-100494,C0001,2025-08-09,In-Store,225.8,Wallet,Purchase
+TX-100495,C0113,2025-08-09,In-Store,84.51,Debit Card,Purchase
+TX-100496,C0007,2025-08-09,In-Store,40.23,Debit Card,Purchase
+TX-100497,C0003,2025-08-09,Mobile App,72.87,Cash,Purchase
+TX-100498,C0032,2025-08-10,Mobile App,45.02,Credit Card,Purchase
+TX-100499,C0016,2025-08-11,Mobile App,69.76,Cash,Purchase
+TX-100500,C0159,2025-08-11,Online,52.82,Credit Card,Purchase
+TX-100501,C0068,2025-08-11,Online,73.71,Debit Card,Purchase
+TX-100502,C0031,2025-08-11,In-Store,395.66,Credit Card,Purchase
+TX-100503,C0011,2025-08-11,In-Store,88.89,Credit Card,Purchase
+TX-100504,C0136,2025-08-12,Mobile App,74.79,Credit Card,Purchase
+TX-100505,C0013,2025-08-13,Online,19.12,Wallet,Purchase
+TX-100506,C0090,2025-08-14,In-Store,92.09,Wallet,Purchase
+TX-100507,C0071,2025-08-14,Online,95.96,Cash,Purchase
+TX-100508,C0091,2025-08-16,Online,57.69,Credit Card,Purchase
+TX-100509,C0060,2025-08-17,Online,439.59,Wallet,Purchase
+TX-100510,C0098,2025-08-17,In-Store,48.63,Cash,Purchase
+TX-100511,C0071,2025-08-17,Online,60.08,Debit Card,Purchase
+TX-100512,C0172,2025-08-17,Online,98.0,Wallet,Purchase
+TX-100513,C0169,2025-08-18,Mobile App,86.91,Debit Card,Purchase
+TX-100514,C0088,2025-08-18,Mobile App,93.38,Credit Card,Purchase
+TX-100515,C0057,2025-08-19,In-Store,38.98,Wallet,Purchase
+TX-100516,C0187,2025-08-19,In-Store,40.71,Debit Card,Purchase
+TX-100517,C0026,2025-08-19,Online,-24.57,Credit Card,Refund
+TX-100518,C0094,2025-08-20,Online,45.36,Cash,Purchase
+TX-100519,C0032,2025-08-21,Online,45.6,Debit Card,Purchase
+TX-100520,C0046,2025-08-21,In-Store,22.01,Credit Card,Purchase
+TX-100521,C0151,2025-08-21,In-Store,53.41,Credit Card,Purchase
+TX-100522,C0154,2025-08-22,Online,95.85,Cash,Purchase
+TX-100523,C0044,2025-08-23,Mobile App,62.85,Cash,Purchase
+TX-100524,C0026,2025-08-23,In-Store,89.71,Debit Card,Purchase
+TX-100525,C0072,2025-08-24,Mobile App,46.46,Cash,Purchase
+TX-100526,C0135,2025-08-25,In-Store,285.83,Credit Card,Purchase
+TX-100527,C0017,2025-08-25,Mobile App,85.96,Debit Card,Purchase
+TX-100528,C0053,2025-08-25,In-Store,61.94,Wallet,Purchase
+TX-100529,C0137,2025-08-25,Online,67.02,Credit Card,Purchase
+TX-100530,C0053,2025-08-26,In-Store,17.16,Debit Card,Purchase
+TX-100531,C0104,2025-08-26,In-Store,92.56,Wallet,Purchase
+TX-100532,C0142,2025-08-28,Online,93.66,Wallet,Purchase
+TX-100533,C0072,2025-08-29,Online,70.11,Cash,Purchase
+TX-100534,C0020,2025-08-29,In-Store,66.96,Debit Card,Purchase
+TX-100535,C0159,2025-08-30,In-Store,45.79,Wallet,Purchase
+TX-100536,C0068,2025-08-30,Mobile App,-17.3,Cash,Refund
+TX-100537,C0023,2025-08-30,In-Store,140.86,Wallet,Purchase
+TX-100538,C0007,2025-08-31,In-Store,88.65,Cash,Purchase
+TX-100539,C0092,2025-08-31,In-Store,137.05,Credit Card,Purchase
+TX-100540,C0023,2025-09-01,Mobile App,49.84,Cash,Purchase
+TX-100541,C0049,2025-09-01,In-Store,92.51,Wallet,Purchase
+TX-100542,C0050,2025-09-01,Mobile App,159.01,Credit Card,Purchase
+TX-100543,C0188,2025-09-01,In-Store,84.11,Cash,Purchase
+TX-100544,C0020,2025-09-01,Mobile App,73.32,Credit Card,Purchase
+TX-100545,C0131,2025-09-01,In-Store,90.4,Debit Card,Purchase
+TX-100546,C0022,2025-09-02,In-Store,280.02,Debit Card,Purchase
+TX-100547,C0023,2025-09-02,Online,53.03,Debit Card,Purchase
+TX-100548,C0051,2025-09-02,Mobile App,30.44,Debit Card,Purchase
+TX-100549,C0005,2025-09-02,In-Store,25.69,Cash,Purchase
+TX-100550,C0029,2025-09-03,Mobile App,46.23,Wallet,Purchase
+TX-100551,C0066,2025-09-04,Mobile App,102.64,Cash,Purchase
+TX-100552,C0099,2025-09-04,In-Store,100.07,Credit Card,Purchase
+TX-100553,C0135,2025-09-05,Online,108.27,Credit Card,Purchase
+TX-100554,C0029,2025-09-05,Online,84.27,Wallet,Purchase
+TX-100555,C0051,2025-09-05,Online,93.76,Debit Card,Purchase
+TX-100556,C0060,2025-09-05,In-Store,30.84,Wallet,Purchase
+TX-100557,C0021,2025-09-07,Mobile App,89.41,Credit Card,Purchase
+TX-100558,C0019,2025-09-07,Online,46.74,Debit Card,Purchase
+TX-100559,C0012,2025-09-07,Online,234.55,Wallet,Purchase
+TX-100560,C0063,2025-09-07,Mobile App,129.3,Wallet,Purchase
+TX-100561,C0113,2025-09-08,In-Store,57.25,Cash,Purchase
+TX-100562,C0199,2025-09-08,Mobile App,123.95,Credit Card,Purchase
+TX-100563,C0134,2025-09-10,In-Store,240.23,Credit Card,Purchase
+TX-100564,C0087,2025-09-11,Mobile App,71.35,Debit Card,Purchase
+TX-100565,C0020,2025-09-11,In-Store,114.49,Cash,Purchase
+TX-100566,C0127,2025-09-12,Online,48.28,Wallet,Purchase
+TX-100567,C0031,2025-09-13,In-Store,-11.95,Wallet,Refund
+TX-100568,C0168,2025-09-13,Online,56.06,Wallet,Purchase
+TX-100569,C0019,2025-09-13,In-Store,18.11,Cash,Purchase
+TX-100570,C0001,2025-09-13,Online,122.56,Credit Card,Purchase
+TX-100571,C0094,2025-09-14,In-Store,37.59,Cash,Purchase
+TX-100572,C0088,2025-09-14,In-Store,112.19,Wallet,Purchase
+TX-100573,C0060,2025-09-14,In-Store,41.4,Wallet,Purchase
+TX-100574,C0025,2025-09-14,In-Store,58.61,Wallet,Purchase
+TX-100575,C0004,2025-09-15,Online,20.23,Wallet,Purchase
+TX-100576,C0094,2025-09-15,Online,244.55,Debit Card,Purchase
+TX-100577,C0036,2025-09-15,Mobile App,9.61,Credit Card,Purchase
+TX-100578,C0001,2025-09-16,Mobile App,67.63,Cash,Purchase
+TX-100579,C0163,2025-09-16,Online,148.37,Debit Card,Purchase
+TX-100580,C0191,2025-09-16,Mobile App,171.78,Cash,Purchase
+TX-100581,C0126,2025-09-17,In-Store,12.63,Credit Card,Purchase
+TX-100582,C0016,2025-09-19,Mobile App,117.86,Wallet,Purchase
+TX-100583,C0039,2025-09-20,In-Store,53.38,Cash,Purchase
+TX-100584,C0186,2025-09-20,In-Store,573.2,Wallet,Purchase
+TX-100585,C0146,2025-09-21,Online,43.43,Credit Card,Purchase
+TX-100586,C0091,2025-09-21,In-Store,188.59,Wallet,Purchase
+TX-100587,C0107,2025-09-21,In-Store,-19.14,Cash,Refund
+TX-100588,C0059,2025-09-22,In-Store,36.6,Credit Card,Purchase
+TX-100589,C0006,2025-09-23,Online,49.18,Debit Card,Purchase
+TX-100590,C0080,2025-09-23,In-Store,173.67,Wallet,Purchase
+TX-100591,C0111,2025-09-23,In-Store,60.33,Wallet,Purchase
+TX-100592,C0044,2025-09-23,In-Store,61.74,Debit Card,Purchase
+TX-100593,C0178,2025-09-23,Mobile App,13.34,Wallet,Purchase
+TX-100594,C0120,2025-09-24,Online,35.13,Credit Card,Purchase
+TX-100595,C0029,2025-09-25,In-Store,140.73,Cash,Purchase
+TX-100596,C0030,2025-09-25,Online,127.42,Debit Card,Purchase
+TX-100597,C0028,2025-09-26,In-Store,78.42,Cash,Purchase
+TX-100598,C0087,2025-09-26,Mobile App,39.68,Cash,Purchase
+TX-100599,C0092,2025-09-27,Mobile App,87.77,Credit Card,Purchase
+TX-100600,C0023,2025-09-27,In-Store,241.79,Debit Card,Purchase
+TX-100601,C0014,2025-09-28,Mobile App,72.88,Cash,Purchase
+TX-100602,C0174,2025-09-29,Mobile App,36.87,Wallet,Purchase
+TX-100603,C0103,2025-10-01,Online,149.3,Wallet,Purchase
+TX-100604,C0111,2025-10-02,In-Store,207.65,Debit Card,Purchase
+TX-100605,C0130,2025-10-02,In-Store,156.26,Cash,Purchase
+TX-100606,C0053,2025-10-02,Mobile App,72.25,Credit Card,Purchase
+TX-100607,C0003,2025-10-04,Mobile App,49.96,Credit Card,Purchase
+TX-100608,C0069,2025-10-04,In-Store,72.28,Credit Card,Purchase
+TX-100609,C0171,2025-10-04,Online,32.66,Credit Card,Purchase
+TX-100610,C0011,2025-10-04,Mobile App,57.05,Wallet,Purchase
+TX-100611,C0099,2025-10-05,Mobile App,113.56,Wallet,Purchase
+TX-100612,C0093,2025-10-05,Online,80.95,Wallet,Purchase
+TX-100613,C0077,2025-10-06,In-Store,32.22,Cash,Purchase
+TX-100614,C0041,2025-10-06,Mobile App,225.32,Credit Card,Purchase
+TX-100615,C0045,2025-10-06,In-Store,101.41,Debit Card,Purchase
+TX-100616,C0037,2025-10-07,In-Store,218.77,Credit Card,Purchase
+TX-100617,C0035,2025-10-07,In-Store,67.66,Credit Card,Purchase
+TX-100618,C0037,2025-10-07,In-Store,51.26,Cash,Purchase
+TX-100619,C0099,2025-10-08,Mobile App,32.91,Credit Card,Purchase
+TX-100620,C0050,2025-10-08,Online,35.5,Credit Card,Purchase
+TX-100621,C0196,2025-10-09,Mobile App,73.96,Wallet,Purchase
+TX-100622,C0059,2025-10-09,In-Store,49.84,Debit Card,Purchase
+TX-100623,C0050,2025-10-09,Online,136.26,Credit Card,Purchase
+TX-100624,C0001,2025-10-10,Mobile App,36.99,Debit Card,Purchase
+TX-100625,C0010,2025-10-11,Online,28.14,Cash,Purchase
+TX-100626,C0041,2025-10-12,In-Store,51.18,Debit Card,Purchase
+TX-100627,C0102,2025-10-13,Mobile App,90.13,Credit Card,Purchase
+TX-100628,C0110,2025-10-14,Online,44.63,Cash,Purchase
+TX-100629,C0088,2025-10-14,Online,49.49,Credit Card,Purchase
+TX-100630,C0045,2025-10-15,In-Store,18.49,Credit Card,Purchase
+TX-100631,C0013,2025-10-15,In-Store,62.71,Cash,Purchase
+TX-100632,C0144,2025-10-15,Online,106.97,Debit Card,Purchase
+TX-100633,C0016,2025-10-17,Mobile App,408.96,Credit Card,Purchase
+TX-100634,C0028,2025-10-17,Mobile App,30.69,Debit Card,Purchase
+TX-100635,C0099,2025-10-17,In-Store,-17.48,Credit Card,Refund
+TX-100636,C0097,2025-10-17,Mobile App,44.88,Cash,Purchase
+TX-100637,C0058,2025-10-18,In-Store,273.24,Debit Card,Purchase
+TX-100638,C0015,2025-10-19,Mobile App,160.21,Credit Card,Purchase
+TX-100639,C0061,2025-10-19,Online,500.72,Wallet,Purchase
+TX-100640,C0138,2025-10-20,In-Store,26.26,Debit Card,Purchase
+TX-100641,C0016,2025-10-20,Online,47.72,Debit Card,Purchase
+TX-100642,C0011,2025-10-22,Online,37.57,Debit Card,Purchase
+TX-100643,C0035,2025-10-24,Mobile App,111.49,Credit Card,Purchase
+TX-100644,C0018,2025-10-25,Mobile App,35.01,Cash,Purchase
+TX-100645,C0008,2025-10-25,Mobile App,76.35,Debit Card,Purchase
+TX-100646,C0032,2025-10-25,Online,-15.19,Wallet,Refund
+TX-100647,C0127,2025-10-26,Online,69.63,Wallet,Purchase
+TX-100648,C0130,2025-10-26,Mobile App,34.97,Credit Card,Purchase
+TX-100649,C0176,2025-10-26,Mobile App,50.08,Credit Card,Purchase
+TX-100650,C0047,2025-10-27,Online,106.68,Credit Card,Purchase
+TX-100651,C0119,2025-10-28,In-Store,40.97,Credit Card,Purchase
+TX-100652,C0176,2025-10-28,In-Store,118.36,Debit Card,Purchase
+TX-100653,C0177,2025-10-29,Mobile App,75.35,Credit Card,Purchase
+TX-100654,C0029,2025-10-29,Mobile App,26.26,Cash,Purchase
+TX-100655,C0129,2025-10-30,In-Store,111.94,Debit Card,Purchase
+TX-100656,C0031,2025-10-30,Online,98.91,Wallet,Purchase
+TX-100657,C0071,2025-10-31,In-Store,161.2,Wallet,Purchase
+TX-100658,C0049,2025-11-01,In-Store,45.56,Debit Card,Purchase
+TX-100659,C0009,2025-11-01,In-Store,95.67,Wallet,Purchase
+TX-100660,C0042,2025-11-01,Mobile App,30.24,Credit Card,Purchase
+TX-100661,C0093,2025-11-01,Mobile App,97.31,Credit Card,Purchase
+TX-100662,C0020,2025-11-04,In-Store,280.71,Debit Card,Purchase
+TX-100663,C0018,2025-11-04,Mobile App,69.63,Debit Card,Purchase
+TX-100664,C0040,2025-11-04,In-Store,65.89,Debit Card,Purchase
+TX-100665,C0131,2025-11-05,Mobile App,122.54,Credit Card,Purchase
+TX-100666,C0153,2025-11-06,In-Store,-31.51,Debit Card,Refund
+TX-100667,C0013,2025-11-06,In-Store,-16.93,Debit Card,Refund
+TX-100668,C0001,2025-11-06,Mobile App,271.63,Wallet,Purchase
+TX-100669,C0139,2025-11-07,Mobile App,14.5,Credit Card,Purchase
+TX-100670,C0037,2025-11-07,Online,13.83,Debit Card,Purchase
+TX-100671,C0149,2025-11-07,In-Store,-38.63,Wallet,Refund
+TX-100672,C0054,2025-11-08,Mobile App,331.67,Cash,Purchase
+TX-100673,C0153,2025-11-08,Mobile App,206.47,Wallet,Purchase
+TX-100674,C0050,2025-11-09,In-Store,41.75,Cash,Purchase
+TX-100675,C0087,2025-11-09,In-Store,32.06,Credit Card,Purchase
+TX-100676,C0055,2025-11-10,In-Store,124.0,Debit Card,Purchase
+TX-100677,C0174,2025-11-10,In-Store,108.14,Debit Card,Purchase
+TX-100678,C0059,2025-11-11,Mobile App,54.9,Cash,Purchase
+TX-100679,C0046,2025-11-12,In-Store,54.71,Cash,Purchase
+TX-100680,C0046,2025-11-12,In-Store,88.1,Wallet,Purchase
+TX-100681,C0022,2025-11-12,Mobile App,168.96,Cash,Purchase
+TX-100682,C0144,2025-11-13,In-Store,45.17,Debit Card,Purchase
+TX-100683,C0047,2025-11-13,Online,55.39,Wallet,Purchase
+TX-100684,C0048,2025-11-13,Online,59.07,Wallet,Purchase
+TX-100685,C0089,2025-11-14,In-Store,142.38,Debit Card,Purchase
+TX-100686,C0020,2025-11-15,Mobile App,66.21,Debit Card,Purchase
+TX-100687,C0048,2025-11-15,In-Store,53.07,Debit Card,Purchase
+TX-100688,C0153,2025-11-16,Online,26.78,Wallet,Purchase
+TX-100689,C0097,2025-11-16,Online,-11.89,Debit Card,Refund
+TX-100690,C0085,2025-11-16,Online,125.96,Wallet,Purchase
+TX-100691,C0042,2025-11-17,Mobile App,90.44,Debit Card,Purchase
+TX-100692,C0124,2025-11-17,Online,64.66,Credit Card,Purchase
+TX-100693,C0023,2025-11-18,Mobile App,41.27,Cash,Purchase
+TX-100694,C0033,2025-11-18,Online,51.36,Cash,Purchase
+TX-100695,C0129,2025-11-18,In-Store,86.24,Credit Card,Purchase
+TX-100696,C0050,2025-11-19,In-Store,94.55,Debit Card,Purchase
+TX-100697,C0070,2025-11-19,Mobile App,74.48,Credit Card,Purchase
+TX-100698,C0181,2025-11-21,Online,56.6,Credit Card,Purchase
+TX-100699,C0147,2025-11-21,Mobile App,73.9,Credit Card,Purchase
+TX-100700,C0065,2025-11-21,In-Store,-9.43,Cash,Refund
+TX-100701,C0010,2025-11-22,Online,56.15,Wallet,Purchase
+TX-100702,C0034,2025-11-22,Online,52.28,Wallet,Purchase
+TX-100703,C0121,2025-11-23,Online,27.36,Credit Card,Purchase
+TX-100704,C0174,2025-11-23,Online,60.94,Cash,Purchase
+TX-100705,C0081,2025-11-24,Mobile App,89.36,Wallet,Purchase
+TX-100706,C0034,2025-11-24,Mobile App,61.38,Debit Card,Purchase
+TX-100707,C0112,2025-11-24,Mobile App,-35.23,Credit Card,Refund
+TX-100708,C0067,2025-11-24,In-Store,31.29,Credit Card,Purchase
+TX-100709,C0082,2025-11-24,Online,121.23,Credit Card,Purchase
+TX-100710,C0118,2025-11-25,Online,127.99,Wallet,Purchase
+TX-100711,C0164,2025-11-26,Mobile App,65.91,Wallet,Purchase
+TX-100712,C0032,2025-11-26,In-Store,677.94,Credit Card,Purchase
+TX-100713,C0078,2025-11-27,Online,64.31,Credit Card,Purchase
+TX-100714,C0005,2025-11-27,Online,131.65,Cash,Purchase
+TX-100715,C0027,2025-11-27,Mobile App,-139.71,Credit Card,Refund
+TX-100716,C0056,2025-11-28,In-Store,277.33,Credit Card,Purchase
+TX-100717,C0137,2025-11-28,Mobile App,32.07,Debit Card,Purchase
+TX-100718,C0147,2025-11-28,Mobile App,55.06,Credit Card,Purchase
+TX-100719,C0126,2025-11-29,In-Store,115.12,Credit Card,Purchase
+TX-100720,C0116,2025-11-29,Mobile App,24.88,Cash,Purchase
+TX-100721,C0143,2025-11-29,Online,62.71,Wallet,Purchase
+TX-100722,C0106,2025-11-29,Mobile App,23.49,Debit Card,Purchase
+TX-100723,C0013,2025-11-30,Online,41.9,Cash,Purchase
+TX-100724,C0007,2025-11-30,Mobile App,21.77,Credit Card,Purchase
+TX-100725,C0002,2025-12-01,Mobile App,162.54,Credit Card,Purchase
+TX-100726,C0199,2025-12-01,Mobile App,57.61,Cash,Purchase
+TX-100727,C0038,2025-12-02,In-Store,83.61,Wallet,Purchase
+TX-100728,C0110,2025-12-02,Online,22.21,Credit Card,Purchase
+TX-100729,C0042,2025-12-02,In-Store,-165.48,Credit Card,Refund
+TX-100730,C0017,2025-12-02,Online,125.28,Wallet,Purchase
+TX-100731,C0188,2025-12-02,Mobile App,186.45,Wallet,Purchase
+TX-100732,C0007,2025-12-02,In-Store,145.92,Debit Card,Purchase
+TX-100733,C0059,2025-12-02,Mobile App,-10.36,Wallet,Refund
+TX-100734,C0056,2025-12-04,Mobile App,45.48,Wallet,Purchase
+TX-100735,C0033,2025-12-04,In-Store,55.65,Cash,Purchase
+TX-100736,C0034,2025-12-04,Mobile App,32.93,Credit Card,Purchase
+TX-100737,C0018,2025-12-04,Online,72.26,Credit Card,Purchase
+TX-100738,C0007,2025-12-04,Mobile App,140.63,Credit Card,Purchase
+TX-100739,C0118,2025-12-04,Online,26.4,Debit Card,Purchase
+TX-100740,C0058,2025-12-05,Online,66.17,Wallet,Purchase
+TX-100741,C0051,2025-12-05,Mobile App,-29.87,Wallet,Refund
+TX-100742,C0055,2025-12-06,Online,34.72,Debit Card,Purchase
+TX-100743,C0016,2025-12-06,Online,-22.64,Cash,Refund
+TX-100744,C0004,2025-12-07,Mobile App,176.65,Wallet,Purchase
+TX-100745,C0182,2025-12-07,In-Store,55.47,Wallet,Purchase
+TX-100746,C0006,2025-12-08,In-Store,38.64,Cash,Purchase
+TX-100747,C0149,2025-12-08,Online,83.75,Credit Card,Purchase
+TX-100748,C0125,2025-12-08,Mobile App,95.3,Credit Card,Purchase
+TX-100749,C0053,2025-12-09,Online,15.83,Credit Card,Purchase
+TX-100750,C0200,2025-12-09,Mobile App,-64.31,Wallet,Refund
+TX-100751,C0047,2025-12-10,Online,31.33,Credit Card,Purchase
+TX-100752,C0057,2025-12-10,Online,53.5,Wallet,Purchase
+TX-100753,C0038,2025-12-11,In-Store,171.96,Wallet,Purchase
+TX-100754,C0014,2025-12-11,Mobile App,23.86,Cash,Purchase
+TX-100755,C0034,2025-12-12,In-Store,-29.93,Cash,Refund
+TX-100756,C0089,2025-12-12,In-Store,101.03,Wallet,Purchase
+TX-100757,C0198,2025-12-12,Mobile App,45.9,Cash,Purchase
+TX-100758,C0038,2025-12-12,Mobile App,-11.97,Credit Card,Refund
+TX-100759,C0150,2025-12-13,Mobile App,218.77,Cash,Purchase
+TX-100760,C0096,2025-12-13,In-Store,154.79,Credit Card,Purchase
+TX-100761,C0136,2025-12-13,Mobile App,82.55,Debit Card,Purchase
+TX-100762,C0041,2025-12-14,In-Store,51.63,Wallet,Purchase
+TX-100763,C0021,2025-12-14,Mobile App,47.49,Debit Card,Purchase
+TX-100764,C0003,2025-12-14,Online,115.76,Debit Card,Purchase
+TX-100765,C0136,2025-12-15,Mobile App,-48.98,Debit Card,Refund
+TX-100766,C0148,2025-12-16,In-Store,-13.62,Wallet,Refund
+TX-100767,C0051,2025-12-17,Mobile App,259.23,Credit Card,Purchase
+TX-100768,C0060,2025-12-19,In-Store,116.58,Debit Card,Purchase
+TX-100769,C0030,2025-12-19,Online,76.08,Debit Card,Purchase
+TX-100770,C0198,2025-12-19,In-Store,45.39,Wallet,Purchase
+TX-100771,C0056,2025-12-20,Mobile App,110.48,Debit Card,Purchase
+TX-100772,C0015,2025-12-21,Mobile App,34.49,Cash,Purchase
+TX-100773,C0034,2025-12-21,Online,14.22,Credit Card,Purchase
+TX-100774,C0087,2025-12-22,Mobile App,30.96,Cash,Purchase
+TX-100775,C0055,2025-12-22,Mobile App,430.0,Credit Card,Purchase
+TX-100776,C0132,2025-12-22,In-Store,122.77,Credit Card,Purchase
+TX-100777,C0163,2025-12-22,Mobile App,87.11,Cash,Purchase
+TX-100778,C0057,2025-12-22,Online,136.77,Cash,Purchase
+TX-100779,C0198,2025-12-24,Mobile App,48.81,Credit Card,Purchase
+TX-100780,C0031,2025-12-24,In-Store,62.39,Credit Card,Purchase
+TX-100781,C0169,2025-12-24,In-Store,117.97,Debit Card,Purchase
+TX-100782,C0047,2025-12-24,In-Store,71.83,Debit Card,Purchase
+TX-100783,C0032,2025-12-25,In-Store,69.43,Debit Card,Purchase
+TX-100784,C0128,2025-12-25,In-Store,119.8,Credit Card,Purchase
+TX-100785,C0132,2025-12-25,Online,15.09,Wallet,Purchase
+TX-100786,C0011,2025-12-25,In-Store,79.23,Debit Card,Purchase
+TX-100787,C0023,2025-12-25,Online,182.52,Wallet,Purchase
+TX-100788,C0031,2025-12-26,Online,-64.45,Wallet,Refund
+TX-100789,C0021,2025-12-26,Mobile App,178.17,Wallet,Purchase
+TX-100790,C0115,2025-12-27,In-Store,226.84,Cash,Purchase
+TX-100791,C0125,2025-12-27,Online,-97.59,Debit Card,Refund
+TX-100792,C0004,2025-12-28,Mobile App,-50.68,Cash,Refund
+TX-100793,C0067,2025-12-29,Online,31.72,Cash,Purchase
+TX-100794,C0190,2025-12-29,Mobile App,62.05,Wallet,Purchase
+TX-100795,C0124,2025-12-29,Mobile App,29.52,Credit Card,Purchase
+TX-100796,C0001,2025-12-29,Mobile App,-33.23,Cash,Refund
+TX-100797,C0026,2025-12-29,Online,103.76,Wallet,Purchase
+TX-100798,C0041,2025-12-29,In-Store,92.6,Credit Card,Purchase
+TX-100799,C0150,2025-12-30,Online,157.51,Wallet,Purchase
+TX-100800,C0051,2025-12-30,Mobile App,18.38,Credit Card,Purchase

@@ -1,0 +1,601 @@
+ExpenseID,Date,Department,Category,Vendor,Amount,PaymentMode,SubmittedBy,Status
+EXP-0001,2025-01-01,Sales,Office Supplies,PaperPlus,249.11,Reimbursement,E1053,Approved
+EXP-0002,2025-01-01,Marketing,Marketing,AdReach Media,1037.67,Reimbursement,E1099,Approved
+EXP-0003,2025-01-01,IT,Utilities,AquaCity Water,342.16,Reimbursement,E1029,Approved
+EXP-0004,2025-01-02,HR,Office Supplies,Global Office Co,390.95,Bank Transfer,E1122,Approved
+EXP-0005,2025-01-04,Sales,Software,CloudSoft,993.14,Corporate Card,E1081,Approved
+EXP-0006,2025-01-05,Operations,Travel,SkyWays Airlines,863.0,Reimbursement,E1014,Approved
+EXP-0007,2025-01-06,Finance,Marketing,SocialBoost,3000.38,Reimbursement,E1046,Approved
+EXP-0008,2025-01-06,IT,Training,SkillUp Online,803.07,Reimbursement,E1044,Approved
+EXP-0009,2025-01-07,Marketing,Office Supplies,Global Office Co,279.49,Bank Transfer,E1113,Approved
+EXP-0010,2025-01-07,HR,Marketing,AdReach Media,3362.91,Reimbursement,E1001,Approved
+EXP-0011,2025-01-08,HR,Marketing,PrintWorks,3437.64,Bank Transfer,E1069,Approved
+EXP-0012,2025-01-08,Finance,Travel,CityStay Hotels,2426.29,Corporate Card,E1051,Approved
+EXP-0013,2025-01-08,Marketing,Software,DataSuite,719.89,Bank Transfer,E1014,Approved
+EXP-0014,2025-01-09,Marketing,Marketing,AdReach Media,4327.23,Reimbursement,E1133,Rejected
+EXP-0015,2025-01-09,HR,Office Supplies,PaperPlus,384.46,Corporate Card,E1115,Approved
+EXP-0016,2025-01-10,Operations,Utilities,FastNet ISP,187.26,Bank Transfer,E1130,Approved
+EXP-0017,2025-01-10,Finance,Marketing,AdReach Media,1398.63,Bank Transfer,E1130,Approved
+EXP-0018,2025-01-12,Marketing,Office Supplies,Global Office Co,141.99,Reimbursement,E1025,Approved
+EXP-0019,2025-01-12,Marketing,Office Supplies,PaperPlus,357.17,Reimbursement,E1055,Approved
+EXP-0020,2025-01-13,Sales,Marketing,PrintWorks,1497.3,Corporate Card,E1145,Approved
+EXP-0021,2025-01-13,IT,Marketing,PrintWorks,2915.53,Corporate Card,E1117,Approved
+EXP-0022,2025-01-13,IT,Software,DataSuite,1655.7,Reimbursement,E1148,Approved
+EXP-0023,2025-01-13,Operations,Utilities,FastNet ISP,807.68,Bank Transfer,E1033,Approved
+EXP-0024,2025-01-14,Finance,Travel,CityStay Hotels,1176.04,Reimbursement,E1091,Approved
+EXP-0025,2025-01-14,Marketing,Travel,CityStay Hotels,1377.61,Reimbursement,E1081,Approved
+EXP-0026,2025-01-14,Marketing,Marketing,SocialBoost,2570.6,Reimbursement,E1103,Approved
+EXP-0027,2025-01-15,Marketing,Office Supplies,Global Office Co,243.26,Reimbursement,E1140,Approved
+EXP-0028,2025-01-15,Finance,Travel,CityStay Hotels,1446.06,Reimbursement,E1073,Approved
+EXP-0029,2025-01-17,Finance,Office Supplies,PaperPlus,142.92,Bank Transfer,E1023,Approved
+EXP-0030,2025-01-19,IT,Marketing,AdReach Media,2285.76,Bank Transfer,E1098,Approved
+EXP-0031,2025-01-21,HR,Travel,RideNow Taxi,1702.07,Corporate Card,E1055,Approved
+EXP-0032,2025-01-21,Finance,Office Supplies,PaperPlus,143.38,Corporate Card,E1053,Approved
+EXP-0033,2025-01-21,Finance,Office Supplies,PaperPlus,370.48,Bank Transfer,E1049,Approved
+EXP-0034,2025-01-22,Sales,Software,DataSuite,110.5,Reimbursement,E1007,Approved
+EXP-0035,2025-01-22,Sales,Office Supplies,Global Office Co,65.08,Corporate Card,E1042,Approved
+EXP-0036,2025-01-23,Operations,Travel,RideNow Taxi,2391.71,Reimbursement,E1095,Approved
+EXP-0037,2025-01-23,HR,Travel,RideNow Taxi,350.71,Corporate Card,E1032,Approved
+EXP-0038,2025-01-23,Finance,Training,LearnPro Academy,682.0,Bank Transfer,E1103,Approved
+EXP-0039,2025-01-23,Sales,Marketing,AdReach Media,4153.76,Bank Transfer,E1078,Pending
+EXP-0040,2025-01-24,Marketing,Office Supplies,PaperPlus,51.1,Reimbursement,E1095,Approved
+EXP-0041,2025-01-25,Sales,Marketing,AdReach Media,2060.14,Bank Transfer,E1109,Approved
+EXP-0042,2025-01-25,HR,Software,CloudSoft,947.91,Bank Transfer,E1040,Approved
+EXP-0043,2025-01-26,Marketing,Office Supplies,Global Office Co,43.42,Corporate Card,E1123,Pending
+EXP-0044,2025-01-26,Finance,Marketing,PrintWorks,3275.03,Bank Transfer,E1120,Approved
+EXP-0045,2025-01-26,HR,Training,SkillUp Online,718.26,Corporate Card,E1122,Approved
+EXP-0046,2025-01-27,Sales,Travel,RideNow Taxi,1755.4,Corporate Card,E1045,Approved
+EXP-0047,2025-01-27,Finance,Office Supplies,Global Office Co,300.13,Corporate Card,E1134,Approved
+EXP-0048,2025-01-27,Sales,Travel,SkyWays Airlines,633.88,Corporate Card,E1068,Approved
+EXP-0049,2025-01-28,IT,Office Supplies,Global Office Co,277.86,Corporate Card,E1034,Approved
+EXP-0050,2025-01-29,IT,Travel,RideNow Taxi,1494.39,Bank Transfer,E1086,Approved
+EXP-0051,2025-01-29,Marketing,Travel,RideNow Taxi,2185.57,Reimbursement,E1046,Approved
+EXP-0052,2025-01-30,HR,Software,SecureNet,679.15,Corporate Card,E1044,Approved
+EXP-0053,2025-01-30,HR,Software,CloudSoft,775.64,Reimbursement,E1006,Pending
+EXP-0054,2025-01-30,IT,Marketing,SocialBoost,4536.46,Corporate Card,E1049,Approved
+EXP-0055,2025-02-01,Marketing,Training,LearnPro Academy,530.07,Bank Transfer,E1009,Approved
+EXP-0056,2025-02-01,Operations,Utilities,Metro Power,620.46,Corporate Card,E1068,Approved
+EXP-0057,2025-02-02,Marketing,Marketing,PrintWorks,1173.62,Reimbursement,E1129,Pending
+EXP-0058,2025-02-02,IT,Utilities,Metro Power,728.89,Corporate Card,E1145,Approved
+EXP-0059,2025-02-02,Marketing,Training,SkillUp Online,1969.01,Bank Transfer,E1118,Pending
+EXP-0060,2025-02-02,Finance,Travel,RideNow Taxi,1529.84,Corporate Card,E1149,Approved
+EXP-0061,2025-02-03,IT,Utilities,Metro Power,548.35,Corporate Card,E1025,Pending
+EXP-0062,2025-02-04,Finance,Training,SkillUp Online,510.08,Corporate Card,E1006,Approved
+EXP-0063,2025-02-04,Sales,Marketing,PrintWorks,719.24,Corporate Card,E1038,Approved
+EXP-0064,2025-02-05,Sales,Training,SkillUp Online,973.48,Bank Transfer,E1060,Approved
+EXP-0065,2025-02-05,HR,Training,LearnPro Academy,1948.41,Bank Transfer,E1026,Approved
+EXP-0066,2025-02-06,HR,Travel,SkyWays Airlines,430.0,Reimbursement,E1142,Rejected
+EXP-0067,2025-02-06,IT,Training,SkillUp Online,355.66,Reimbursement,E1039,Approved
+EXP-0068,2025-02-06,Operations,Software,CloudSoft,1399.36,Bank Transfer,E1072,Approved
+EXP-0069,2025-02-07,HR,Utilities,FastNet ISP,654.52,Reimbursement,E1085,Approved
+EXP-0070,2025-02-07,IT,Office Supplies,PaperPlus,90.57,Corporate Card,E1122,Approved
+EXP-0071,2025-02-08,Operations,Utilities,AquaCity Water,805.99,Bank Transfer,E1016,Approved
+EXP-0072,2025-02-09,Finance,Marketing,AdReach Media,3618.41,Reimbursement,E1027,Approved
+EXP-0073,2025-02-10,Marketing,Office Supplies,PaperPlus,272.23,Bank Transfer,E1117,Pending
+EXP-0074,2025-02-10,Sales,Utilities,FastNet ISP,770.58,Reimbursement,E1027,Approved
+EXP-0075,2025-02-10,HR,Office Supplies,PaperPlus,378.21,Corporate Card,E1008,Approved
+EXP-0076,2025-02-10,Finance,Training,SkillUp Online,1244.76,Bank Transfer,E1005,Approved
+EXP-0077,2025-02-10,IT,Office Supplies,Global Office Co,55.64,Corporate Card,E1074,Approved
+EXP-0078,2025-02-11,Sales,Travel,SkyWays Airlines,1072.89,Corporate Card,E1072,Approved
+EXP-0079,2025-02-14,Marketing,Software,SecureNet,1039.2,Bank Transfer,E1148,Approved
+EXP-0080,2025-02-16,Finance,Travel,CityStay Hotels,1303.51,Reimbursement,E1087,Approved
+EXP-0081,2025-02-16,Sales,Software,CloudSoft,525.53,Corporate Card,E1040,Approved
+EXP-0082,2025-02-16,Operations,Office Supplies,Global Office Co,388.28,Bank Transfer,E1020,Approved
+EXP-0083,2025-02-17,HR,Marketing,PrintWorks,501.76,Corporate Card,E1108,Approved
+EXP-0084,2025-02-17,Operations,Utilities,Metro Power,460.76,Bank Transfer,E1068,Approved
+EXP-0085,2025-02-17,Finance,Marketing,AdReach Media,1625.09,Bank Transfer,E1102,Approved
+EXP-0086,2025-02-18,IT,Utilities,Metro Power,649.6,Corporate Card,E1030,Approved
+EXP-0087,2025-02-19,Sales,Marketing,AdReach Media,3152.18,Corporate Card,E1040,Approved
+EXP-0088,2025-02-20,Finance,Travel,CityStay Hotels,1152.32,Bank Transfer,E1091,Rejected
+EXP-0089,2025-02-20,IT,Office Supplies,Global Office Co,357.95,Reimbursement,E1049,Approved
+EXP-0090,2025-02-20,Finance,Utilities,AquaCity Water,628.97,Reimbursement,E1062,Approved
+EXP-0091,2025-02-21,Operations,Utilities,Metro Power,699.56,Corporate Card,E1102,Approved
+EXP-0092,2025-02-22,IT,Travel,SkyWays Airlines,1552.17,Bank Transfer,E1001,Approved
+EXP-0093,2025-02-22,Operations,Utilities,AquaCity Water,1174.12,Reimbursement,E1081,Approved
+EXP-0094,2025-02-23,Operations,Travel,SkyWays Airlines,1627.82,Corporate Card,E1026,Approved
+EXP-0095,2025-02-24,Marketing,Software,DataSuite,418.37,Corporate Card,E1003,Approved
+EXP-0096,2025-02-25,HR,Utilities,Metro Power,741.48,Reimbursement,E1083,Approved
+EXP-0097,2025-02-26,Operations,Utilities,AquaCity Water,842.31,Reimbursement,E1016,Approved
+EXP-0098,2025-02-27,HR,Travel,CityStay Hotels,705.93,Corporate Card,E1102,Pending
+EXP-0099,2025-02-28,Operations,Office Supplies,PaperPlus,88.15,Corporate Card,E1120,Approved
+EXP-0100,2025-03-02,Sales,Office Supplies,PaperPlus,219.55,Reimbursement,E1093,Approved
+EXP-0101,2025-03-02,Sales,Travel,SkyWays Airlines,2066.49,Bank Transfer,E1005,Approved
+EXP-0102,2025-03-03,Sales,Training,LearnPro Academy,1613.1,Corporate Card,E1028,Approved
+EXP-0103,2025-03-03,Finance,Office Supplies,PaperPlus,305.04,Corporate Card,E1125,Approved
+EXP-0104,2025-03-03,Marketing,Marketing,PrintWorks,1963.84,Bank Transfer,E1111,Approved
+EXP-0105,2025-03-04,Finance,Travel,RideNow Taxi,1936.66,Reimbursement,E1004,Approved
+EXP-0106,2025-03-04,Marketing,Marketing,AdReach Media,717.88,Bank Transfer,E1065,Approved
+EXP-0107,2025-03-04,IT,Travel,CityStay Hotels,1224.04,Corporate Card,E1018,Pending
+EXP-0108,2025-03-05,Operations,Training,LearnPro Academy,935.72,Corporate Card,E1142,Approved
+EXP-0109,2025-03-05,Finance,Travel,RideNow Taxi,232.58,Reimbursement,E1050,Approved
+EXP-0110,2025-03-06,Marketing,Training,LearnPro Academy,984.92,Bank Transfer,E1124,Rejected
+EXP-0111,2025-03-06,HR,Utilities,AquaCity Water,560.97,Corporate Card,E1039,Approved
+EXP-0112,2025-03-07,HR,Travel,CityStay Hotels,1342.45,Bank Transfer,E1021,Approved
+EXP-0113,2025-03-07,HR,Software,SecureNet,661.3,Corporate Card,E1092,Approved
+EXP-0114,2025-03-08,IT,Travel,CityStay Hotels,1271.79,Corporate Card,E1089,Approved
+EXP-0115,2025-03-09,IT,Travel,RideNow Taxi,2414.43,Reimbursement,E1095,Approved
+EXP-0116,2025-03-10,IT,Office Supplies,PaperPlus,230.27,Reimbursement,E1137,Approved
+EXP-0117,2025-03-10,Operations,Travel,CityStay Hotels,236.68,Bank Transfer,E1004,Approved
+EXP-0118,2025-03-11,Marketing,Marketing,AdReach Media,1848.88,Reimbursement,E1131,Approved
+EXP-0119,2025-03-12,IT,Travel,CityStay Hotels,1791.52,Corporate Card,E1036,Approved
+EXP-0120,2025-03-12,HR,Software,SecureNet,147.69,Reimbursement,E1043,Approved
+EXP-0121,2025-03-13,IT,Training,SkillUp Online,1962.87,Corporate Card,E1008,Pending
+EXP-0122,2025-03-15,Finance,Office Supplies,Global Office Co,131.65,Reimbursement,E1100,Approved
+EXP-0123,2025-03-16,Operations,Software,SecureNet,337.35,Reimbursement,E1055,Approved
+EXP-0124,2025-03-16,Sales,Office Supplies,Global Office Co,60.24,Corporate Card,E1054,Approved
+EXP-0125,2025-03-17,Finance,Office Supplies,PaperPlus,319.21,Bank Transfer,E1129,Approved
+EXP-0126,2025-03-17,Finance,Travel,CityStay Hotels,1132.63,Bank Transfer,E1015,Approved
+EXP-0127,2025-03-20,IT,Travel,CityStay Hotels,2492.92,Bank Transfer,E1146,Approved
+EXP-0128,2025-03-21,Sales,Marketing,SocialBoost,2917.52,Bank Transfer,E1096,Pending
+EXP-0129,2025-03-22,Marketing,Software,DataSuite,1031.98,Corporate Card,E1045,Approved
+EXP-0130,2025-03-22,HR,Travel,CityStay Hotels,1455.31,Bank Transfer,E1142,Approved
+EXP-0131,2025-03-24,Finance,Software,DataSuite,1259.59,Corporate Card,E1057,Approved
+EXP-0132,2025-03-24,HR,Utilities,AquaCity Water,688.53,Corporate Card,E1117,Approved
+EXP-0133,2025-03-24,Sales,Training,LearnPro Academy,1985.65,Reimbursement,E1086,Approved
+EXP-0134,2025-03-25,HR,Marketing,PrintWorks,2800.42,Bank Transfer,E1084,Approved
+EXP-0135,2025-03-25,Sales,Travel,CityStay Hotels,1774.13,Bank Transfer,E1080,Approved
+EXP-0136,2025-03-25,Sales,Software,DataSuite,1706.16,Corporate Card,E1046,Approved
+EXP-0137,2025-03-26,IT,Utilities,Metro Power,600.94,Corporate Card,E1127,Approved
+EXP-0138,2025-03-27,Finance,Utilities,AquaCity Water,715.92,Reimbursement,E1066,Approved
+EXP-0139,2025-03-27,Sales,Office Supplies,Global Office Co,339.59,Bank Transfer,E1056,Approved
+EXP-0140,2025-03-27,Operations,Marketing,PrintWorks,3081.71,Bank Transfer,E1136,Approved
+EXP-0141,2025-03-28,Operations,Marketing,SocialBoost,2268.98,Reimbursement,E1029,Pending
+EXP-0142,2025-03-28,IT,Marketing,SocialBoost,3965.77,Bank Transfer,E1032,Approved
+EXP-0143,2025-03-30,HR,Marketing,PrintWorks,1576.46,Reimbursement,E1032,Approved
+EXP-0144,2025-03-30,IT,Software,DataSuite,1020.28,Bank Transfer,E1099,Pending
+EXP-0145,2025-03-30,Sales,Office Supplies,PaperPlus,36.76,Reimbursement,E1122,Approved
+EXP-0146,2025-04-01,IT,Utilities,AquaCity Water,273.39,Corporate Card,E1036,Approved
+EXP-0147,2025-04-02,IT,Utilities,FastNet ISP,713.32,Corporate Card,E1008,Approved
+EXP-0148,2025-04-02,Marketing,Travel,RideNow Taxi,1597.0,Bank Transfer,E1105,Approved
+EXP-0149,2025-04-03,Finance,Office Supplies,PaperPlus,349.27,Reimbursement,E1079,Approved
+EXP-0150,2025-04-04,HR,Office Supplies,Global Office Co,59.76,Bank Transfer,E1127,Approved
+EXP-0151,2025-04-04,Finance,Marketing,PrintWorks,635.24,Corporate Card,E1142,Approved
+EXP-0152,2025-04-04,IT,Software,DataSuite,617.25,Corporate Card,E1023,Approved
+EXP-0153,2025-04-04,IT,Travel,CityStay Hotels,1302.28,Bank Transfer,E1150,Pending
+EXP-0154,2025-04-04,Finance,Software,SecureNet,1355.14,Corporate Card,E1019,Approved
+EXP-0155,2025-04-04,HR,Training,LearnPro Academy,1537.99,Bank Transfer,E1081,Pending
+EXP-0156,2025-04-06,HR,Utilities,FastNet ISP,995.77,Corporate Card,E1092,Approved
+EXP-0157,2025-04-06,Sales,Software,CloudSoft,302.46,Bank Transfer,E1046,Approved
+EXP-0158,2025-04-07,Marketing,Travel,CityStay Hotels,1219.95,Corporate Card,E1006,Pending
+EXP-0159,2025-04-07,Finance,Travel,RideNow Taxi,2473.69,Bank Transfer,E1041,Approved
+EXP-0160,2025-04-08,Sales,Travel,RideNow Taxi,2247.69,Corporate Card,E1047,Approved
+EXP-0161,2025-04-09,Finance,Office Supplies,Global Office Co,94.78,Bank Transfer,E1050,Approved
+EXP-0162,2025-04-09,Sales,Office Supplies,PaperPlus,173.08,Bank Transfer,E1125,Approved
+EXP-0163,2025-04-09,HR,Training,LearnPro Academy,487.18,Bank Transfer,E1146,Approved
+EXP-0164,2025-04-12,IT,Office Supplies,PaperPlus,348.9,Reimbursement,E1104,Approved
+EXP-0165,2025-04-12,IT,Travel,SkyWays Airlines,1608.89,Bank Transfer,E1024,Approved
+EXP-0166,2025-04-13,Finance,Travel,RideNow Taxi,2149.47,Bank Transfer,E1087,Approved
+EXP-0167,2025-04-13,Operations,Office Supplies,PaperPlus,11.77,Reimbursement,E1069,Rejected
+EXP-0168,2025-04-13,Marketing,Marketing,PrintWorks,4141.91,Corporate Card,E1021,Approved
+EXP-0169,2025-04-14,HR,Office Supplies,PaperPlus,81.24,Corporate Card,E1093,Approved
+EXP-0170,2025-04-14,Operations,Office Supplies,PaperPlus,334.81,Reimbursement,E1130,Approved
+EXP-0171,2025-04-15,Sales,Training,LearnPro Academy,1606.46,Reimbursement,E1049,Approved
+EXP-0172,2025-04-16,Operations,Travel,CityStay Hotels,1912.49,Reimbursement,E1109,Approved
+EXP-0173,2025-04-16,IT,Marketing,PrintWorks,1344.12,Reimbursement,E1141,Approved
+EXP-0174,2025-04-18,Finance,Office Supplies,Global Office Co,282.6,Corporate Card,E1025,Approved
+EXP-0175,2025-04-19,Marketing,Office Supplies,PaperPlus,397.37,Corporate Card,E1046,Approved
+EXP-0176,2025-04-20,Sales,Office Supplies,PaperPlus,367.43,Corporate Card,E1081,Approved
+EXP-0177,2025-04-21,Marketing,Office Supplies,PaperPlus,259.7,Bank Transfer,E1048,Approved
+EXP-0178,2025-04-21,IT,Training,LearnPro Academy,1676.81,Bank Transfer,E1085,Rejected
+EXP-0179,2025-04-23,HR,Office Supplies,Global Office Co,238.98,Reimbursement,E1026,Approved
+EXP-0180,2025-04-23,Sales,Travel,RideNow Taxi,423.07,Bank Transfer,E1081,Approved
+EXP-0181,2025-04-24,IT,Travel,RideNow Taxi,2197.02,Bank Transfer,E1005,Approved
+EXP-0182,2025-04-26,Operations,Marketing,PrintWorks,761.72,Bank Transfer,E1092,Pending
+EXP-0183,2025-04-26,Finance,Travel,SkyWays Airlines,293.32,Corporate Card,E1108,Approved
+EXP-0184,2025-04-27,Marketing,Training,LearnPro Academy,1469.94,Corporate Card,E1068,Approved
+EXP-0185,2025-04-27,Marketing,Office Supplies,Global Office Co,79.05,Bank Transfer,E1008,Approved
+EXP-0186,2025-04-29,Marketing,Travel,RideNow Taxi,1928.31,Corporate Card,E1051,Approved
+EXP-0187,2025-04-29,HR,Software,CloudSoft,1785.27,Bank Transfer,E1071,Approved
+EXP-0188,2025-04-29,IT,Marketing,AdReach Media,415.63,Corporate Card,E1007,Approved
+EXP-0189,2025-04-30,Finance,Office Supplies,Global Office Co,150.13,Reimbursement,E1004,Approved
+EXP-0190,2025-04-30,Finance,Travel,RideNow Taxi,183.44,Reimbursement,E1140,Approved
+EXP-0191,2025-04-30,IT,Travel,SkyWays Airlines,2212.8,Reimbursement,E1103,Approved
+EXP-0192,2025-05-03,IT,Training,LearnPro Academy,1473.18,Reimbursement,E1095,Approved
+EXP-0193,2025-05-03,Finance,Marketing,PrintWorks,2292.58,Corporate Card,E1106,Approved
+EXP-0194,2025-05-03,IT,Office Supplies,PaperPlus,338.16,Corporate Card,E1108,Approved
+EXP-0195,2025-05-04,HR,Marketing,SocialBoost,2579.65,Reimbursement,E1138,Approved
+EXP-0196,2025-05-05,Sales,Training,LearnPro Academy,1273.06,Bank Transfer,E1059,Approved
+EXP-0197,2025-05-05,IT,Travel,SkyWays Airlines,718.36,Bank Transfer,E1051,Approved
+EXP-0198,2025-05-05,IT,Office Supplies,Global Office Co,286.41,Corporate Card,E1082,Approved
+EXP-0199,2025-05-06,HR,Marketing,SocialBoost,670.53,Bank Transfer,E1078,Approved
+EXP-0200,2025-05-06,Marketing,Marketing,AdReach Media,3656.24,Corporate Card,E1007,Approved
+EXP-0201,2025-05-06,HR,Software,SecureNet,703.89,Reimbursement,E1147,Approved
+EXP-0202,2025-05-07,HR,Utilities,AquaCity Water,1177.93,Reimbursement,E1121,Approved
+EXP-0203,2025-05-07,IT,Software,DataSuite,924.57,Corporate Card,E1018,Approved
+EXP-0204,2025-05-08,HR,Travel,CityStay Hotels,2422.03,Reimbursement,E1117,Approved
+EXP-0205,2025-05-09,Marketing,Software,CloudSoft,497.75,Bank Transfer,E1025,Pending
+EXP-0206,2025-05-09,IT,Software,DataSuite,1225.26,Reimbursement,E1063,Approved
+EXP-0207,2025-05-09,Marketing,Travel,SkyWays Airlines,2065.5,Bank Transfer,E1061,Approved
+EXP-0208,2025-05-11,Finance,Software,SecureNet,177.44,Reimbursement,E1091,Approved
+EXP-0209,2025-05-11,Marketing,Utilities,FastNet ISP,213.54,Reimbursement,E1060,Approved
+EXP-0210,2025-05-12,IT,Travel,CityStay Hotels,2314.32,Bank Transfer,E1121,Approved
+EXP-0211,2025-05-12,IT,Utilities,AquaCity Water,871.41,Bank Transfer,E1032,Approved
+EXP-0212,2025-05-12,Operations,Software,DataSuite,1299.02,Corporate Card,E1124,Approved
+EXP-0213,2025-05-13,Operations,Travel,RideNow Taxi,815.14,Corporate Card,E1105,Pending
+EXP-0214,2025-05-13,Sales,Training,LearnPro Academy,725.31,Bank Transfer,E1024,Approved
+EXP-0215,2025-05-14,Marketing,Office Supplies,Global Office Co,375.48,Corporate Card,E1120,Approved
+EXP-0216,2025-05-14,Operations,Travel,SkyWays Airlines,1699.79,Reimbursement,E1149,Pending
+EXP-0217,2025-05-15,Sales,Travel,RideNow Taxi,683.66,Reimbursement,E1046,Approved
+EXP-0218,2025-05-16,HR,Office Supplies,PaperPlus,76.42,Reimbursement,E1138,Approved
+EXP-0219,2025-05-17,Marketing,Training,LearnPro Academy,1014.43,Reimbursement,E1079,Approved
+EXP-0220,2025-05-17,Marketing,Marketing,AdReach Media,1341.34,Reimbursement,E1095,Approved
+EXP-0221,2025-05-19,IT,Utilities,Metro Power,231.43,Reimbursement,E1138,Approved
+EXP-0222,2025-05-19,Finance,Travel,SkyWays Airlines,198.16,Reimbursement,E1053,Approved
+EXP-0223,2025-05-19,Finance,Travel,CityStay Hotels,1333.51,Reimbursement,E1124,Approved
+EXP-0224,2025-05-19,Sales,Training,LearnPro Academy,715.12,Bank Transfer,E1007,Approved
+EXP-0225,2025-05-20,Finance,Training,SkillUp Online,386.11,Bank Transfer,E1078,Approved
+EXP-0226,2025-05-20,IT,Travel,CityStay Hotels,576.24,Corporate Card,E1140,Approved
+EXP-0227,2025-05-21,Finance,Travel,RideNow Taxi,1631.9,Corporate Card,E1085,Approved
+EXP-0228,2025-05-21,Sales,Training,SkillUp Online,1559.34,Reimbursement,E1074,Approved
+EXP-0229,2025-05-22,Sales,Training,SkillUp Online,1212.1,Corporate Card,E1021,Approved
+EXP-0230,2025-05-22,HR,Software,DataSuite,109.62,Corporate Card,E1106,Approved
+EXP-0231,2025-05-22,Sales,Travel,SkyWays Airlines,1497.84,Bank Transfer,E1142,Approved
+EXP-0232,2025-05-23,Operations,Training,LearnPro Academy,1885.97,Bank Transfer,E1012,Rejected
+EXP-0233,2025-05-24,Operations,Software,DataSuite,1045.98,Corporate Card,E1025,Approved
+EXP-0234,2025-05-24,Finance,Marketing,PrintWorks,3861.17,Reimbursement,E1096,Approved
+EXP-0235,2025-05-24,IT,Marketing,PrintWorks,2604.74,Corporate Card,E1100,Approved
+EXP-0236,2025-05-25,IT,Marketing,PrintWorks,4323.15,Reimbursement,E1136,Approved
+EXP-0237,2025-05-26,IT,Marketing,SocialBoost,2960.61,Bank Transfer,E1002,Approved
+EXP-0238,2025-05-26,Sales,Travel,RideNow Taxi,1359.68,Bank Transfer,E1144,Pending
+EXP-0239,2025-05-27,Sales,Training,LearnPro Academy,659.08,Reimbursement,E1039,Approved
+EXP-0240,2025-05-27,Sales,Travel,CityStay Hotels,731.65,Reimbursement,E1090,Approved
+EXP-0241,2025-05-28,HR,Marketing,SocialBoost,2631.55,Corporate Card,E1087,Pending
+EXP-0242,2025-05-28,Sales,Travel,CityStay Hotels,743.2,Reimbursement,E1109,Approved
+EXP-0243,2025-05-28,HR,Office Supplies,PaperPlus,298.73,Reimbursement,E1127,Approved
+EXP-0244,2025-05-28,Sales,Marketing,SocialBoost,1186.79,Bank Transfer,E1027,Approved
+EXP-0245,2025-05-29,Marketing,Office Supplies,Global Office Co,319.37,Bank Transfer,E1061,Approved
+EXP-0246,2025-05-29,IT,Software,DataSuite,1129.77,Reimbursement,E1070,Approved
+EXP-0247,2025-05-30,IT,Travel,SkyWays Airlines,83.52,Bank Transfer,E1001,Approved
+EXP-0248,2025-05-30,HR,Travel,RideNow Taxi,2173.15,Reimbursement,E1041,Pending
+EXP-0249,2025-05-30,IT,Office Supplies,Global Office Co,124.53,Bank Transfer,E1139,Approved
+EXP-0250,2025-05-31,IT,Training,SkillUp Online,1907.73,Reimbursement,E1147,Approved
+EXP-0251,2025-05-31,Finance,Training,LearnPro Academy,491.37,Reimbursement,E1114,Approved
+EXP-0252,2025-06-01,Operations,Office Supplies,PaperPlus,341.77,Bank Transfer,E1061,Approved
+EXP-0253,2025-06-01,Marketing,Software,CloudSoft,1275.13,Corporate Card,E1100,Approved
+EXP-0254,2025-06-01,Operations,Utilities,Metro Power,819.49,Reimbursement,E1100,Approved
+EXP-0255,2025-06-04,HR,Travel,SkyWays Airlines,345.61,Bank Transfer,E1007,Approved
+EXP-0256,2025-06-04,IT,Office Supplies,PaperPlus,92.52,Reimbursement,E1016,Approved
+EXP-0257,2025-06-04,Finance,Marketing,SocialBoost,1555.16,Corporate Card,E1085,Pending
+EXP-0258,2025-06-05,HR,Travel,CityStay Hotels,959.01,Reimbursement,E1038,Approved
+EXP-0259,2025-06-05,Sales,Marketing,PrintWorks,4232.79,Bank Transfer,E1052,Approved
+EXP-0260,2025-06-05,IT,Software,SecureNet,814.33,Reimbursement,E1060,Approved
+EXP-0261,2025-06-05,Marketing,Marketing,SocialBoost,3353.87,Corporate Card,E1046,Approved
+EXP-0262,2025-06-06,Operations,Software,CloudSoft,1699.76,Bank Transfer,E1112,Approved
+EXP-0263,2025-06-06,Finance,Office Supplies,Global Office Co,139.7,Corporate Card,E1009,Approved
+EXP-0264,2025-06-07,Finance,Training,SkillUp Online,628.92,Reimbursement,E1108,Approved
+EXP-0265,2025-06-08,HR,Marketing,PrintWorks,2981.62,Bank Transfer,E1127,Approved
+EXP-0266,2025-06-08,Marketing,Utilities,FastNet ISP,596.88,Corporate Card,E1144,Approved
+EXP-0267,2025-06-08,Marketing,Travel,SkyWays Airlines,2156.15,Corporate Card,E1100,Approved
+EXP-0268,2025-06-08,Operations,Software,SecureNet,1246.14,Corporate Card,E1135,Approved
+EXP-0269,2025-06-09,Sales,Office Supplies,Global Office Co,102.06,Bank Transfer,E1074,Approved
+EXP-0270,2025-06-09,Marketing,Office Supplies,PaperPlus,306.28,Bank Transfer,E1095,Pending
+EXP-0271,2025-06-10,HR,Travel,RideNow Taxi,899.96,Corporate Card,E1124,Approved
+EXP-0272,2025-06-11,Operations,Travel,SkyWays Airlines,353.45,Corporate Card,E1037,Approved
+EXP-0273,2025-06-11,Operations,Office Supplies,PaperPlus,175.03,Corporate Card,E1138,Approved
+EXP-0274,2025-06-11,HR,Office Supplies,Global Office Co,377.95,Bank Transfer,E1067,Approved
+EXP-0275,2025-06-12,Finance,Travel,RideNow Taxi,1731.49,Bank Transfer,E1047,Approved
+EXP-0276,2025-06-12,Marketing,Marketing,SocialBoost,645.97,Bank Transfer,E1003,Approved
+EXP-0277,2025-06-12,Operations,Office Supplies,Global Office Co,250.11,Corporate Card,E1092,Rejected
+EXP-0278,2025-06-12,IT,Travel,SkyWays Airlines,2099.81,Corporate Card,E1094,Approved
+EXP-0279,2025-06-13,IT,Office Supplies,Global Office Co,312.05,Corporate Card,E1046,Approved
+EXP-0280,2025-06-13,HR,Office Supplies,Global Office Co,10.25,Corporate Card,E1032,Approved
+EXP-0281,2025-06-14,Marketing,Utilities,Metro Power,838.2,Bank Transfer,E1066,Pending
+EXP-0282,2025-06-14,Marketing,Marketing,PrintWorks,241.35,Corporate Card,E1024,Approved
+EXP-0283,2025-06-14,IT,Software,DataSuite,1074.97,Reimbursement,E1070,Pending
+EXP-0284,2025-06-14,Operations,Marketing,AdReach Media,289.79,Reimbursement,E1025,Pending
+EXP-0285,2025-06-14,Finance,Travel,SkyWays Airlines,1036.62,Corporate Card,E1070,Rejected
+EXP-0286,2025-06-15,Sales,Office Supplies,Global Office Co,113.24,Reimbursement,E1011,Approved
+EXP-0287,2025-06-16,Operations,Software,CloudSoft,545.16,Bank Transfer,E1060,Approved
+EXP-0288,2025-06-16,Operations,Software,SecureNet,754.47,Reimbursement,E1125,Approved
+EXP-0289,2025-06-17,Operations,Travel,SkyWays Airlines,1752.11,Bank Transfer,E1054,Approved
+EXP-0290,2025-06-18,Marketing,Utilities,FastNet ISP,568.09,Reimbursement,E1057,Approved
+EXP-0291,2025-06-18,Marketing,Travel,RideNow Taxi,1207.15,Bank Transfer,E1037,Approved
+EXP-0292,2025-06-19,Marketing,Software,DataSuite,1740.9,Reimbursement,E1086,Approved
+EXP-0293,2025-06-21,HR,Office Supplies,PaperPlus,277.87,Corporate Card,E1034,Approved
+EXP-0294,2025-06-21,IT,Office Supplies,Global Office Co,256.12,Corporate Card,E1015,Approved
+EXP-0295,2025-06-22,HR,Software,CloudSoft,1467.98,Reimbursement,E1121,Approved
+EXP-0296,2025-06-22,Finance,Marketing,AdReach Media,2349.13,Reimbursement,E1038,Approved
+EXP-0297,2025-06-22,Marketing,Marketing,AdReach Media,4706.82,Reimbursement,E1115,Approved
+EXP-0298,2025-06-23,HR,Marketing,PrintWorks,2770.08,Reimbursement,E1039,Pending
+EXP-0299,2025-06-24,IT,Travel,CityStay Hotels,2238.65,Reimbursement,E1043,Approved
+EXP-0300,2025-06-24,Sales,Marketing,SocialBoost,4854.92,Bank Transfer,E1069,Approved
+EXP-0301,2025-06-25,IT,Marketing,AdReach Media,1947.59,Reimbursement,E1065,Pending
+EXP-0302,2025-06-25,Marketing,Office Supplies,Global Office Co,79.4,Bank Transfer,E1149,Approved
+EXP-0303,2025-06-25,HR,Travel,RideNow Taxi,1117.86,Bank Transfer,E1096,Approved
+EXP-0304,2025-06-25,Operations,Training,SkillUp Online,1458.84,Corporate Card,E1014,Pending
+EXP-0305,2025-06-26,IT,Office Supplies,PaperPlus,196.87,Bank Transfer,E1042,Approved
+EXP-0306,2025-06-26,IT,Software,SecureNet,1608.42,Bank Transfer,E1096,Approved
+EXP-0307,2025-06-28,Finance,Office Supplies,Global Office Co,316.25,Reimbursement,E1011,Approved
+EXP-0308,2025-06-29,Operations,Marketing,PrintWorks,1062.32,Reimbursement,E1047,Approved
+EXP-0309,2025-06-29,IT,Office Supplies,Global Office Co,387.21,Reimbursement,E1062,Rejected
+EXP-0310,2025-06-30,Finance,Travel,CityStay Hotels,1019.25,Corporate Card,E1042,Approved
+EXP-0311,2025-06-30,HR,Training,LearnPro Academy,1419.44,Bank Transfer,E1124,Approved
+EXP-0312,2025-06-30,Sales,Utilities,FastNet ISP,160.4,Bank Transfer,E1034,Approved
+EXP-0313,2025-06-30,HR,Travel,SkyWays Airlines,376.75,Reimbursement,E1065,Approved
+EXP-0314,2025-07-01,Finance,Travel,RideNow Taxi,1163.38,Corporate Card,E1042,Approved
+EXP-0315,2025-07-01,IT,Training,SkillUp Online,285.93,Corporate Card,E1018,Approved
+EXP-0316,2025-07-01,Sales,Training,LearnPro Academy,1280.68,Reimbursement,E1142,Approved
+EXP-0317,2025-07-02,Finance,Software,DataSuite,490.41,Bank Transfer,E1040,Approved
+EXP-0318,2025-07-02,Sales,Software,DataSuite,1273.91,Reimbursement,E1079,Approved
+EXP-0319,2025-07-04,Sales,Utilities,FastNet ISP,720.18,Corporate Card,E1062,Approved
+EXP-0320,2025-07-04,Finance,Travel,CityStay Hotels,591.54,Reimbursement,E1087,Rejected
+EXP-0321,2025-07-05,HR,Office Supplies,PaperPlus,265.51,Bank Transfer,E1064,Approved
+EXP-0322,2025-07-05,Operations,Marketing,AdReach Media,1797.2,Bank Transfer,E1049,Approved
+EXP-0323,2025-07-05,Marketing,Marketing,SocialBoost,284.67,Bank Transfer,E1140,Approved
+EXP-0324,2025-07-05,HR,Utilities,FastNet ISP,1179.74,Bank Transfer,E1079,Approved
+EXP-0325,2025-07-06,Sales,Office Supplies,PaperPlus,157.25,Corporate Card,E1132,Approved
+EXP-0326,2025-07-07,Marketing,Training,SkillUp Online,184.13,Corporate Card,E1112,Approved
+EXP-0327,2025-07-07,HR,Travel,SkyWays Airlines,279.88,Bank Transfer,E1078,Approved
+EXP-0328,2025-07-08,Finance,Software,SecureNet,855.62,Reimbursement,E1147,Approved
+EXP-0329,2025-07-10,Marketing,Training,SkillUp Online,1101.2,Bank Transfer,E1072,Approved
+EXP-0330,2025-07-12,Operations,Training,LearnPro Academy,415.71,Bank Transfer,E1080,Approved
+EXP-0331,2025-07-13,HR,Marketing,PrintWorks,966.35,Bank Transfer,E1086,Approved
+EXP-0332,2025-07-13,Operations,Training,LearnPro Academy,838.24,Reimbursement,E1045,Approved
+EXP-0333,2025-07-14,Marketing,Training,LearnPro Academy,1811.87,Bank Transfer,E1056,Approved
+EXP-0334,2025-07-14,Sales,Training,SkillUp Online,1957.0,Reimbursement,E1140,Approved
+EXP-0335,2025-07-16,Sales,Software,SecureNet,488.35,Corporate Card,E1146,Pending
+EXP-0336,2025-07-16,Operations,Office Supplies,PaperPlus,43.47,Bank Transfer,E1001,Pending
+EXP-0337,2025-07-17,Finance,Travel,SkyWays Airlines,995.24,Reimbursement,E1100,Approved
+EXP-0338,2025-07-17,Finance,Travel,CityStay Hotels,153.24,Reimbursement,E1121,Approved
+EXP-0339,2025-07-17,IT,Marketing,PrintWorks,4876.71,Bank Transfer,E1092,Approved
+EXP-0340,2025-07-18,Finance,Software,SecureNet,1555.63,Bank Transfer,E1135,Approved
+EXP-0341,2025-07-18,HR,Office Supplies,PaperPlus,283.8,Bank Transfer,E1034,Approved
+EXP-0342,2025-07-19,Sales,Software,SecureNet,1649.5,Corporate Card,E1103,Approved
+EXP-0343,2025-07-19,HR,Marketing,PrintWorks,277.15,Corporate Card,E1113,Pending
+EXP-0344,2025-07-20,IT,Marketing,PrintWorks,3735.89,Corporate Card,E1038,Approved
+EXP-0345,2025-07-20,IT,Software,CloudSoft,1010.92,Corporate Card,E1064,Approved
+EXP-0346,2025-07-20,Finance,Training,LearnPro Academy,572.78,Corporate Card,E1110,Pending
+EXP-0347,2025-07-22,Operations,Travel,CityStay Hotels,621.97,Bank Transfer,E1040,Pending
+EXP-0348,2025-07-23,IT,Travel,CityStay Hotels,1735.99,Reimbursement,E1023,Approved
+EXP-0349,2025-07-23,Marketing,Travel,RideNow Taxi,1113.92,Reimbursement,E1068,Approved
+EXP-0350,2025-07-23,Operations,Office Supplies,PaperPlus,377.78,Bank Transfer,E1083,Approved
+EXP-0351,2025-07-24,Finance,Utilities,FastNet ISP,492.48,Corporate Card,E1090,Pending
+EXP-0352,2025-07-24,Sales,Office Supplies,Global Office Co,336.46,Bank Transfer,E1034,Approved
+EXP-0353,2025-07-25,Operations,Software,DataSuite,1249.23,Bank Transfer,E1064,Pending
+EXP-0354,2025-07-26,IT,Travel,SkyWays Airlines,2499.77,Bank Transfer,E1005,Approved
+EXP-0355,2025-07-26,HR,Training,LearnPro Academy,300.85,Bank Transfer,E1065,Rejected
+EXP-0356,2025-07-28,IT,Marketing,PrintWorks,1566.16,Bank Transfer,E1084,Approved
+EXP-0357,2025-07-28,Finance,Travel,CityStay Hotels,1603.0,Bank Transfer,E1051,Approved
+EXP-0358,2025-07-29,Marketing,Marketing,AdReach Media,4763.55,Corporate Card,E1028,Pending
+EXP-0359,2025-07-29,Operations,Training,LearnPro Academy,1606.07,Corporate Card,E1062,Pending
+EXP-0360,2025-07-30,Marketing,Marketing,SocialBoost,4640.45,Corporate Card,E1100,Pending
+EXP-0361,2025-07-31,Operations,Marketing,PrintWorks,3822.18,Corporate Card,E1108,Approved
+EXP-0362,2025-07-31,HR,Office Supplies,Global Office Co,343.44,Bank Transfer,E1138,Approved
+EXP-0363,2025-08-01,HR,Software,DataSuite,743.68,Reimbursement,E1105,Approved
+EXP-0364,2025-08-02,Marketing,Travel,CityStay Hotels,2057.68,Corporate Card,E1076,Approved
+EXP-0365,2025-08-03,Marketing,Travel,SkyWays Airlines,2186.94,Corporate Card,E1051,Approved
+EXP-0366,2025-08-04,Operations,Utilities,FastNet ISP,258.83,Reimbursement,E1118,Approved
+EXP-0367,2025-08-04,IT,Marketing,PrintWorks,1477.21,Corporate Card,E1003,Approved
+EXP-0368,2025-08-04,Finance,Travel,RideNow Taxi,2217.08,Bank Transfer,E1069,Pending
+EXP-0369,2025-08-05,Operations,Travel,SkyWays Airlines,1672.95,Corporate Card,E1145,Approved
+EXP-0370,2025-08-05,Sales,Software,CloudSoft,640.1,Corporate Card,E1107,Approved
+EXP-0371,2025-08-05,Operations,Marketing,AdReach Media,2451.76,Corporate Card,E1063,Approved
+EXP-0372,2025-08-06,Marketing,Marketing,PrintWorks,885.58,Bank Transfer,E1042,Approved
+EXP-0373,2025-08-07,Finance,Travel,RideNow Taxi,2170.3,Reimbursement,E1039,Approved
+EXP-0374,2025-08-07,Marketing,Marketing,SocialBoost,1624.37,Reimbursement,E1080,Approved
+EXP-0375,2025-08-07,Operations,Software,CloudSoft,446.7,Bank Transfer,E1005,Approved
+EXP-0376,2025-08-07,Sales,Utilities,Metro Power,1030.86,Reimbursement,E1105,Approved
+EXP-0377,2025-08-07,Finance,Office Supplies,Global Office Co,219.76,Reimbursement,E1113,Approved
+EXP-0378,2025-08-08,Sales,Training,SkillUp Online,661.78,Corporate Card,E1058,Approved
+EXP-0379,2025-08-08,Operations,Travel,RideNow Taxi,105.35,Reimbursement,E1115,Approved
+EXP-0380,2025-08-08,Sales,Utilities,AquaCity Water,669.58,Reimbursement,E1114,Approved
+EXP-0381,2025-08-08,Sales,Marketing,SocialBoost,4442.5,Corporate Card,E1020,Approved
+EXP-0382,2025-08-08,Operations,Software,CloudSoft,1032.68,Bank Transfer,E1086,Approved
+EXP-0383,2025-08-09,HR,Office Supplies,Global Office Co,106.06,Bank Transfer,E1121,Approved
+EXP-0384,2025-08-10,HR,Office Supplies,Global Office Co,254.59,Bank Transfer,E1098,Approved
+EXP-0385,2025-08-10,Operations,Marketing,SocialBoost,3731.7,Bank Transfer,E1085,Pending
+EXP-0386,2025-08-11,Marketing,Marketing,AdReach Media,2691.28,Bank Transfer,E1045,Approved
+EXP-0387,2025-08-11,Operations,Office Supplies,Global Office Co,51.98,Corporate Card,E1100,Rejected
+EXP-0388,2025-08-12,Operations,Software,SecureNet,468.38,Reimbursement,E1036,Approved
+EXP-0389,2025-08-12,HR,Software,DataSuite,230.66,Corporate Card,E1105,Approved
+EXP-0390,2025-08-13,HR,Training,SkillUp Online,125.33,Corporate Card,E1087,Rejected
+EXP-0391,2025-08-14,HR,Travel,SkyWays Airlines,1551.65,Bank Transfer,E1003,Approved
+EXP-0392,2025-08-16,Finance,Travel,CityStay Hotels,2129.86,Reimbursement,E1101,Approved
+EXP-0393,2025-08-16,IT,Utilities,Metro Power,229.83,Corporate Card,E1063,Approved
+EXP-0394,2025-08-17,Finance,Training,LearnPro Academy,192.3,Bank Transfer,E1025,Approved
+EXP-0395,2025-08-17,HR,Travel,SkyWays Airlines,1360.7,Corporate Card,E1100,Approved
+EXP-0396,2025-08-18,HR,Office Supplies,Global Office Co,180.4,Reimbursement,E1019,Pending
+EXP-0397,2025-08-18,Finance,Marketing,SocialBoost,2075.25,Corporate Card,E1077,Pending
+EXP-0398,2025-08-20,Marketing,Marketing,SocialBoost,1569.61,Corporate Card,E1057,Approved
+EXP-0399,2025-08-21,Operations,Software,CloudSoft,195.02,Reimbursement,E1093,Approved
+EXP-0400,2025-08-22,Sales,Office Supplies,Global Office Co,344.41,Bank Transfer,E1087,Pending
+EXP-0401,2025-08-23,IT,Training,SkillUp Online,1229.66,Corporate Card,E1112,Approved
+EXP-0402,2025-08-23,Marketing,Marketing,SocialBoost,4733.58,Reimbursement,E1099,Approved
+EXP-0403,2025-08-26,IT,Training,LearnPro Academy,267.4,Bank Transfer,E1137,Approved
+EXP-0404,2025-08-26,Sales,Marketing,PrintWorks,2915.81,Corporate Card,E1068,Approved
+EXP-0405,2025-08-27,Marketing,Travel,CityStay Hotels,217.84,Bank Transfer,E1139,Approved
+EXP-0406,2025-08-28,HR,Office Supplies,Global Office Co,37.53,Corporate Card,E1073,Rejected
+EXP-0407,2025-08-28,Marketing,Travel,SkyWays Airlines,2389.47,Corporate Card,E1103,Approved
+EXP-0408,2025-08-28,Sales,Marketing,PrintWorks,2791.38,Bank Transfer,E1075,Approved
+EXP-0409,2025-08-29,Operations,Travel,RideNow Taxi,1912.63,Reimbursement,E1111,Approved
+EXP-0410,2025-08-30,Sales,Office Supplies,PaperPlus,369.43,Corporate Card,E1075,Approved
+EXP-0411,2025-08-30,IT,Software,DataSuite,822.79,Corporate Card,E1053,Approved
+EXP-0412,2025-08-30,HR,Travel,RideNow Taxi,1350.39,Corporate Card,E1088,Approved
+EXP-0413,2025-09-01,IT,Office Supplies,PaperPlus,209.98,Reimbursement,E1130,Approved
+EXP-0414,2025-09-01,HR,Training,SkillUp Online,1809.27,Bank Transfer,E1150,Approved
+EXP-0415,2025-09-01,Finance,Travel,RideNow Taxi,2256.35,Reimbursement,E1021,Approved
+EXP-0416,2025-09-03,HR,Marketing,SocialBoost,489.39,Corporate Card,E1129,Approved
+EXP-0417,2025-09-03,Sales,Travel,SkyWays Airlines,1268.31,Reimbursement,E1127,Approved
+EXP-0418,2025-09-03,Marketing,Utilities,FastNet ISP,262.95,Corporate Card,E1088,Approved
+EXP-0419,2025-09-03,Finance,Office Supplies,PaperPlus,149.61,Corporate Card,E1037,Approved
+EXP-0420,2025-09-04,Sales,Training,LearnPro Academy,253.8,Corporate Card,E1047,Approved
+EXP-0421,2025-09-05,Operations,Utilities,AquaCity Water,707.54,Corporate Card,E1067,Approved
+EXP-0422,2025-09-05,Marketing,Travel,CityStay Hotels,2178.88,Reimbursement,E1071,Approved
+EXP-0423,2025-09-05,Marketing,Utilities,Metro Power,609.98,Bank Transfer,E1144,Approved
+EXP-0424,2025-09-06,HR,Travel,SkyWays Airlines,1760.8,Bank Transfer,E1031,Approved
+EXP-0425,2025-09-06,Operations,Office Supplies,Global Office Co,268.53,Reimbursement,E1020,Approved
+EXP-0426,2025-09-09,HR,Software,DataSuite,1788.44,Bank Transfer,E1118,Approved
+EXP-0427,2025-09-10,Operations,Marketing,PrintWorks,4268.13,Bank Transfer,E1085,Approved
+EXP-0428,2025-09-10,Operations,Marketing,PrintWorks,2529.92,Reimbursement,E1007,Approved
+EXP-0429,2025-09-10,Finance,Office Supplies,PaperPlus,104.71,Reimbursement,E1130,Approved
+EXP-0430,2025-09-10,Marketing,Marketing,SocialBoost,1470.03,Corporate Card,E1040,Pending
+EXP-0431,2025-09-11,HR,Utilities,Metro Power,465.31,Bank Transfer,E1057,Approved
+EXP-0432,2025-09-12,Marketing,Training,SkillUp Online,897.84,Bank Transfer,E1091,Approved
+EXP-0433,2025-09-12,Finance,Training,LearnPro Academy,308.63,Bank Transfer,E1034,Approved
+EXP-0434,2025-09-13,Marketing,Travel,CityStay Hotels,918.57,Bank Transfer,E1065,Pending
+EXP-0435,2025-09-13,Operations,Travel,CityStay Hotels,290.24,Reimbursement,E1090,Approved
+EXP-0436,2025-09-13,Sales,Travel,SkyWays Airlines,1318.77,Corporate Card,E1060,Approved
+EXP-0437,2025-09-13,Sales,Travel,RideNow Taxi,211.88,Corporate Card,E1094,Approved
+EXP-0438,2025-09-15,IT,Office Supplies,PaperPlus,230.26,Bank Transfer,E1073,Approved
+EXP-0439,2025-09-15,IT,Marketing,SocialBoost,960.32,Reimbursement,E1048,Approved
+EXP-0440,2025-09-15,Operations,Marketing,AdReach Media,1139.37,Corporate Card,E1018,Approved
+EXP-0441,2025-09-16,Operations,Travel,RideNow Taxi,2227.66,Reimbursement,E1110,Approved
+EXP-0442,2025-09-17,IT,Office Supplies,Global Office Co,341.66,Reimbursement,E1139,Approved
+EXP-0443,2025-09-17,Operations,Utilities,FastNet ISP,1116.4,Reimbursement,E1122,Approved
+EXP-0444,2025-09-17,Marketing,Travel,SkyWays Airlines,461.43,Reimbursement,E1013,Approved
+EXP-0445,2025-09-17,Marketing,Utilities,Metro Power,1151.76,Reimbursement,E1124,Approved
+EXP-0446,2025-09-18,IT,Travel,SkyWays Airlines,148.91,Bank Transfer,E1074,Approved
+EXP-0447,2025-09-19,HR,Office Supplies,Global Office Co,85.84,Corporate Card,E1015,Approved
+EXP-0448,2025-09-19,IT,Travel,CityStay Hotels,1309.59,Corporate Card,E1107,Approved
+EXP-0449,2025-09-19,Finance,Office Supplies,Global Office Co,353.99,Corporate Card,E1061,Rejected
+EXP-0450,2025-09-20,Sales,Training,LearnPro Academy,444.35,Bank Transfer,E1078,Approved
+EXP-0451,2025-09-24,Marketing,Office Supplies,Global Office Co,79.77,Bank Transfer,E1054,Approved
+EXP-0452,2025-09-25,IT,Travel,RideNow Taxi,2112.69,Reimbursement,E1077,Approved
+EXP-0453,2025-09-25,Sales,Marketing,SocialBoost,2173.84,Bank Transfer,E1044,Approved
+EXP-0454,2025-09-25,Finance,Office Supplies,Global Office Co,203.89,Bank Transfer,E1122,Approved
+EXP-0455,2025-09-27,Finance,Marketing,PrintWorks,3868.74,Reimbursement,E1045,Pending
+EXP-0456,2025-09-28,Sales,Office Supplies,Global Office Co,315.66,Bank Transfer,E1030,Approved
+EXP-0457,2025-09-28,HR,Training,SkillUp Online,1479.37,Reimbursement,E1020,Approved
+EXP-0458,2025-09-28,IT,Software,CloudSoft,701.15,Corporate Card,E1044,Approved
+EXP-0459,2025-09-29,IT,Office Supplies,PaperPlus,310.1,Corporate Card,E1077,Approved
+EXP-0460,2025-09-30,Finance,Office Supplies,PaperPlus,64.32,Corporate Card,E1052,Pending
+EXP-0461,2025-09-30,Marketing,Travel,SkyWays Airlines,541.93,Corporate Card,E1042,Approved
+EXP-0462,2025-10-01,Sales,Utilities,Metro Power,571.3,Reimbursement,E1087,Approved
+EXP-0463,2025-10-01,Marketing,Marketing,PrintWorks,911.68,Corporate Card,E1055,Approved
+EXP-0464,2025-10-03,IT,Travel,RideNow Taxi,1538.17,Bank Transfer,E1126,Approved
+EXP-0465,2025-10-06,IT,Travel,SkyWays Airlines,1482.21,Bank Transfer,E1146,Approved
+EXP-0466,2025-10-06,IT,Marketing,SocialBoost,4355.65,Bank Transfer,E1010,Approved
+EXP-0467,2025-10-06,Sales,Training,SkillUp Online,175.15,Bank Transfer,E1121,Approved
+EXP-0468,2025-10-06,Operations,Office Supplies,Global Office Co,385.67,Reimbursement,E1136,Approved
+EXP-0469,2025-10-07,Marketing,Marketing,PrintWorks,4365.16,Reimbursement,E1148,Approved
+EXP-0470,2025-10-07,IT,Training,LearnPro Academy,1631.56,Corporate Card,E1064,Approved
+EXP-0471,2025-10-07,Marketing,Office Supplies,Global Office Co,159.37,Reimbursement,E1042,Approved
+EXP-0472,2025-10-08,Finance,Office Supplies,PaperPlus,180.5,Corporate Card,E1010,Pending
+EXP-0473,2025-10-10,Marketing,Office Supplies,PaperPlus,102.95,Corporate Card,E1125,Rejected
+EXP-0474,2025-10-11,Operations,Travel,CityStay Hotels,285.33,Reimbursement,E1149,Approved
+EXP-0475,2025-10-12,HR,Marketing,PrintWorks,3572.28,Corporate Card,E1115,Approved
+EXP-0476,2025-10-12,Marketing,Utilities,Metro Power,608.42,Corporate Card,E1057,Approved
+EXP-0477,2025-10-13,Marketing,Office Supplies,PaperPlus,72.95,Bank Transfer,E1130,Approved
+EXP-0478,2025-10-14,Marketing,Software,DataSuite,1204.2,Bank Transfer,E1069,Approved
+EXP-0479,2025-10-15,IT,Marketing,SocialBoost,1295.09,Corporate Card,E1081,Approved
+EXP-0480,2025-10-16,Finance,Office Supplies,PaperPlus,213.2,Bank Transfer,E1120,Approved
+EXP-0481,2025-10-17,HR,Training,SkillUp Online,1370.3,Reimbursement,E1079,Approved
+EXP-0482,2025-10-17,HR,Marketing,PrintWorks,2892.1,Reimbursement,E1055,Approved
+EXP-0483,2025-10-17,Operations,Utilities,AquaCity Water,773.88,Corporate Card,E1089,Approved
+EXP-0484,2025-10-18,Marketing,Software,DataSuite,1480.07,Bank Transfer,E1096,Approved
+EXP-0485,2025-10-18,Marketing,Training,LearnPro Academy,1908.21,Reimbursement,E1026,Approved
+EXP-0486,2025-10-19,IT,Office Supplies,PaperPlus,97.69,Reimbursement,E1005,Approved
+EXP-0487,2025-10-19,Operations,Software,CloudSoft,43.63,Reimbursement,E1063,Approved
+EXP-0488,2025-10-21,Finance,Travel,SkyWays Airlines,435.23,Corporate Card,E1057,Approved
+EXP-0489,2025-10-21,Marketing,Office Supplies,Global Office Co,262.78,Bank Transfer,E1133,Approved
+EXP-0490,2025-10-23,HR,Office Supplies,Global Office Co,183.49,Reimbursement,E1097,Approved
+EXP-0491,2025-10-23,Sales,Travel,CityStay Hotels,427.1,Reimbursement,E1005,Approved
+EXP-0492,2025-10-23,Finance,Marketing,PrintWorks,4927.63,Reimbursement,E1120,Approved
+EXP-0493,2025-10-24,IT,Office Supplies,Global Office Co,141.93,Corporate Card,E1070,Pending
+EXP-0494,2025-10-25,HR,Office Supplies,Global Office Co,370.47,Reimbursement,E1131,Approved
+EXP-0495,2025-10-25,Sales,Travel,RideNow Taxi,1440.81,Bank Transfer,E1053,Approved
+EXP-0496,2025-10-26,Operations,Training,LearnPro Academy,170.53,Bank Transfer,E1002,Approved
+EXP-0497,2025-10-27,Finance,Travel,CityStay Hotels,2068.72,Bank Transfer,E1133,Approved
+EXP-0498,2025-10-27,Operations,Software,CloudSoft,574.0,Corporate Card,E1145,Approved
+EXP-0499,2025-10-27,IT,Office Supplies,Global Office Co,152.35,Corporate Card,E1090,Approved
+EXP-0500,2025-10-27,HR,Office Supplies,Global Office Co,238.9,Corporate Card,E1088,Pending
+EXP-0501,2025-10-27,Operations,Travel,CityStay Hotels,1449.84,Corporate Card,E1095,Approved
+EXP-0502,2025-10-27,HR,Marketing,PrintWorks,4421.15,Bank Transfer,E1002,Approved
+EXP-0503,2025-10-28,HR,Marketing,SocialBoost,4868.6,Reimbursement,E1117,Approved
+EXP-0504,2025-10-28,Sales,Travel,RideNow Taxi,267.91,Reimbursement,E1022,Approved
+EXP-0505,2025-10-29,Operations,Office Supplies,Global Office Co,258.74,Reimbursement,E1150,Pending
+EXP-0506,2025-10-30,IT,Office Supplies,PaperPlus,386.34,Bank Transfer,E1063,Approved
+EXP-0507,2025-10-31,IT,Marketing,SocialBoost,4177.45,Bank Transfer,E1090,Approved
+EXP-0508,2025-10-31,IT,Utilities,AquaCity Water,270.52,Reimbursement,E1141,Approved
+EXP-0509,2025-11-01,Marketing,Marketing,AdReach Media,1438.43,Bank Transfer,E1005,Approved
+EXP-0510,2025-11-01,Marketing,Software,SecureNet,895.42,Corporate Card,E1072,Approved
+EXP-0511,2025-11-02,Finance,Office Supplies,PaperPlus,371.56,Bank Transfer,E1115,Approved
+EXP-0512,2025-11-03,Marketing,Utilities,AquaCity Water,750.86,Reimbursement,E1100,Approved
+EXP-0513,2025-11-04,Marketing,Software,SecureNet,889.73,Corporate Card,E1137,Approved
+EXP-0514,2025-11-04,Marketing,Software,DataSuite,353.95,Corporate Card,E1029,Approved
+EXP-0515,2025-11-04,HR,Travel,CityStay Hotels,2127.34,Corporate Card,E1114,Approved
+EXP-0516,2025-11-05,Operations,Travel,RideNow Taxi,87.81,Reimbursement,E1049,Approved
+EXP-0517,2025-11-05,Marketing,Training,LearnPro Academy,1087.36,Reimbursement,E1019,Approved
+EXP-0518,2025-11-05,Marketing,Training,LearnPro Academy,960.77,Corporate Card,E1150,Approved
+EXP-0519,2025-11-05,HR,Software,SecureNet,1247.14,Reimbursement,E1054,Approved
+EXP-0520,2025-11-06,HR,Marketing,SocialBoost,4005.01,Bank Transfer,E1128,Approved
+EXP-0521,2025-11-06,HR,Marketing,SocialBoost,3644.51,Reimbursement,E1025,Approved
+EXP-0522,2025-11-07,Marketing,Software,DataSuite,1216.17,Corporate Card,E1150,Approved
+EXP-0523,2025-11-07,Finance,Travel,CityStay Hotels,2386.52,Reimbursement,E1018,Rejected
+EXP-0524,2025-11-08,Sales,Marketing,AdReach Media,397.03,Bank Transfer,E1057,Approved
+EXP-0525,2025-11-08,Marketing,Marketing,AdReach Media,1222.48,Reimbursement,E1026,Approved
+EXP-0526,2025-11-08,Operations,Software,CloudSoft,1180.27,Corporate Card,E1044,Rejected
+EXP-0527,2025-11-09,HR,Training,SkillUp Online,1930.35,Reimbursement,E1112,Approved
+EXP-0528,2025-11-10,Sales,Travel,SkyWays Airlines,1953.12,Reimbursement,E1128,Approved
+EXP-0529,2025-11-10,Sales,Travel,SkyWays Airlines,1768.02,Corporate Card,E1040,Approved
+EXP-0530,2025-11-10,Sales,Utilities,AquaCity Water,610.78,Bank Transfer,E1150,Approved
+EXP-0531,2025-11-11,Finance,Marketing,PrintWorks,3387.52,Reimbursement,E1116,Approved
+EXP-0532,2025-11-11,Finance,Travel,RideNow Taxi,2063.66,Corporate Card,E1136,Approved
+EXP-0533,2025-11-12,HR,Software,DataSuite,821.67,Bank Transfer,E1128,Approved
+EXP-0534,2025-11-13,Marketing,Utilities,FastNet ISP,409.45,Bank Transfer,E1039,Approved
+EXP-0535,2025-11-14,Operations,Office Supplies,Global Office Co,336.51,Reimbursement,E1009,Approved
+EXP-0536,2025-11-14,Finance,Marketing,PrintWorks,3979.54,Corporate Card,E1103,Approved
+EXP-0537,2025-11-15,Operations,Travel,SkyWays Airlines,2433.08,Reimbursement,E1125,Approved
+EXP-0538,2025-11-15,Finance,Software,DataSuite,734.57,Reimbursement,E1104,Approved
+EXP-0539,2025-11-15,IT,Travel,RideNow Taxi,448.5,Bank Transfer,E1060,Approved
+EXP-0540,2025-11-17,IT,Training,LearnPro Academy,1265.39,Reimbursement,E1018,Approved
+EXP-0541,2025-11-17,Finance,Software,DataSuite,1045.55,Bank Transfer,E1118,Approved
+EXP-0542,2025-11-20,Finance,Travel,RideNow Taxi,2134.28,Corporate Card,E1106,Approved
+EXP-0543,2025-11-20,IT,Software,SecureNet,1714.6,Reimbursement,E1081,Approved
+EXP-0544,2025-11-21,Finance,Training,LearnPro Academy,582.06,Bank Transfer,E1050,Approved
+EXP-0545,2025-11-21,Marketing,Office Supplies,PaperPlus,307.33,Bank Transfer,E1125,Approved
+EXP-0546,2025-11-22,Operations,Office Supplies,Global Office Co,246.13,Corporate Card,E1004,Approved
+EXP-0547,2025-11-22,Sales,Office Supplies,Global Office Co,220.28,Reimbursement,E1090,Approved
+EXP-0548,2025-11-23,Sales,Software,SecureNet,882.42,Corporate Card,E1109,Approved
+EXP-0549,2025-11-23,Operations,Utilities,FastNet ISP,735.97,Reimbursement,E1138,Approved
+EXP-0550,2025-11-25,Finance,Training,SkillUp Online,1883.56,Corporate Card,E1134,Approved
+EXP-0551,2025-11-26,Finance,Software,CloudSoft,1013.76,Corporate Card,E1037,Approved
+EXP-0552,2025-11-26,Sales,Office Supplies,Global Office Co,108.31,Reimbursement,E1115,Approved
+EXP-0553,2025-11-27,HR,Utilities,AquaCity Water,367.78,Corporate Card,E1088,Approved
+EXP-0554,2025-11-28,IT,Office Supplies,PaperPlus,163.52,Reimbursement,E1076,Rejected
+EXP-0555,2025-11-28,Operations,Software,DataSuite,1081.97,Reimbursement,E1057,Approved
+EXP-0556,2025-11-28,IT,Marketing,SocialBoost,2013.74,Corporate Card,E1133,Approved
+EXP-0557,2025-11-28,Finance,Marketing,SocialBoost,415.64,Reimbursement,E1102,Approved
+EXP-0558,2025-11-29,Operations,Software,CloudSoft,167.95,Reimbursement,E1110,Approved
+EXP-0559,2025-11-29,Sales,Utilities,AquaCity Water,537.07,Corporate Card,E1143,Approved
+EXP-0560,2025-12-01,Sales,Marketing,SocialBoost,4438.13,Bank Transfer,E1145,Approved
+EXP-0561,2025-12-03,Finance,Travel,SkyWays Airlines,2089.33,Reimbursement,E1137,Approved
+EXP-0562,2025-12-03,Operations,Travel,RideNow Taxi,1809.38,Reimbursement,E1066,Approved
+EXP-0563,2025-12-04,Sales,Office Supplies,Global Office Co,74.13,Corporate Card,E1148,Approved
+EXP-0564,2025-12-05,Sales,Training,SkillUp Online,1093.5,Reimbursement,E1026,Approved
+EXP-0565,2025-12-06,IT,Travel,SkyWays Airlines,1214.27,Corporate Card,E1104,Approved
+EXP-0566,2025-12-06,IT,Training,SkillUp Online,195.98,Bank Transfer,E1082,Approved
+EXP-0567,2025-12-06,Operations,Utilities,AquaCity Water,1185.24,Corporate Card,E1022,Approved
+EXP-0568,2025-12-07,Marketing,Travel,CityStay Hotels,2024.64,Reimbursement,E1128,Approved
+EXP-0569,2025-12-08,Sales,Office Supplies,PaperPlus,379.01,Bank Transfer,E1118,Approved
+EXP-0570,2025-12-08,Finance,Office Supplies,PaperPlus,16.65,Corporate Card,E1150,Approved
+EXP-0571,2025-12-08,HR,Software,DataSuite,872.87,Bank Transfer,E1126,Approved
+EXP-0572,2025-12-09,Sales,Marketing,SocialBoost,2513.1,Bank Transfer,E1091,Approved
+EXP-0573,2025-12-10,IT,Office Supplies,PaperPlus,56.82,Corporate Card,E1137,Approved
+EXP-0574,2025-12-11,Operations,Software,DataSuite,238.73,Bank Transfer,E1028,Pending
+EXP-0575,2025-12-11,Marketing,Travel,SkyWays Airlines,2331.44,Corporate Card,E1119,Approved
+EXP-0576,2025-12-11,Finance,Software,DataSuite,180.56,Reimbursement,E1022,Approved
+EXP-0577,2025-12-12,Sales,Travel,RideNow Taxi,2167.6,Corporate Card,E1099,Approved
+EXP-0578,2025-12-12,IT,Office Supplies,Global Office Co,388.62,Reimbursement,E1037,Approved
+EXP-0579,2025-12-12,HR,Training,SkillUp Online,543.42,Corporate Card,E1107,Approved
+EXP-0580,2025-12-13,Operations,Marketing,AdReach Media,1303.78,Corporate Card,E1083,Approved
+EXP-0581,2025-12-13,Finance,Training,LearnPro Academy,654.07,Bank Transfer,E1088,Approved
+EXP-0582,2025-12-14,Operations,Marketing,AdReach Media,4078.32,Bank Transfer,E1108,Rejected
+EXP-0583,2025-12-15,Finance,Travel,RideNow Taxi,1458.77,Corporate Card,E1050,Approved
+EXP-0584,2025-12-16,Marketing,Training,LearnPro Academy,1040.5,Bank Transfer,E1117,Rejected
+EXP-0585,2025-12-17,Finance,Office Supplies,PaperPlus,296.43,Bank Transfer,E1095,Approved
+EXP-0586,2025-12-20,Finance,Marketing,AdReach Media,4525.3,Bank Transfer,E1006,Approved
+EXP-0587,2025-12-21,Finance,Marketing,PrintWorks,4028.64,Bank Transfer,E1148,Approved
+EXP-0588,2025-12-22,Sales,Office Supplies,PaperPlus,136.16,Bank Transfer,E1082,Approved
+EXP-0589,2025-12-22,Finance,Training,LearnPro Academy,217.58,Bank Transfer,E1121,Pending
+EXP-0590,2025-12-23,Operations,Travel,SkyWays Airlines,2375.3,Bank Transfer,E1061,Approved
+EXP-0591,2025-12-24,Sales,Training,SkillUp Online,1093.88,Reimbursement,E1039,Approved
+EXP-0592,2025-12-24,Sales,Office Supplies,Global Office Co,171.28,Corporate Card,E1038,Approved
+EXP-0593,2025-12-24,HR,Office Supplies,Global Office Co,94.09,Corporate Card,E1010,Approved
+EXP-0594,2025-12-26,HR,Travel,CityStay Hotels,92.69,Reimbursement,E1007,Rejected
+EXP-0595,2025-12-26,Finance,Travel,CityStay Hotels,1418.26,Reimbursement,E1138,Approved
+EXP-0596,2025-12-28,Sales,Marketing,AdReach Media,2667.88,Reimbursement,E1146,Approved
+EXP-0597,2025-12-29,Sales,Office Supplies,Global Office Co,274.21,Bank Transfer,E1131,Rejected
+EXP-0598,2025-12-29,Operations,Office Supplies,Global Office Co,233.12,Corporate Card,E1123,Approved
+EXP-0599,2025-12-29,HR,Office Supplies,PaperPlus,184.96,Reimbursement,E1121,Approved
+EXP-0600,2025-12-31,HR,Office Supplies,PaperPlus,361.16,Corporate Card,E1141,Pending

@@ -1,0 +1,201 @@
+CustomerID,CustomerName,Email,Phone,City,Region,Segment,JoinDate,Age,Gender
+C0001,Sofia Lopez,sofia.lopez1@example.com,(558) 828-1982,Chicago,North,Consumer,2019-01-30,56,Female
+C0002,Lucas Kim,lucas.kim2@example.com,(468) 821-5408,Philadelphia,East,Consumer,2021-02-28,59,Male
+C0003,Kenji Walker,kenji.walker3@example.com,(882) 525-4247,Denver,West,Corporate,2022-02-08,48,Male
+C0004,Brian Johnson,brian.johnson4@example.com,(920) 844-2625,Seattle,West,Corporate,2023-05-21,44,Male
+C0005,Ava Brown,ava.brown5@example.com,(302) 737-8001,Minneapolis,North,Consumer,2024-07-06,53,Female
+C0006,Leila Garcia,leila.garcia6@example.com,(575) 976-9499,New York,East,Consumer,2019-04-23,71,Female
+C0007,Carlos King,carlos.king7@example.com,(465) 327-9002,New York,East,Consumer,2019-01-05,65,Male
+C0008,Emily Moore,emily.moore8@example.com,(936) 511-5969,Chicago,North,Corporate,2023-11-18,21,Female
+C0009,Logan Clark,logan.clark9@example.com,(339) 356-4843,Philadelphia,East,Corporate,2021-12-21,20,Male
+C0010,Leila Wright,leila.wright10@example.com,(826) 311-7799,Seattle,West,Consumer,2022-02-25,28,Female
+C0011,Samuel Jackson,samuel.jackson11@example.com,(743) 767-3185,Boston,East,Consumer,2023-03-17,60,Male
+C0012,Anthony Williams,anthony.williams12@example.com,(498) 600-1099,Minneapolis,North,Small Business,2019-07-29,38,Male
+C0013,James Anderson,james.anderson13@example.com,(846) 215-3067,Boston,East,Consumer,2019-10-28,27,Male
+C0014,Daniel Anderson,daniel.anderson14@example.com,(832) 798-3443,Dallas,South,Corporate,2020-01-28,54,Male
+C0015,Anthony Chen,anthony.chen15@example.com,(528) 408-6984,Houston,South,Consumer,2020-05-28,39,Male
+C0016,Fatima Taylor,fatima.taylor16@example.com,(398) 833-4591,Miami,South,Small Business,2022-06-01,53,Female
+C0017,Ryan Thompson,ryan.thompson17@example.com,(645) 234-3895,Dallas,South,Small Business,2020-07-05,26,Male
+C0018,Liam Brown,liam.brown18@example.com,(341) 778-9812,Philadelphia,East,Small Business,2021-04-17,49,Male
+C0019,Mia Hussain,mia.hussain19@example.com,(529) 661-3100,Milwaukee,North,Corporate,2020-05-04,41,Female
+C0020,Hassan Davis,hassan.davis20@example.com,(859) 209-5273,New York,East,Corporate,2019-11-22,72,Male
+C0021,Mei Martin,mei.martin21@example.com,(664) 728-2164,Boston,East,Small Business,2021-05-14,57,Female
+C0022,Kevin Rodriguez,kevin.rodriguez22@example.com,(458) 399-2964,Philadelphia,East,Small Business,2020-05-17,48,Male
+C0023,Luis Brown,luis.brown23@example.com,(419) 526-3996,New York,East,Consumer,2024-10-02,46,Male
+C0024,Jason Scott,jason.scott24@example.com,(392) 370-4142,Minneapolis,North,Corporate,2019-08-30,46,Male
+C0025,Aiden Rodriguez,aiden.rodriguez25@example.com,(629) 968-9118,Boston,East,Consumer,2023-11-01,49,Male
+C0026,Lucas Lee,lucas.lee26@example.com,(474) 258-9653,Boston,East,Small Business,2020-01-08,41,Male
+C0027,Sarah Young,sarah.young27@example.com,(437) 363-8284,Denver,West,Corporate,2021-10-06,61,Female
+C0028,Samuel Hernandez,samuel.hernandez28@example.com,(463) 240-4460,New York,East,Small Business,2022-05-14,45,Male
+C0029,Robert Lee,robert.lee29@example.com,(846) 530-6797,Minneapolis,North,Small Business,2024-01-06,26,Male
+C0030,Aisha Patel,aisha.patel30@example.com,(291) 328-7962,Dallas,South,Consumer,2022-09-27,52,Female
+C0031,Samuel Martin,samuel.martin31@example.com,(665) 429-6718,Denver,West,Consumer,2019-02-04,51,Male
+C0032,Linda Hall,linda.hall32@example.com,(533) 827-7165,Houston,South,Consumer,2023-11-21,57,Female
+C0033,Fatima Khan,fatima.khan33@example.com,(442) 734-1133,Houston,South,Corporate,2019-07-30,48,Female
+C0034,David Thomas,david.thomas34@example.com,(680) 685-1717,Minneapolis,North,Consumer,2022-12-08,70,Male
+C0035,Grace Rodriguez,grace.rodriguez35@example.com,(464) 396-7744,Seattle,West,Consumer,2024-02-04,24,Female
+C0036,Grace Rahman,grace.rahman36@example.com,(629) 471-9572,Miami,South,Corporate,2021-08-27,67,Female
+C0037,Jason Moore,jason.moore37@example.com,(896) 749-1659,Seattle,West,Consumer,2023-07-14,62,Male
+C0038,Robert Young,robert.young38@example.com,(386) 235-9911,Dallas,South,Consumer,2020-04-19,22,Male
+C0039,Olivia Williams,olivia.williams39@example.com,(405) 750-5967,Miami,South,Corporate,2022-10-01,49,Female
+C0040,Maria Jackson,maria.jackson40@example.com,(891) 845-6618,Minneapolis,North,Consumer,2022-05-14,27,Female
+C0041,Susan Allen,susan.allen41@example.com,(899) 896-6556,Boston,East,Consumer,2024-03-14,58,Female
+C0042,Aiden Harris,aiden.harris42@example.com,(371) 982-3147,Milwaukee,North,Small Business,2023-01-04,67,Male
+C0043,Andrew Hall,andrew.hall43@example.com,(345) 723-2969,Houston,South,Small Business,2019-07-24,26,Male
+C0044,Mary Davis,mary.davis44@example.com,(415) 588-8247,Detroit,North,Consumer,2021-01-15,46,Female
+C0045,Robert Wright,robert.wright45@example.com,(546) 224-4457,Dallas,South,Small Business,2023-01-20,42,Male
+C0046,Anthony Smith,anthony.smith46@example.com,(545) 332-6160,Los Angeles,West,Small Business,2023-02-11,54,Male
+C0047,Rachel Singh,rachel.singh47@example.com,(353) 809-7513,Philadelphia,East,Consumer,2022-01-09,45,Female
+C0048,Arjun Brown,arjun.brown48@example.com,(656) 610-6594,Detroit,North,Corporate,2020-06-26,57,Male
+C0049,Susan Rahman,susan.rahman49@example.com,(804) 236-8682,Los Angeles,West,Corporate,2019-09-18,28,Female
+C0050,Ryan Lopez,ryan.lopez50@example.com,(273) 328-4980,Philadelphia,East,Consumer,2020-07-11,41,Male
+C0051,Jennifer Scott,jennifer.scott51@example.com,(278) 202-4825,San Diego,West,Corporate,2019-12-26,48,Female
+C0052,Liam Thomas,liam.thomas52@example.com,(945) 930-5878,Minneapolis,North,Small Business,2019-01-01,70,Male
+C0053,Ravi Rahman,ravi.rahman53@example.com,(669) 287-3230,Milwaukee,North,Small Business,2019-02-10,31,Male
+C0054,Grace Walker,grace.walker54@example.com,(286) 452-1754,Seattle,West,Consumer,2021-11-03,70,Female
+C0055,Ahmed Hernandez,ahmed.hernandez55@example.com,(610) 257-5814,Los Angeles,West,Consumer,2024-09-03,58,Male
+C0056,Matthew Garcia,matthew.garcia56@example.com,(739) 835-2767,Los Angeles,West,Consumer,2021-06-05,33,Male
+C0057,Jessica Walker,jessica.walker57@example.com,(770) 967-5749,Boston,East,Small Business,2022-05-20,19,Female
+C0058,Liam Thomas,liam.thomas58@example.com,(687) 672-8259,Boston,East,Consumer,2022-08-20,28,Male
+C0059,Susan Scott,susan.scott59@example.com,(499) 283-5618,Baltimore,East,Consumer,2020-02-28,29,Female
+C0060,Aiden Garcia,aiden.garcia60@example.com,(363) 931-9752,Miami,South,Consumer,2023-07-31,44,Male
+C0061,Ravi Thompson,ravi.thompson61@example.com,(936) 493-4985,Atlanta,South,Corporate,2019-10-19,29,Male
+C0062,James Anderson,james.anderson62@example.com,(376) 245-1152,Boston,East,Consumer,2020-03-23,65,Male
+C0063,Patricia Thomas,patricia.thomas63@example.com,(822) 397-3812,New York,East,Consumer,2024-03-20,49,Female
+C0064,Arjun Rodriguez,arjun.rodriguez64@example.com,(688) 574-3657,Dallas,South,Consumer,2021-03-09,68,Male
+C0065,Lucas Moore,lucas.moore65@example.com,(514) 481-2047,Seattle,West,Corporate,2022-09-14,54,Male
+C0066,Mary Martin,mary.martin66@example.com,(589) 755-6246,New York,East,Consumer,2020-06-13,28,Female
+C0067,Jennifer Clark,jennifer.clark67@example.com,(539) 504-1085,Dallas,South,Consumer,2021-10-11,36,Female
+C0068,Matthew Miller,matthew.miller68@example.com,(313) 573-1518,Dallas,South,Corporate,2023-05-15,30,Male
+C0069,Ravi Nguyen,ravi.nguyen69@example.com,(213) 537-2904,Boston,East,Consumer,2019-11-05,66,Male
+C0070,Logan Wilson,logan.wilson70@example.com,(838) 367-1473,Miami,South,Consumer,2024-07-04,20,Male
+C0071,Anthony Thompson,anthony.thompson71@example.com,(232) 986-1669,Minneapolis,North,Corporate,2022-03-02,51,Male
+C0072,Mia White,mia.white72@example.com,(857) 481-7866,Houston,South,Small Business,2020-10-31,19,Female
+C0073,Ethan Williams,ethan.williams73@example.com,(398) 205-9005,Boston,East,Consumer,2024-09-17,35,Male
+C0074,Fatima King,fatima.king74@example.com,(787) 498-8510,Denver,West,Small Business,2020-01-24,26,Female
+C0075,Matthew Jackson,matthew.jackson75@example.com,(851) 565-2332,Miami,South,Corporate,2019-08-17,68,Male
+C0076,Wei Patel,wei.patel76@example.com,(936) 987-5334,Minneapolis,North,Corporate,2021-02-26,69,Male
+C0077,Yuki Hussain,yuki.hussain77@example.com,(242) 656-4086,Denver,West,Consumer,2023-07-28,26,Female
+C0078,Priya Wilson,priya.wilson78@example.com,(913) 963-6804,Denver,West,Corporate,2021-07-26,54,Female
+C0079,Emily Singh,emily.singh79@example.com,(835) 797-2552,Chicago,North,Small Business,2021-04-20,29,Female
+C0080,Sophia Martinez,sophia.martinez80@example.com,(205) 703-3153,Denver,West,Small Business,2022-03-29,53,Female
+C0081,Maria Lee,maria.lee81@example.com,(747) 514-4912,San Diego,West,Corporate,2021-07-03,59,Female
+C0082,Liam Johnson,liam.johnson82@example.com,(892) 995-6290,Seattle,West,Consumer,2023-03-21,19,Male
+C0083,Sofia Smith,sofia.smith83@example.com,(356) 457-2771,Minneapolis,North,Consumer,2021-05-01,33,Female
+C0084,Mary Walker,mary.walker84@example.com,(889) 896-4254,Philadelphia,East,Consumer,2022-08-26,53,Female
+C0085,Leila Young,leila.young85@example.com,(820) 933-1885,Minneapolis,North,Consumer,2022-02-11,29,Female
+C0086,Mason Jones,mason.jones86@example.com,(926) 948-8215,Baltimore,East,Small Business,2022-10-25,21,Male
+C0087,Emily Kim,emily.kim87@example.com,(972) 825-8823,Chicago,North,Corporate,2022-09-08,58,Female
+C0088,Arjun Miller,arjun.miller88@example.com,(811) 650-9499,Philadelphia,East,Consumer,2021-08-09,62,Male
+C0089,James Patel,james.patel89@example.com,(258) 822-2246,Denver,West,Consumer,2024-02-24,64,Male
+C0090,Sarah Williams,sarah.williams90@example.com,(287) 324-2942,Chicago,North,Consumer,2021-07-18,58,Female
+C0091,Andrew Jackson,andrew.jackson91@example.com,(525) 661-1425,Boston,East,Small Business,2023-01-14,65,Male
+C0092,Sophia Davis,sophia.davis92@example.com,(299) 543-7268,Dallas,South,Corporate,2021-10-09,71,Female
+C0093,Ananya Anderson,ananya.anderson93@example.com,(832) 931-2969,Baltimore,East,Small Business,2022-01-17,36,Female
+C0094,Nadia King,nadia.king94@example.com,(273) 479-5692,Milwaukee,North,Corporate,2022-10-04,32,Female
+C0095,Luis Garcia,luis.garcia95@example.com,(484) 210-9048,Philadelphia,East,Consumer,2019-12-06,61,Male
+C0096,Arjun Singh,arjun.singh96@example.com,(872) 767-1543,Boston,East,Consumer,2023-12-15,52,Male
+C0097,Emma King,emma.king97@example.com,(612) 616-7714,Denver,West,Corporate,2019-03-03,26,Female
+C0098,Brian Moore,brian.moore98@example.com,(850) 231-4443,Dallas,South,Small Business,2019-01-04,57,Male
+C0099,Emily Lewis,emily.lewis99@example.com,(414) 642-1161,Detroit,North,Corporate,2024-10-23,47,Female
+C0100,Mei Chen,mei.chen100@example.com,(759) 460-6047,San Diego,West,Corporate,2021-05-30,59,Female
+C0101,Andrew Allen,andrew.allen101@example.com,(960) 598-2435,San Diego,West,Corporate,2022-02-03,65,Male
+C0102,David Miller,david.miller102@example.com,(657) 341-5756,San Diego,West,Consumer,2020-10-28,54,Male
+C0103,Ava Young,ava.young103@example.com,(566) 374-8211,Denver,West,Consumer,2020-09-03,40,Female
+C0104,Carlos Nguyen,carlos.nguyen104@example.com,(818) 646-2793,Dallas,South,Corporate,2019-01-14,46,Male
+C0105,Ava Miller,ava.miller105@example.com,(201) 929-6418,Seattle,West,Consumer,2021-07-31,56,Female
+C0106,Rachel Rahman,rachel.rahman106@example.com,(392) 821-8933,Philadelphia,East,Consumer,2022-12-14,50,Female
+C0107,Elizabeth Young,elizabeth.young107@example.com,(210) 709-1296,Boston,East,Corporate,2022-01-01,54,Female
+C0108,Daniel Martin,daniel.martin108@example.com,(362) 909-4011,Milwaukee,North,Corporate,2024-02-18,56,Male
+C0109,Jessica Nguyen,jessica.nguyen109@example.com,(434) 333-1720,San Diego,West,Consumer,2024-02-27,36,Female
+C0110,Fatima King,fatima.king110@example.com,(373) 605-6009,Milwaukee,North,Corporate,2019-10-24,72,Female
+C0111,Sarah Taylor,sarah.taylor111@example.com,(411) 766-7946,Los Angeles,West,Corporate,2023-01-05,24,Female
+C0112,Mia King,mia.king112@example.com,(654) 992-3742,Houston,South,Corporate,2024-11-14,44,Female
+C0113,Ravi Nguyen,ravi.nguyen113@example.com,(454) 697-4713,Milwaukee,North,Consumer,2023-05-31,68,Male
+C0114,Michael Jones,michael.jones114@example.com,(208) 392-7257,Milwaukee,North,Consumer,2023-03-30,50,Male
+C0115,Sophia Patel,sophia.patel115@example.com,(815) 861-5751,Philadelphia,East,Consumer,2022-01-29,21,Female
+C0116,Grace Hussain,grace.hussain116@example.com,(439) 699-5995,Atlanta,South,Consumer,2023-07-19,21,Female
+C0117,Hassan Hussain,hassan.hussain117@example.com,(625) 519-3197,Houston,South,Consumer,2020-05-24,47,Male
+C0118,Fatima Nguyen,fatima.nguyen118@example.com,(654) 536-7854,Detroit,North,Consumer,2021-01-16,45,Female
+C0119,Ava Jones,ava.jones119@example.com,(212) 659-1511,Dallas,South,Consumer,2023-03-26,32,Female
+C0120,Ava Davis,ava.davis120@example.com,(787) 857-8106,New York,East,Small Business,2024-03-28,66,Female
+C0121,Mei Nguyen,mei.nguyen121@example.com,(438) 249-8212,Minneapolis,North,Small Business,2022-02-18,28,Female
+C0122,Nadia Martinez,nadia.martinez122@example.com,(845) 210-6054,Baltimore,East,Consumer,2024-01-25,53,Female
+C0123,Hassan Scott,hassan.scott123@example.com,(408) 253-4465,Miami,South,Consumer,2020-06-23,50,Male
+C0124,Fatima Moore,fatima.moore124@example.com,(461) 479-5362,Dallas,South,Consumer,2023-06-15,41,Female
+C0125,Matthew Martin,matthew.martin125@example.com,(586) 751-2329,Detroit,North,Corporate,2022-03-23,24,Male
+C0126,Ravi Johnson,ravi.johnson126@example.com,(806) 854-9098,Minneapolis,North,Corporate,2023-12-14,20,Male
+C0127,Sophia Jones,sophia.jones127@example.com,(231) 806-4896,Los Angeles,West,Consumer,2021-10-16,31,Female
+C0128,Joshua Davis,joshua.davis128@example.com,(438) 664-9236,Boston,East,Consumer,2019-11-11,56,Male
+C0129,Emma Williams,emma.williams129@example.com,(239) 401-9543,Detroit,North,Corporate,2020-08-02,36,Female
+C0130,Patricia Patel,patricia.patel130@example.com,(423) 683-8774,Miami,South,Consumer,2022-06-12,43,Female
+C0131,Ava Hussain,ava.hussain131@example.com,(750) 413-5677,Detroit,North,Consumer,2022-02-13,42,Female
+C0132,Ava Williams,ava.williams132@example.com,(398) 789-9860,Philadelphia,East,Small Business,2020-10-02,30,Female
+C0133,James Rahman,james.rahman133@example.com,(445) 900-2042,Dallas,South,Corporate,2021-10-29,64,Male
+C0134,Chloe Rodriguez,chloe.rodriguez134@example.com,(655) 652-3246,New York,East,Consumer,2019-11-02,27,Female
+C0135,Kevin Martinez,kevin.martinez135@example.com,(792) 532-6340,Milwaukee,North,Consumer,2022-05-30,32,Male
+C0136,Leila Wilson,leila.wilson136@example.com,(674) 585-4827,Denver,West,Corporate,2020-12-26,20,Female
+C0137,Joshua Garcia,joshua.garcia137@example.com,(979) 351-1598,Philadelphia,East,Consumer,2019-10-06,22,Male
+C0138,James Allen,james.allen138@example.com,(892) 538-2092,Los Angeles,West,Corporate,2024-02-22,31,Male
+C0139,Kenji Rahman,kenji.rahman139@example.com,(777) 946-3235,Boston,East,Consumer,2024-09-18,22,Male
+C0140,Kenji Garcia,kenji.garcia140@example.com,(340) 998-2361,San Diego,West,Corporate,2022-09-12,54,Male
+C0141,Lucas Khan,lucas.khan141@example.com,(345) 654-8558,Detroit,North,Small Business,2019-07-01,57,Male
+C0142,Leila Martin,leila.martin142@example.com,(521) 375-2824,Denver,West,Corporate,2022-05-06,45,Female
+C0143,Emily King,emily.king143@example.com,(697) 331-3460,Dallas,South,Consumer,2021-09-21,48,Female
+C0144,Hannah Davis,hannah.davis144@example.com,(420) 633-1771,Dallas,South,Small Business,2021-02-19,65,Female
+C0145,Yuki Lewis,yuki.lewis145@example.com,(578) 982-2042,Los Angeles,West,Small Business,2019-12-14,71,Female
+C0146,Brian King,brian.king146@example.com,(490) 735-6980,Miami,South,Consumer,2021-07-10,55,Male
+C0147,Emma Hall,emma.hall147@example.com,(365) 445-8686,Philadelphia,East,Consumer,2024-07-01,57,Female
+C0148,Jessica Hussain,jessica.hussain148@example.com,(582) 388-1713,Los Angeles,West,Corporate,2020-10-17,34,Female
+C0149,Karen Thomas,karen.thomas149@example.com,(666) 642-1913,New York,East,Small Business,2023-06-30,59,Female
+C0150,Mei Singh,mei.singh150@example.com,(613) 670-4811,Milwaukee,North,Consumer,2019-12-04,37,Female
+C0151,Karen Brown,karen.brown151@example.com,(329) 245-7333,Miami,South,Small Business,2024-02-23,19,Female
+C0152,Logan King,logan.king152@example.com,(905) 407-1444,Atlanta,South,Corporate,2022-09-08,19,Male
+C0153,Chloe Singh,chloe.singh153@example.com,(625) 309-2233,Philadelphia,East,Corporate,2022-06-01,25,Female
+C0154,Emily Williams,emily.williams154@example.com,(578) 716-5593,Baltimore,East,Small Business,2023-07-09,39,Female
+C0155,Karen Scott,karen.scott155@example.com,(982) 586-8043,Los Angeles,West,Small Business,2019-08-10,50,Female
+C0156,Anthony Walker,anthony.walker156@example.com,(409) 888-7311,Detroit,North,Consumer,2020-10-07,31,Male
+C0157,Jason Brown,jason.brown157@example.com,(546) 793-2257,Minneapolis,North,Consumer,2019-01-07,40,Male
+C0158,Yuki Kim,yuki.kim158@example.com,(485) 347-7237,New York,East,Consumer,2024-03-12,41,Female
+C0159,Jessica Scott,jessica.scott159@example.com,(705) 817-4883,Detroit,North,Consumer,2023-11-05,37,Female
+C0160,Matthew Smith,matthew.smith160@example.com,(418) 744-8051,Boston,East,Corporate,2019-08-21,38,Male
+C0161,Jennifer Scott,jennifer.scott161@example.com,(488) 965-9346,Seattle,West,Small Business,2023-05-20,27,Female
+C0162,Wei Jones,wei.jones162@example.com,(336) 855-2630,San Diego,West,Consumer,2020-04-26,71,Male
+C0163,Chloe Jones,chloe.jones163@example.com,(427) 893-2486,Los Angeles,West,Small Business,2023-03-02,68,Female
+C0164,Matthew Smith,matthew.smith164@example.com,(329) 855-1601,Detroit,North,Consumer,2021-07-18,30,Male
+C0165,Mary Lee,mary.lee165@example.com,(678) 464-9551,New York,East,Small Business,2023-12-09,45,Female
+C0166,Anthony Rahman,anthony.rahman166@example.com,(592) 769-8209,Baltimore,East,Consumer,2024-08-31,35,Male
+C0167,Carlos Nguyen,carlos.nguyen167@example.com,(409) 661-6637,Philadelphia,East,Small Business,2021-08-09,49,Male
+C0168,Olivia Garcia,olivia.garcia168@example.com,(856) 450-9119,Los Angeles,West,Consumer,2021-05-05,32,Female
+C0169,Andrew Smith,andrew.smith169@example.com,(659) 243-9492,San Diego,West,Consumer,2023-03-26,28,Male
+C0170,Omar Smith,omar.smith170@example.com,(253) 547-8004,Milwaukee,North,Corporate,2020-12-27,24,Male
+C0171,Maria Patel,maria.patel171@example.com,(926) 624-9789,Los Angeles,West,Corporate,2024-02-20,23,Female
+C0172,Elizabeth Thomas,elizabeth.thomas172@example.com,(263) 200-5972,Atlanta,South,Small Business,2023-06-26,38,Female
+C0173,Aiden Miller,aiden.miller173@example.com,(952) 257-9413,Denver,West,Consumer,2023-01-26,27,Male
+C0174,Wei Thompson,wei.thompson174@example.com,(442) 557-4440,Miami,South,Consumer,2020-05-09,47,Male
+C0175,Grace Hussain,grace.hussain175@example.com,(879) 224-3087,Dallas,South,Corporate,2024-02-22,56,Female
+C0176,Andrew Kim,andrew.kim176@example.com,(360) 967-2950,New York,East,Consumer,2024-05-18,29,Male
+C0177,Aiden Kim,aiden.kim177@example.com,(358) 833-9753,New York,East,Small Business,2021-12-07,33,Male
+C0178,Mason Anderson,mason.anderson178@example.com,(870) 633-3366,Chicago,North,Corporate,2024-03-28,43,Male
+C0179,Hassan Wright,hassan.wright179@example.com,(839) 753-9294,Minneapolis,North,Corporate,2023-07-10,40,Male
+C0180,Rachel Rahman,rachel.rahman180@example.com,(336) 882-1752,Milwaukee,North,Corporate,2024-02-27,59,Female
+C0181,Emily Young,emily.young181@example.com,(412) 868-9949,Seattle,West,Small Business,2022-11-04,64,Female
+C0182,Mason Young,mason.young182@example.com,(528) 457-1374,Minneapolis,North,Consumer,2024-01-17,22,Male
+C0183,Jessica Williams,jessica.williams183@example.com,(652) 833-3020,Dallas,South,Corporate,2020-04-01,21,Female
+C0184,Luis Patel,luis.patel184@example.com,(352) 366-3217,Minneapolis,North,Small Business,2023-10-14,43,Male
+C0185,Nadia Khan,nadia.khan185@example.com,(982) 975-4088,Seattle,West,Corporate,2024-08-29,47,Female
+C0186,Hannah Thomas,hannah.thomas186@example.com,(737) 337-8469,Boston,East,Consumer,2022-12-03,35,Female
+C0187,Elizabeth Davis,elizabeth.davis187@example.com,(412) 486-4899,Houston,South,Small Business,2022-04-08,54,Female
+C0188,Ananya Rahman,ananya.rahman188@example.com,(850) 680-6065,Miami,South,Small Business,2020-10-25,23,Female
+C0189,Chloe Lewis,chloe.lewis189@example.com,(843) 987-9194,Los Angeles,West,Consumer,2021-10-09,24,Female
+C0190,Mary Smith,mary.smith190@example.com,(208) 307-5895,Seattle,West,Consumer,2023-01-07,30,Female
+C0191,Nadia King,nadia.king191@example.com,(346) 933-9238,San Diego,West,Consumer,2020-08-21,67,Female
+C0192,David Moore,david.moore192@example.com,(356) 625-9394,Philadelphia,East,Corporate,2020-09-19,61,Male
+C0193,Ethan Miller,ethan.miller193@example.com,(650) 839-6293,Milwaukee,North,Corporate,2020-07-13,40,Male
+C0194,Yuki Allen,yuki.allen194@example.com,(677) 688-8820,Houston,South,Consumer,2022-09-28,43,Female
+C0195,Rachel Walker,rachel.walker195@example.com,(539) 683-3630,Philadelphia,East,Consumer,2022-04-19,42,Female
+C0196,Mason Patel,mason.patel196@example.com,(358) 954-2063,Detroit,North,Corporate,2020-06-17,20,Male
+C0197,Kevin Khan,kevin.khan197@example.com,(704) 627-6933,Dallas,South,Consumer,2024-12-16,41,Male
+C0198,Robert Davis,robert.davis198@example.com,(364) 546-5332,Los Angeles,West,Consumer,2020-09-18,24,Male
+C0199,Mason Wilson,mason.wilson199@example.com,(636) 687-6739,Baltimore,East,Small Business,2021-10-22,53,Male
+C0200,Mia Anderson,mia.anderson200@example.com,(781) 234-3274,Minneapolis,North,Consumer,2021-12-12,41,Female

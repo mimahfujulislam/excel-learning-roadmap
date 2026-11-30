@@ -1,0 +1,151 @@
+EmployeeID,FirstName,LastName,Gender,Department,JobTitle,HireDate,DateOfBirth,Location,Salary,PerformanceRating,Status,ExitDate,Email
+E1001,Kevin,Patel,Male,Finance,Accountant,2015-01-24,1985-06-12,Seattle,42400,1,Active,,kpatel@company.com
+E1002,Andrew,Lee,Male,Marketing,Marketing Analyst,2022-01-31,1995-05-05,Houston,54700,3,Active,,alee@company.com
+E1003,Matthew,Hall,Male,IT,Software Developer,2013-03-17,1978-03-31,New York,59900,5,Active,,mhall@company.com
+E1004,Joshua,Jones,Male,IT,Support Technician,2025-04-24,1981-06-22,Seattle,55800,1,Active,,
+E1005,Emma,Young,Female,Operations,Logistics Coordinator,2014-02-19,1971-01-29,Houston,65900,4,Active,,
+E1006,Linda,Rahman,Female,Sales,Senior Sales Executive,2013-05-13,1970-01-31,Seattle,69200,4,Active,,lrahman@company.com
+E1007,Ahmed,Miller,Male,Operations,Operations Associate,2021-03-25,1968-12-31,Chicago,52900,4,Active,,amiller@company.com
+E1008,Ananya,Jones,Female,Operations,Operations Associate,2017-04-18,1992-08-09,New York,57700,3,Active,,ajones@company.com
+E1009,Susan,Thomas,Female,Sales,Sales Executive,2014-08-20,1991-10-25,Houston,53700,2,Resigned,2024-02-21,sthomas@company.com
+E1010,Omar,Davis,Male,Finance,Financial Analyst,2020-05-03,1977-02-11,New York,62900,3,Active,,odavis@company.com
+E1011,Aiden,Brown,Male,IT,Support Technician,2022-07-11,1991-11-15,Seattle,42900,2,Active,,abrown@company.com
+E1012,Chloe,Williams,Female,Sales,Sales Executive,2013-12-14,1992-08-15,New York,50400,2,Active,,cwilliams@company.com
+E1013,Jason,Scott,Male,Finance,Accountant,2018-08-11,1994-01-23,New York,50800,4,Active,,jscott@company.com
+E1014,Sarah,Wright,Female,Marketing,Content Specialist,2012-06-13,1980-08-31,Houston,60600,4,Active,,
+E1015,Patricia,Wilson,Female,Sales,Sales Executive,2024-06-17,1998-08-08,Seattle,53500,2,Active,,pwilson@company.com
+E1016,Ava,Scott,Female,Marketing,Marketing Analyst,2021-10-03,1967-04-13,Chicago,55100,5,Active,,ascott@company.com
+E1017,Joshua,Kim,Male,Finance,Financial Analyst,2013-01-19,1977-12-27,Chicago,62300,4,Resigned,2025-09-21,jkim@company.com
+E1018,Hassan,Lopez,Male,Finance,Financial Analyst,2022-06-12,1978-12-25,Chicago,82900,5,Active,,hlopez@company.com
+E1019,Ananya,Jones,Female,HR,HR Assistant,2023-07-22,1978-12-07,New York,58600,3,Active,,ajones@company.com
+E1020,Mary,Anderson,Female,Marketing,Marketing Analyst,2014-09-20,1975-01-31,Houston,46600,3,Active,,manderson@company.com
+E1021,James,Smith,Male,Finance,Financial Analyst,2020-03-28,1979-12-24,Houston,58200,5,Active,,jsmith@company.com
+E1022,Hassan,Harris,Male,Sales,Senior Sales Executive,2013-07-01,1972-10-27,Seattle,64200,5,Active,,hharris@company.com
+E1023,Ava,Thompson,Female,Marketing,Content Specialist,2012-07-14,1978-10-01,Houston,74700,4,Active,,athompson@company.com
+E1024,Leila,Harris,Female,Sales,Sales Executive,2018-10-21,1986-03-25,Seattle,59400,4,Active,,lharris@company.com
+E1025,Sarah,Hall,Female,Sales,Sales Executive,2019-08-24,1976-01-24,Chicago,46800,3,Active,,shall@company.com
+E1026,Susan,Hernandez,Female,IT,Support Technician,2016-07-02,1982-04-05,Houston,46500,2,Resigned,2024-09-14,shernandez@company.com
+E1027,Andrew,Young,Male,Operations,Logistics Coordinator,2015-03-05,1970-06-10,Chicago,72400,5,Active,,ayoung@company.com
+E1028,Kevin,Moore,Male,Marketing,Content Specialist,2019-09-19,1974-06-15,Houston,81700,3,Active,,kmoore@company.com
+E1029,Jennifer,Patel,Female,Sales,Sales Executive,2016-02-19,1987-02-07,New York,48200,2,Resigned,2023-12-19,jpatel@company.com
+E1030,Patricia,Lewis,Female,Operations,Operations Associate,2019-03-29,1996-03-02,Houston,47100,5,Active,,plewis@company.com
+E1031,Emily,Wilson,Female,Sales,Senior Sales Executive,2016-07-04,1979-08-01,Chicago,75900,4,Active,,ewilson@company.com
+E1032,Robert,Chen,Male,Sales,Sales Executive,2015-03-08,1993-01-05,Houston,54900,3,Active,,rchen@company.com
+E1033,Hannah,Allen,Female,Operations,Operations Associate,2017-06-01,1980-07-15,Seattle,54800,3,Resigned,2024-04-15,hallen@company.com
+E1034,Luis,White,Male,IT,Support Technician,2020-05-01,1994-03-15,Seattle,46800,5,Active,,lwhite@company.com
+E1035,Nadia,Martin,Female,IT,Support Technician,2020-10-15,1983-04-03,Houston,51700,3,Active,,
+E1036,Arjun,Johnson,Male,Sales,Sales Executive,2025-04-11,1969-08-29,Chicago,51300,3,Active,,ajohnson@company.com
+E1037,Chloe,Clark,Female,IT,Software Developer,2017-10-09,1965-06-29,Chicago,63200,5,Active,,cclark@company.com
+E1038,Samuel,Lewis,Male,Operations,Logistics Coordinator,2014-02-08,1975-10-22,Chicago,59500,3,Active,,slewis@company.com
+E1039,Aisha,Wilson,Female,Operations,Operations Manager,2021-04-20,1975-08-10,Seattle,91400,2,Active,,awilson@company.com
+E1040,Samuel,Martinez,Male,Marketing,Marketing Analyst,2020-12-13,1980-12-13,Seattle,45000,3,Active,,smartinez@company.com
+E1041,Brian,Lopez,Male,Sales,Senior Sales Executive,2020-08-18,1978-07-09,New York,63500,3,Active,,blopez@company.com
+E1042,Andrew,Rahman,Male,IT,Support Technician,2021-04-25,1967-01-11,Chicago,51100,2,Resigned,2025-01-04,arahman@company.com
+E1043,Sarah,Clark,Female,Marketing,Marketing Analyst,2017-12-30,1976-08-07,Houston,50600,4,Active,,sclark@company.com
+E1044,Hannah,King,Female,IT,Software Developer,2013-05-10,1970-07-26,Chicago,62200,2,Active,,hking@company.com
+E1045,Elizabeth,Clark,Female,Sales,Sales Executive,2014-03-17,1965-01-26,Chicago,57700,2,Active,,eclark@company.com
+E1046,Carlos,Rahman,Male,Sales,Sales Manager,2023-08-25,1988-06-07,Chicago,97000,2,Active,,crahman@company.com
+E1047,Olivia,Wilson,Female,Sales,Sales Executive,2025-01-29,1995-07-22,New York,59000,4,Resigned,2025-06-08,owilson@company.com
+E1048,Robert,Patel,Male,IT,Support Technician,2012-06-09,1970-04-25,Seattle,44700,4,Active,,rpatel@company.com
+E1049,James,Rodriguez,Male,Marketing,Content Specialist,2012-08-19,1982-09-06,Chicago,82200,2,Active,,jrodriguez@company.com
+E1050,Robert,Scott,Male,Sales,Senior Sales Executive,2025-07-27,1970-07-24,Houston,63800,4,Resigned,2025-11-27,rscott@company.com
+E1051,James,Allen,Male,Operations,Logistics Coordinator,2024-06-29,1992-05-31,Houston,63300,2,Active,,jallen@company.com
+E1052,Noah,Jackson,Male,Marketing,Marketing Analyst,2022-01-08,1978-04-30,New York,50000,5,Active,,
+E1053,Mary,Anderson,Female,IT,Support Technician,2022-05-02,1991-04-13,Seattle,43800,3,Active,,manderson@company.com
+E1054,Aisha,Walker,Female,IT,Support Technician,2019-09-17,1990-04-01,Chicago,48300,3,Resigned,2024-03-08,awalker@company.com
+E1055,Ahmed,Thompson,Male,Finance,Financial Analyst,2015-08-05,1973-11-26,Seattle,79300,5,Active,,athompson@company.com
+E1056,Sophia,Clark,Female,Operations,Logistics Coordinator,2023-11-04,1973-11-06,Houston,79800,3,Resigned,2025-01-02,sclark@company.com
+E1057,Noah,Taylor,Male,IT,IT Manager,2017-07-25,1968-06-14,Houston,123600,2,Active,,ntaylor@company.com
+E1058,Ryan,Brown,Male,Marketing,Marketing Analyst,2023-09-03,1997-08-11,Seattle,48000,5,Resigned,2025-02-25,rbrown@company.com
+E1059,Emma,Lopez,Female,HR,HR Assistant,2017-07-14,1988-08-09,Chicago,48500,3,Active,,elopez@company.com
+E1060,Ananya,Martinez,Female,Operations,Operations Associate,2016-10-15,1985-10-02,New York,57900,4,Active,,amartinez@company.com
+E1061,Leila,Lopez,Female,Operations,Logistics Coordinator,2012-08-21,1981-08-12,Houston,70200,1,Active,,llopez@company.com
+E1062,Yuki,Allen,Female,IT,Support Technician,2025-04-06,1987-07-29,New York,54000,4,Active,,yallen@company.com
+E1063,Joshua,Allen,Male,Sales,Sales Executive,2020-02-12,1969-12-10,Houston,45700,2,Active,,jallen@company.com
+E1064,James,White,Male,Operations,Operations Associate,2015-11-01,1970-08-23,Houston,43700,4,Active,,jwhite@company.com
+E1065,Hassan,Rodriguez,Male,IT,Software Developer,2019-09-09,1965-01-12,Chicago,83300,3,Active,,hrodriguez@company.com
+E1066,Mia,Smith,Female,Operations,Logistics Coordinator,2023-02-22,1991-09-25,New York,61600,5,Active,,msmith@company.com
+E1067,Jason,White,Male,Sales,Sales Executive,2022-03-15,1968-08-31,Seattle,56800,1,Active,,jwhite@company.com
+E1068,Chloe,Lopez,Female,Sales,Senior Sales Executive,2015-06-30,1973-03-17,Chicago,80600,3,Active,,clopez@company.com
+E1069,Michael,Wilson,Male,Finance,Financial Analyst,2023-01-05,1968-05-28,New York,58500,3,Resigned,2024-06-23,mwilson@company.com
+E1070,Jennifer,Lewis,Female,Sales,Sales Executive,2024-04-22,1971-08-27,Seattle,44000,3,Resigned,2025-03-06,jlewis@company.com
+E1071,Susan,Davis,Female,IT,Software Developer,2023-02-21,1983-08-24,Houston,84600,4,Active,,sdavis@company.com
+E1072,Carlos,White,Male,Operations,Operations Associate,2018-01-05,1975-06-08,Chicago,45700,3,Active,,cwhite@company.com
+E1073,Jason,Young,Male,Finance,Accountant,2023-05-14,2001-07-27,Chicago,49800,3,Active,,jyoung@company.com
+E1074,Jason,Chen,Male,Operations,Logistics Coordinator,2024-12-17,1967-12-29,Houston,61200,2,Active,,jchen@company.com
+E1075,Sarah,Nguyen,Female,Operations,Operations Associate,2013-10-29,1979-03-25,Chicago,59900,3,Active,,snguyen@company.com
+E1076,Hannah,Smith,Female,IT,IT Manager,2024-08-25,1971-05-01,New York,105500,2,Resigned,2025-01-22,hsmith@company.com
+E1077,Mary,Lee,Female,Sales,Sales Manager,2012-03-15,1989-10-06,Houston,123500,4,Active,,
+E1078,Emma,King,Female,IT,Software Developer,2014-06-08,1990-07-10,Houston,72600,3,Active,,eking@company.com
+E1079,Fatima,Jones,Female,Operations,Operations Manager,2016-02-20,1989-01-23,Chicago,106100,4,Active,,fjones@company.com
+E1080,Daniel,Garcia,Male,Sales,Sales Executive,2013-02-20,1969-07-20,Houston,50600,4,Active,,
+E1081,Patricia,Brown,Female,Operations,Logistics Coordinator,2012-05-20,1988-12-22,Seattle,74800,2,Active,,pbrown@company.com
+E1082,Patricia,Lopez,Female,Operations,Logistics Coordinator,2023-12-10,1984-11-22,New York,83700,4,Active,,plopez@company.com
+E1083,Kevin,Patel,Male,HR,HR Assistant,2016-02-29,1991-02-06,New York,54900,4,Active,,kpatel@company.com
+E1084,Omar,Young,Male,Finance,Accountant,2015-06-21,1985-04-14,New York,45900,3,Active,,oyoung@company.com
+E1085,Karen,Rodriguez,Female,Sales,Sales Executive,2022-06-03,1994-01-06,Seattle,58600,4,Active,,krodriguez@company.com
+E1086,Ravi,Miller,Male,IT,Software Developer,2019-11-11,1965-10-27,Seattle,71900,5,Active,,rmiller@company.com
+E1087,Ravi,Jackson,Male,IT,Support Technician,2022-03-21,2000-02-02,Houston,50100,3,Active,,rjackson@company.com
+E1088,Emma,Clark,Female,Sales,Sales Manager,2017-11-09,1966-10-13,Chicago,129300,3,Resigned,2025-05-28,eclark@company.com
+E1089,James,Garcia,Male,Marketing,Marketing Manager,2012-02-10,1968-05-17,New York,128400,4,Resigned,2023-12-12,jgarcia@company.com
+E1090,Sarah,Jones,Female,Operations,Operations Associate,2023-03-28,1966-05-22,Chicago,46300,3,Active,,sjones@company.com
+E1091,Linda,Miller,Female,Operations,Operations Associate,2020-10-30,1987-09-25,New York,59000,3,Active,,lmiller@company.com
+E1092,Wei,Khan,Male,Marketing,Marketing Analyst,2015-02-01,1986-04-08,New York,45000,1,Active,,wkhan@company.com
+E1093,Ravi,Moore,Male,Marketing,Content Specialist,2024-12-21,2001-11-14,Houston,70300,3,Active,,rmoore@company.com
+E1094,Noah,Smith,Male,Sales,Sales Executive,2021-01-04,1972-12-31,Chicago,54600,4,Active,,nsmith@company.com
+E1095,Jason,Hussain,Male,Sales,Senior Sales Executive,2018-12-31,1968-06-22,Chicago,68500,4,Active,,jhussain@company.com
+E1096,Ananya,Johnson,Female,Finance,Accountant,2025-04-04,1997-03-14,Houston,59600,4,Active,,ajohnson@company.com
+E1097,Ryan,Lewis,Male,Marketing,Marketing Analyst,2017-06-29,1972-12-06,New York,49600,2,Resigned,2024-07-05,rlewis@company.com
+E1098,Mei,Jones,Female,Finance,Finance Manager,2020-03-18,1991-11-02,New York,108900,4,Active,,mjones@company.com
+E1099,Brian,Walker,Male,Operations,Logistics Coordinator,2019-02-15,1985-11-28,New York,65200,3,Active,,bwalker@company.com
+E1100,Liam,Young,Male,Sales,Senior Sales Executive,2020-11-24,1979-08-13,Chicago,76700,4,Active,,lyoung@company.com
+E1101,Ryan,Davis,Male,Finance,Accountant,2017-02-04,1979-01-29,New York,43800,4,Active,,
+E1102,Mei,Thompson,Female,IT,Software Developer,2020-03-08,1991-01-03,New York,71800,4,Active,,mthompson@company.com
+E1103,Olivia,Lopez,Female,Sales,Sales Executive,2025-02-02,1998-01-01,Chicago,53600,4,Active,,olopez@company.com
+E1104,Noah,Hall,Male,IT,Support Technician,2025-06-12,1969-09-08,Chicago,51200,3,Resigned,2025-11-30,nhall@company.com
+E1105,Emma,Thomas,Female,Finance,Financial Analyst,2015-05-20,1987-06-10,Seattle,62700,3,Active,,ethomas@company.com
+E1106,Ananya,Jackson,Female,Sales,Senior Sales Executive,2017-05-16,1967-06-27,New York,66900,3,Active,,ajackson@company.com
+E1107,Ahmed,White,Male,Finance,Accountant,2025-04-12,1980-10-13,New York,52600,3,Active,,awhite@company.com
+E1108,Mary,Walker,Female,Sales,Senior Sales Executive,2021-04-18,1999-04-29,Seattle,82100,4,Active,,mwalker@company.com
+E1109,Sofia,Jones,Female,Sales,Senior Sales Executive,2014-06-23,1976-04-28,New York,74700,2,Resigned,2024-09-08,sjones@company.com
+E1110,Kevin,Khan,Male,HR,HR Assistant,2021-07-15,1972-06-13,Houston,55500,5,Active,,kkhan@company.com
+E1111,Ethan,Young,Male,Finance,Accountant,2025-01-22,1985-08-19,Chicago,58300,4,Active,,eyoung@company.com
+E1112,Liam,Garcia,Male,Sales,Sales Executive,2017-09-13,1978-01-17,New York,54200,3,Active,,lgarcia@company.com
+E1113,Leila,Thompson,Female,Sales,Sales Manager,2018-03-25,1972-06-03,New York,118400,4,Active,,lthompson@company.com
+E1114,Olivia,Nguyen,Female,Sales,Senior Sales Executive,2024-03-23,1999-06-11,Seattle,73300,4,Active,,onguyen@company.com
+E1115,Chloe,Rahman,Female,Marketing,Marketing Analyst,2022-11-29,1989-11-24,Chicago,53100,2,Active,,crahman@company.com
+E1116,Kenji,Scott,Male,Operations,Logistics Coordinator,2023-12-22,1974-04-19,Houston,69400,4,Active,,kscott@company.com
+E1117,Liam,Khan,Male,Operations,Operations Associate,2016-05-23,1976-07-01,Chicago,42400,4,Active,,lkhan@company.com
+E1118,David,Taylor,Male,Finance,Accountant,2024-01-10,1979-11-01,Houston,46800,3,Active,,dtaylor@company.com
+E1119,Matthew,Scott,Male,Operations,Logistics Coordinator,2012-02-03,1966-07-25,Chicago,60200,3,Active,,mscott@company.com
+E1120,Patricia,Nguyen,Female,Operations,Operations Associate,2014-03-26,1988-09-15,New York,51800,2,Resigned,2024-03-10,pnguyen@company.com
+E1121,Kenji,Anderson,Male,Sales,Sales Executive,2021-11-10,1966-10-17,Chicago,55700,3,Active,,kanderson@company.com
+E1122,Mary,Rodriguez,Female,IT,Support Technician,2014-12-08,1968-08-04,Houston,50500,3,Active,,mrodriguez@company.com
+E1123,Olivia,Wilson,Female,Sales,Senior Sales Executive,2020-10-04,1975-07-15,Chicago,71800,4,Active,,owilson@company.com
+E1124,Leila,Hernandez,Female,Sales,Sales Manager,2015-07-13,1972-01-10,Seattle,113300,4,Active,,lhernandez@company.com
+E1125,Lucas,Allen,Male,Finance,Finance Manager,2012-11-07,1975-05-20,New York,102500,2,Active,,lallen@company.com
+E1126,Priya,Smith,Female,Sales,Sales Executive,2020-08-02,1988-11-20,New York,46900,2,Active,,psmith@company.com
+E1127,Maria,Anderson,Female,Finance,Financial Analyst,2025-07-08,1973-06-21,Houston,81900,3,Active,,manderson@company.com
+E1128,Lucas,Chen,Male,Operations,Logistics Coordinator,2013-11-02,1974-09-19,Chicago,73800,2,Active,,lchen@company.com
+E1129,Sofia,Thompson,Female,IT,Software Developer,2025-05-25,1985-01-31,New York,80900,1,Active,,sthompson@company.com
+E1130,Karen,Martin,Female,Sales,Senior Sales Executive,2020-04-15,1974-06-02,Seattle,77800,3,Active,,kmartin@company.com
+E1131,Ravi,Thompson,Male,Sales,Sales Executive,2021-06-12,1971-02-13,Chicago,49400,3,Active,,rthompson@company.com
+E1132,Ethan,Wilson,Male,Operations,Logistics Coordinator,2022-05-01,1990-07-26,Seattle,64800,2,Active,,ewilson@company.com
+E1133,Hassan,Jackson,Male,HR,HR Generalist,2018-11-27,1991-03-13,New York,76400,3,Active,,hjackson@company.com
+E1134,Noah,Nguyen,Male,Operations,Operations Associate,2022-02-11,1973-11-19,Houston,49700,4,Active,,nnguyen@company.com
+E1135,Kevin,White,Male,Operations,Operations Associate,2023-01-31,1997-08-06,Seattle,47000,3,Active,,
+E1136,Mia,Hussain,Female,Sales,Sales Executive,2020-05-20,1974-10-07,Seattle,54600,4,Resigned,2023-08-23,mhussain@company.com
+E1137,Mary,Taylor,Female,Marketing,Marketing Analyst,2022-06-28,1965-08-23,New York,44600,3,Active,,mtaylor@company.com
+E1138,Arjun,Jones,Male,Marketing,Marketing Manager,2020-02-02,1977-07-11,Houston,115000,4,Active,,ajones@company.com
+E1139,Andrew,Wright,Male,Sales,Senior Sales Executive,2014-01-10,1982-10-30,Houston,74000,3,Active,,awright@company.com
+E1140,Karen,Rahman,Female,Marketing,Marketing Manager,2016-04-19,1977-12-03,New York,116900,4,Active,,krahman@company.com
+E1141,Sophia,Miller,Female,Operations,Operations Associate,2016-04-14,1994-04-12,Houston,60000,2,Resigned,2025-10-31,smiller@company.com
+E1142,Daniel,Thompson,Male,Finance,Accountant,2023-04-03,2000-10-03,New York,59200,4,Active,,dthompson@company.com
+E1143,Mia,Smith,Female,Sales,Senior Sales Executive,2019-06-05,1993-02-02,New York,72800,5,Active,,msmith@company.com
+E1144,Chloe,Rahman,Female,Finance,Financial Analyst,2013-02-09,1978-10-04,Chicago,63000,2,Active,,crahman@company.com
+E1145,Wei,Nguyen,Male,Sales,Senior Sales Executive,2017-02-23,1967-07-29,Seattle,71200,3,Active,,wnguyen@company.com
+E1146,Hannah,Rahman,Female,Finance,Financial Analyst,2015-11-15,1986-03-27,Seattle,80400,3,Active,,hrahman@company.com
+E1147,Elizabeth,Moore,Female,Marketing,Content Specialist,2019-12-25,1975-08-25,New York,77500,5,Resigned,2024-01-30,emoore@company.com
+E1148,Aisha,Jones,Female,Marketing,Marketing Analyst,2025-04-26,1986-06-04,New York,50700,3,Active,,ajones@company.com
+E1149,Nadia,Scott,Female,Operations,Operations Associate,2021-09-03,1980-08-16,Houston,58700,4,Resigned,2023-01-02,nscott@company.com
+E1150,Priya,Thompson,Female,Marketing,Marketing Manager,2025-03-24,1967-11-25,Houston,108400,5,Active,,pthompson@company.com

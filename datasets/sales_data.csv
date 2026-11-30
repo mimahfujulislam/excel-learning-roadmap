@@ -1,0 +1,1001 @@
+OrderID,OrderDate,ShipDate,CustomerID,ProductID,Category,Region,SalesRep,Quantity,UnitPrice,Discount,Revenue,PaymentMethod,OrderStatus
+SO-10001,2025-01-01,2025-01-05,C0040,P035,Office Supplies,North,Alice Morgan,19,21.19,0.0,402.61,Credit Card,Delivered
+SO-10002,2025-01-02,2025-01-09,C0018,P031,Office Supplies,East,Emma Brooks,2,42.29,0.0,84.58,Bank Transfer,Delivered
+SO-10003,2025-01-03,2025-01-05,C0077,P032,Office Supplies,West,Grace Liu,25,37.19,0.05,883.26,Credit Card,Delivered
+SO-10004,2025-01-03,2025-01-06,C0102,P023,Furniture,West,Henry Walsh,4,234.99,0.1,845.96,Bank Transfer,Cancelled
+SO-10005,2025-01-04,2025-01-07,C0161,P025,Furniture,West,Grace Liu,4,299.99,0.05,1139.96,Cash,Delivered
+SO-10006,2025-01-04,2025-01-09,C0173,P003,Electronics,West,Henry Walsh,1,869.99,0.05,826.49,Credit Card,Delivered
+SO-10007,2025-01-05,2025-01-12,C0143,P035,Office Supplies,South,David Okafor,23,21.19,0.0,487.37,Credit Card,Returned
+SO-10008,2025-01-06,2025-01-13,C0135,P030,Office Supplies,North,Alice Morgan,2,29.59,0.15,50.3,Bank Transfer,Delivered
+SO-10009,2025-01-06,2025-01-12,C0180,P019,Accessories,North,Alice Morgan,8,64.99,0.05,493.92,Credit Card,Delivered
+SO-10010,2025-01-06,2025-01-10,C0192,P015,Accessories,East,Emma Brooks,7,179.99,0.0,1259.93,Credit Card,Delivered
+SO-10011,2025-01-06,2025-01-07,C0103,P006,Electronics,West,Henry Walsh,4,184.99,0.0,739.96,Credit Card,Delivered
+SO-10012,2025-01-06,2025-01-07,C0082,P019,Accessories,West,Grace Liu,11,64.99,0.0,714.89,Credit Card,Delivered
+SO-10013,2025-01-06,2025-01-12,C0187,P014,Accessories,South,Carmen Diaz,9,89.99,0.0,809.91,Cash,Cancelled
+SO-10014,2025-01-07,2025-01-14,C0090,P032,Office Supplies,North,Brian Foster,13,37.19,0.0,483.47,Bank Transfer,Delivered
+SO-10015,2025-01-07,2025-01-08,C0114,P014,Accessories,North,Brian Foster,10,89.99,0.05,854.9,Bank Transfer,Delivered
+SO-10016,2025-01-08,2025-01-10,C0032,P029,Furniture,South,Carmen Diaz,3,144.99,0.15,369.72,PayPal,Delivered
+SO-10017,2025-01-08,2025-01-15,C0125,P023,Furniture,North,Alice Morgan,5,234.99,0.0,1174.95,Credit Card,Delivered
+SO-10018,2025-01-08,2025-01-10,C0173,P033,Office Supplies,West,Henry Walsh,16,8.89,0.1,128.02,Bank Transfer,Returned
+SO-10019,2025-01-08,2025-01-15,C0098,P026,Furniture,South,Carmen Diaz,5,324.99,0.05,1543.7,Credit Card,Delivered
+SO-10020,2025-01-10,2025-01-14,C0023,P002,Electronics,East,Emma Brooks,1,1154.99,0.0,1154.99,Bank Transfer,Delivered
+SO-10021,2025-01-10,2025-01-17,C0013,P022,Furniture,East,Farhan Ali,4,329.99,0.1,1187.96,Credit Card,Delivered
+SO-10022,2025-01-11,2025-01-18,C0025,P016,Accessories,East,Emma Brooks,5,224.99,0.05,1068.7,Bank Transfer,Delivered
+SO-10023,2025-01-11,2025-01-14,C0144,P014,Accessories,South,David Okafor,7,89.99,0.0,629.93,Bank Transfer,Delivered
+SO-10024,2025-01-12,2025-01-19,C0165,P032,Office Supplies,East,Emma Brooks,13,37.19,0.0,483.47,Credit Card,Delivered
+SO-10025,2025-01-13,2025-01-20,C0122,P020,Accessories,East,Emma Brooks,1,69.99,0.05,66.49,Credit Card,Returned
+SO-10026,2025-01-13,2025-01-20,C0192,P009,Electronics,East,Emma Brooks,3,284.99,0.0,854.97,Credit Card,Delivered
+SO-10027,2025-01-13,2025-01-15,C0120,P007,Electronics,East,Emma Brooks,3,699.99,0.0,2099.97,Credit Card,Delivered
+SO-10028,2025-01-13,2025-01-19,C0047,P016,Accessories,East,Farhan Ali,7,224.99,0.0,1574.93,PayPal,Delivered
+SO-10029,2025-01-14,2025-01-16,C0037,P018,Accessories,West,Grace Liu,2,29.99,0.0,59.98,Credit Card,Returned
+SO-10030,2025-01-14,2025-01-21,C0029,P006,Electronics,North,Alice Morgan,1,184.99,0.05,175.74,PayPal,Delivered
+SO-10031,2025-01-15,2025-01-21,C0038,P037,Office Supplies,South,David Okafor,23,99.99,0.1,2069.79,Credit Card,Delivered
+SO-10032,2025-01-15,2025-01-20,C0153,P031,Office Supplies,East,Farhan Ali,12,42.29,0.0,507.48,PayPal,Delivered
+SO-10033,2025-01-15,2025-01-17,C0128,P033,Office Supplies,East,Farhan Ali,21,8.89,0.0,186.69,Credit Card,Delivered
+SO-10034,2025-01-15,2025-01-16,C0124,P013,Accessories,South,Carmen Diaz,9,64.99,0.0,584.91,Credit Card,Delivered
+SO-10035,2025-01-16,2025-01-18,C0177,P033,Office Supplies,East,Emma Brooks,3,8.89,0.1,24.0,Credit Card,Delivered
+SO-10036,2025-01-17,2025-01-21,C0148,P025,Furniture,West,Grace Liu,4,299.99,0.0,1199.96,Credit Card,Delivered
+SO-10037,2025-01-17,2025-01-24,C0157,P005,Electronics,North,Alice Morgan,3,354.99,0.0,1064.97,PayPal,Returned
+SO-10038,2025-01-20,2025-01-26,C0199,P017,Accessories,East,Emma Brooks,2,169.99,0.0,339.98,PayPal,Delivered
+SO-10039,2025-01-21,2025-01-27,C0152,P004,Electronics,South,Carmen Diaz,1,209.99,0.05,199.49,Bank Transfer,Delivered
+SO-10040,2025-01-21,2025-01-25,C0132,P011,Accessories,East,Farhan Ali,9,24.99,0.0,224.91,PayPal,Delivered
+SO-10041,2025-01-21,2025-01-28,C0123,P025,Furniture,South,Carmen Diaz,4,299.99,0.1,1079.96,Bank Transfer,Delivered
+SO-10042,2025-01-22,2025-01-28,C0187,P024,Furniture,South,Carmen Diaz,3,409.99,0.05,1168.47,Credit Card,Delivered
+SO-10043,2025-01-22,2025-01-28,C0128,P038,Office Supplies,East,Farhan Ali,6,144.99,0.0,869.94,Bank Transfer,Shipped
+SO-10044,2025-01-23,2025-01-25,C0053,P018,Accessories,North,Brian Foster,8,29.99,0.0,239.92,Credit Card,Delivered
+SO-10045,2025-01-25,2025-01-30,C0195,P003,Electronics,East,Farhan Ali,4,869.99,0.1,3131.96,Credit Card,Delivered
+SO-10046,2025-01-25,2025-01-28,C0127,P013,Accessories,West,Henry Walsh,1,64.99,0.1,58.49,Credit Card,Delivered
+SO-10047,2025-01-26,2025-01-30,C0089,P021,Furniture,West,Henry Walsh,2,449.99,0.05,854.98,Bank Transfer,Delivered
+SO-10048,2025-01-26,2025-01-28,C0068,P024,Furniture,South,Carmen Diaz,4,409.99,0.05,1557.96,PayPal,Delivered
+SO-10049,2025-01-26,2025-01-30,C0155,P023,Furniture,West,Grace Liu,1,234.99,0.0,234.99,Bank Transfer,Delivered
+SO-10050,2025-01-26,2025-02-01,C0107,P038,Office Supplies,East,Emma Brooks,10,144.99,0.05,1377.4,PayPal,Delivered
+SO-10051,2025-01-27,2025-01-29,C0025,P014,Accessories,East,Farhan Ali,4,89.99,0.0,359.96,PayPal,Delivered
+SO-10052,2025-01-27,2025-02-02,C0039,P030,Office Supplies,South,David Okafor,16,29.59,0.0,473.44,Credit Card,Shipped
+SO-10053,2025-01-27,2025-02-03,C0005,P019,Accessories,North,Alice Morgan,6,64.99,0.0,389.94,PayPal,Shipped
+SO-10054,2025-01-27,2025-02-01,C0141,P030,Office Supplies,North,Alice Morgan,5,29.59,0.0,147.95,Credit Card,Returned
+SO-10055,2025-01-29,2025-01-31,C0113,P003,Electronics,North,Brian Foster,3,869.99,0.05,2479.47,Bank Transfer,Delivered
+SO-10056,2025-01-30,2025-02-03,C0030,P027,Furniture,South,Carmen Diaz,1,124.99,0.0,124.99,Bank Transfer,Delivered
+SO-10057,2025-01-30,2025-02-02,C0038,P008,Electronics,South,David Okafor,2,459.99,0.15,781.98,PayPal,Delivered
+SO-10058,2025-01-30,2025-02-04,C0165,P002,Electronics,East,Emma Brooks,1,1154.99,0.0,1154.99,Credit Card,Delivered
+SO-10059,2025-01-30,2025-02-03,C0096,P005,Electronics,East,Farhan Ali,3,354.99,0.0,1064.97,PayPal,Delivered
+SO-10060,2025-01-31,2025-02-07,C0123,P012,Accessories,South,David Okafor,6,99.99,0.0,599.94,Credit Card,Returned
+SO-10061,2025-02-01,2025-02-03,C0023,P010,Electronics,East,Farhan Ali,1,129.99,0.0,129.99,Credit Card,Delivered
+SO-10062,2025-02-01,2025-02-07,C0064,P009,Electronics,South,Carmen Diaz,3,284.99,0.0,854.97,Bank Transfer,Delivered
+SO-10063,2025-02-01,2025-02-03,C0080,P010,Electronics,West,Grace Liu,4,129.99,0.05,493.96,Bank Transfer,Shipped
+SO-10064,2025-02-02,2025-02-04,C0126,P010,Electronics,North,Alice Morgan,2,129.99,0.0,259.98,Credit Card,Delivered
+SO-10065,2025-02-02,2025-02-06,C0034,P036,Office Supplies,North,Alice Morgan,17,114.99,0.0,1954.83,Credit Card,Returned
+SO-10066,2025-02-03,2025-02-05,C0138,P008,Electronics,West,Grace Liu,3,459.99,0.0,1379.97,Cash,Returned
+SO-10067,2025-02-03,2025-02-07,C0121,P036,Office Supplies,North,Alice Morgan,10,114.99,0.0,1149.9,PayPal,Delivered
+SO-10068,2025-02-03,2025-02-09,C0008,P037,Office Supplies,North,Brian Foster,14,99.99,0.1,1259.87,Bank Transfer,Delivered
+SO-10069,2025-02-03,2025-02-09,C0049,P001,Electronics,West,Henry Walsh,2,1179.99,0.0,2359.98,Bank Transfer,Delivered
+SO-10070,2025-02-03,2025-02-07,C0115,P037,Office Supplies,East,Farhan Ali,2,99.99,0.0,199.98,Credit Card,Delivered
+SO-10071,2025-02-03,2025-02-04,C0155,P026,Furniture,West,Grace Liu,5,324.99,0.05,1543.7,Credit Card,Delivered
+SO-10072,2025-02-04,2025-02-05,C0054,P031,Office Supplies,West,Henry Walsh,5,42.29,0.0,211.45,Bank Transfer,Delivered
+SO-10073,2025-02-05,2025-02-09,C0102,P017,Accessories,West,Grace Liu,10,169.99,0.05,1614.9,Credit Card,Delivered
+SO-10074,2025-02-05,2025-02-09,C0002,P020,Accessories,East,Emma Brooks,1,69.99,0.0,69.99,PayPal,Delivered
+SO-10075,2025-02-05,2025-02-08,C0094,P036,Office Supplies,North,Brian Foster,9,114.99,0.05,983.16,Credit Card,Delivered
+SO-10076,2025-02-06,2025-02-07,C0076,P014,Accessories,North,Brian Foster,9,89.99,0.0,809.91,Bank Transfer,Returned
+SO-10077,2025-02-07,2025-02-08,C0109,P001,Electronics,West,Henry Walsh,4,1179.99,0.0,4719.96,PayPal,Delivered
+SO-10078,2025-02-08,2025-02-13,C0136,P029,Furniture,West,Henry Walsh,4,144.99,0.1,521.96,Credit Card,Delivered
+SO-10079,2025-02-08,2025-02-14,C0089,P006,Electronics,West,Grace Liu,3,184.99,0.15,471.72,Credit Card,Delivered
+SO-10080,2025-02-09,2025-02-15,C0024,P014,Accessories,North,Alice Morgan,9,89.99,0.1,728.92,Bank Transfer,Delivered
+SO-10081,2025-02-10,2025-02-12,C0124,P012,Accessories,South,Carmen Diaz,2,99.99,0.0,199.98,Bank Transfer,Delivered
+SO-10082,2025-02-11,2025-02-13,C0193,P015,Accessories,North,Alice Morgan,8,179.99,0.0,1439.92,Credit Card,Delivered
+SO-10083,2025-02-11,2025-02-13,C0018,P009,Electronics,East,Farhan Ali,2,284.99,0.1,512.98,PayPal,Delivered
+SO-10084,2025-02-11,2025-02-14,C0051,P018,Accessories,West,Grace Liu,11,29.99,0.1,296.9,Bank Transfer,Delivered
+SO-10085,2025-02-11,2025-02-17,C0104,P001,Electronics,South,Carmen Diaz,2,1179.99,0.0,2359.98,Bank Transfer,Delivered
+SO-10086,2025-02-11,2025-02-18,C0027,P017,Accessories,West,Grace Liu,6,169.99,0.0,1019.94,Credit Card,Delivered
+SO-10087,2025-02-12,2025-02-13,C0170,P032,Office Supplies,North,Brian Foster,13,37.19,0.0,483.47,Credit Card,Delivered
+SO-10088,2025-02-12,2025-02-13,C0045,P034,Office Supplies,South,David Okafor,24,11.09,0.15,226.24,Bank Transfer,Delivered
+SO-10089,2025-02-13,2025-02-18,C0138,P018,Accessories,West,Henry Walsh,8,29.99,0.0,239.92,Credit Card,Delivered
+SO-10090,2025-02-13,2025-02-16,C0116,P023,Furniture,South,David Okafor,4,234.99,0.0,939.96,Bank Transfer,Delivered
+SO-10091,2025-02-14,2025-02-15,C0102,P016,Accessories,West,Grace Liu,8,224.99,0.0,1799.92,Bank Transfer,Shipped
+SO-10092,2025-02-15,2025-02-16,C0047,P037,Office Supplies,East,Farhan Ali,9,99.99,0.0,899.91,PayPal,Delivered
+SO-10093,2025-02-15,2025-02-20,C0134,P010,Electronics,East,Emma Brooks,2,129.99,0.0,259.98,PayPal,Returned
+SO-10094,2025-02-15,2025-02-18,C0090,P036,Office Supplies,North,Brian Foster,25,114.99,0.0,2874.75,Credit Card,Delivered
+SO-10095,2025-02-16,2025-02-23,C0067,P013,Accessories,South,David Okafor,10,64.99,0.0,649.9,Bank Transfer,Delivered
+SO-10096,2025-02-16,2025-02-17,C0185,P004,Electronics,West,Grace Liu,3,209.99,0.0,629.97,Credit Card,Delivered
+SO-10097,2025-02-17,2025-02-24,C0045,P009,Electronics,South,David Okafor,1,284.99,0.0,284.99,Credit Card,Delivered
+SO-10098,2025-02-18,2025-02-25,C0124,P003,Electronics,South,Carmen Diaz,1,869.99,0.0,869.99,Bank Transfer,Delivered
+SO-10099,2025-02-18,2025-02-22,C0078,P001,Electronics,West,Grace Liu,4,1179.99,0.05,4483.96,Credit Card,Delivered
+SO-10100,2025-02-18,2025-02-21,C0062,P007,Electronics,East,Farhan Ali,3,699.99,0.0,2099.97,Bank Transfer,Delivered
+SO-10101,2025-02-19,2025-02-25,C0072,P006,Electronics,South,David Okafor,3,184.99,0.0,554.97,Credit Card,Delivered
+SO-10102,2025-02-19,2025-02-20,C0019,P030,Office Supplies,North,Alice Morgan,21,29.59,0.0,621.39,Credit Card,Delivered
+SO-10103,2025-02-19,2025-02-24,C0016,P039,Office Supplies,South,Carmen Diaz,8,49.99,0.0,399.92,Bank Transfer,Delivered
+SO-10104,2025-02-20,2025-02-22,C0048,P019,Accessories,North,Alice Morgan,1,64.99,0.0,64.99,PayPal,Delivered
+SO-10105,2025-02-20,2025-02-27,C0132,P008,Electronics,East,Farhan Ali,1,459.99,0.0,459.99,Bank Transfer,Delivered
+SO-10106,2025-02-20,2025-02-22,C0183,P002,Electronics,South,David Okafor,2,1154.99,0.1,2078.98,PayPal,Delivered
+SO-10107,2025-02-21,2025-02-26,C0144,P029,Furniture,South,Carmen Diaz,5,144.99,0.0,724.95,PayPal,Delivered
+SO-10108,2025-02-21,2025-02-28,C0121,P004,Electronics,North,Alice Morgan,1,209.99,0.0,209.99,Credit Card,Delivered
+SO-10109,2025-02-22,2025-02-25,C0049,P004,Electronics,West,Henry Walsh,3,209.99,0.05,598.47,Credit Card,Shipped
+SO-10110,2025-02-22,2025-02-26,C0040,P036,Office Supplies,North,Alice Morgan,20,114.99,0.0,2299.8,Bank Transfer,Delivered
+SO-10111,2025-02-22,2025-02-26,C0158,P020,Accessories,East,Farhan Ali,11,69.99,0.0,769.89,Cash,Shipped
+SO-10112,2025-02-22,2025-02-25,C0195,P008,Electronics,East,Farhan Ali,3,459.99,0.05,1310.97,PayPal,Delivered
+SO-10113,2025-02-22,2025-02-23,C0074,P016,Accessories,West,Grace Liu,1,224.99,0.05,213.74,Credit Card,Delivered
+SO-10114,2025-02-23,2025-03-01,C0164,P033,Office Supplies,North,Alice Morgan,14,8.89,0.1,112.01,PayPal,Delivered
+SO-10115,2025-02-23,2025-02-26,C0083,P021,Furniture,North,Brian Foster,1,449.99,0.05,427.49,Bank Transfer,Delivered
+SO-10116,2025-02-24,2025-02-26,C0078,P027,Furniture,West,Henry Walsh,2,124.99,0.0,249.98,Credit Card,Delivered
+SO-10117,2025-02-24,2025-02-26,C0029,P032,Office Supplies,North,Alice Morgan,7,37.19,0.0,260.33,Credit Card,Delivered
+SO-10118,2025-02-24,2025-02-27,C0068,P039,Office Supplies,South,David Okafor,4,49.99,0.0,199.96,Credit Card,Delivered
+SO-10119,2025-02-24,2025-03-02,C0065,P010,Electronics,West,Henry Walsh,2,129.99,0.1,233.98,Cash,Delivered
+SO-10120,2025-02-24,2025-02-25,C0164,P028,Furniture,North,Brian Foster,4,129.99,0.15,441.97,Bank Transfer,Shipped
+SO-10121,2025-02-25,2025-02-28,C0048,P004,Electronics,North,Brian Foster,2,209.99,0.05,398.98,PayPal,Delivered
+SO-10122,2025-02-25,2025-03-04,C0133,P038,Office Supplies,South,David Okafor,10,144.99,0.05,1377.4,Credit Card,Cancelled
+SO-10123,2025-02-25,2025-02-27,C0012,P013,Accessories,North,Alice Morgan,5,64.99,0.1,292.46,Bank Transfer,Delivered
+SO-10124,2025-02-26,2025-03-02,C0030,P004,Electronics,South,David Okafor,2,209.99,0.1,377.98,Credit Card,Delivered
+SO-10125,2025-02-26,2025-03-05,C0079,P030,Office Supplies,North,Brian Foster,23,29.59,0.0,680.57,PayPal,Delivered
+SO-10126,2025-02-26,2025-03-04,C0013,P014,Accessories,East,Emma Brooks,5,89.99,0.0,449.95,Credit Card,Delivered
+SO-10127,2025-02-26,2025-03-05,C0085,P032,Office Supplies,North,Brian Foster,24,37.19,0.15,758.68,Credit Card,Delivered
+SO-10128,2025-02-26,2025-03-04,C0093,P027,Furniture,East,Emma Brooks,1,124.99,0.15,106.24,Credit Card,Delivered
+SO-10129,2025-02-28,2025-03-06,C0095,P001,Electronics,East,Farhan Ali,4,1179.99,0.05,4483.96,Credit Card,Delivered
+SO-10130,2025-02-28,2025-03-06,C0006,P035,Office Supplies,East,Emma Brooks,22,21.19,0.0,466.18,Credit Card,Delivered
+SO-10131,2025-02-28,2025-03-07,C0141,P037,Office Supplies,North,Alice Morgan,25,99.99,0.1,2249.78,Credit Card,Delivered
+SO-10132,2025-03-01,2025-03-07,C0038,P031,Office Supplies,South,Carmen Diaz,8,42.29,0.0,338.32,Bank Transfer,Delivered
+SO-10133,2025-03-02,2025-03-06,C0029,P025,Furniture,North,Brian Foster,4,299.99,0.0,1199.96,Bank Transfer,Delivered
+SO-10134,2025-03-02,2025-03-04,C0102,P029,Furniture,West,Grace Liu,5,144.99,0.15,616.21,Bank Transfer,Delivered
+SO-10135,2025-03-02,2025-03-05,C0108,P020,Accessories,North,Brian Foster,2,69.99,0.0,139.98,Credit Card,Cancelled
+SO-10136,2025-03-02,2025-03-03,C0045,P022,Furniture,South,David Okafor,2,329.99,0.05,626.98,PayPal,Delivered
+SO-10137,2025-03-03,2025-03-10,C0126,P037,Office Supplies,North,Alice Morgan,8,99.99,0.0,799.92,PayPal,Delivered
+SO-10138,2025-03-03,2025-03-08,C0110,P019,Accessories,North,Brian Foster,9,64.99,0.0,584.91,Bank Transfer,Delivered
+SO-10139,2025-03-04,2025-03-09,C0166,P021,Furniture,East,Farhan Ali,4,449.99,0.0,1799.96,Credit Card,Delivered
+SO-10140,2025-03-04,2025-03-08,C0175,P032,Office Supplies,South,Carmen Diaz,17,37.19,0.05,600.62,Credit Card,Delivered
+SO-10141,2025-03-04,2025-03-09,C0159,P001,Electronics,North,Brian Foster,4,1179.99,0.0,4719.96,Bank Transfer,Delivered
+SO-10142,2025-03-05,2025-03-11,C0176,P019,Accessories,East,Emma Brooks,2,64.99,0.0,129.98,Credit Card,Delivered
+SO-10143,2025-03-06,2025-03-09,C0077,P031,Office Supplies,West,Henry Walsh,14,42.29,0.0,592.06,PayPal,Returned
+SO-10144,2025-03-06,2025-03-11,C0040,P034,Office Supplies,North,Alice Morgan,14,11.09,0.0,155.26,PayPal,Cancelled
+SO-10145,2025-03-06,2025-03-09,C0039,P031,Office Supplies,South,Carmen Diaz,14,42.29,0.0,592.06,Bank Transfer,Shipped
+SO-10146,2025-03-07,2025-03-08,C0031,P001,Electronics,West,Grace Liu,1,1179.99,0.15,1002.99,Credit Card,Delivered
+SO-10147,2025-03-07,2025-03-10,C0008,P012,Accessories,North,Brian Foster,1,99.99,0.0,99.99,Bank Transfer,Delivered
+SO-10148,2025-03-07,2025-03-13,C0135,P033,Office Supplies,North,Alice Morgan,3,8.89,0.05,25.34,PayPal,Delivered
+SO-10149,2025-03-07,2025-03-10,C0109,P038,Office Supplies,West,Grace Liu,22,144.99,0.1,2870.8,Bank Transfer,Returned
+SO-10150,2025-03-07,2025-03-08,C0147,P029,Furniture,East,Emma Brooks,5,144.99,0.0,724.95,PayPal,Shipped
+SO-10151,2025-03-08,2025-03-09,C0056,P003,Electronics,West,Grace Liu,2,869.99,0.1,1565.98,PayPal,Delivered
+SO-10152,2025-03-09,2025-03-12,C0148,P009,Electronics,West,Grace Liu,4,284.99,0.0,1139.96,Credit Card,Delivered
+SO-10153,2025-03-09,2025-03-12,C0102,P006,Electronics,West,Grace Liu,1,184.99,0.05,175.74,Credit Card,Cancelled
+SO-10154,2025-03-09,2025-03-13,C0063,P022,Furniture,East,Emma Brooks,1,329.99,0.15,280.49,Credit Card,Delivered
+SO-10155,2025-03-10,2025-03-15,C0017,P006,Electronics,South,David Okafor,1,184.99,0.0,184.99,Credit Card,Delivered
+SO-10156,2025-03-11,2025-03-12,C0003,P019,Accessories,West,Henry Walsh,7,64.99,0.0,454.93,PayPal,Delivered
+SO-10157,2025-03-12,2025-03-13,C0111,P021,Furniture,West,Grace Liu,3,449.99,0.15,1147.47,Credit Card,Cancelled
+SO-10158,2025-03-12,2025-03-13,C0172,P020,Accessories,South,David Okafor,11,69.99,0.0,769.89,Bank Transfer,Delivered
+SO-10159,2025-03-12,2025-03-17,C0143,P011,Accessories,South,Carmen Diaz,7,24.99,0.1,157.44,PayPal,Shipped
+SO-10160,2025-03-12,2025-03-19,C0124,P038,Office Supplies,South,Carmen Diaz,20,144.99,0.0,2899.8,Bank Transfer,Delivered
+SO-10161,2025-03-12,2025-03-18,C0023,P039,Office Supplies,East,Emma Brooks,12,49.99,0.1,539.89,PayPal,Returned
+SO-10162,2025-03-12,2025-03-13,C0134,P031,Office Supplies,East,Farhan Ali,24,42.29,0.15,862.72,Credit Card,Delivered
+SO-10163,2025-03-13,2025-03-18,C0037,P025,Furniture,West,Henry Walsh,3,299.99,0.0,899.97,Credit Card,Shipped
+SO-10164,2025-03-14,2025-03-16,C0115,P007,Electronics,East,Emma Brooks,4,699.99,0.0,2799.96,Credit Card,Delivered
+SO-10165,2025-03-14,2025-03-19,C0084,P019,Accessories,East,Farhan Ali,3,64.99,0.05,185.22,Credit Card,Delivered
+SO-10166,2025-03-14,2025-03-15,C0138,P004,Electronics,West,Grace Liu,1,209.99,0.0,209.99,PayPal,Delivered
+SO-10167,2025-03-14,2025-03-17,C0199,P017,Accessories,East,Emma Brooks,3,169.99,0.0,509.97,PayPal,Delivered
+SO-10168,2025-03-14,2025-03-16,C0049,P035,Office Supplies,West,Henry Walsh,6,21.19,0.0,127.14,Bank Transfer,Delivered
+SO-10169,2025-03-15,2025-03-21,C0096,P014,Accessories,East,Farhan Ali,11,89.99,0.0,989.89,PayPal,Delivered
+SO-10170,2025-03-15,2025-03-21,C0189,P020,Accessories,West,Grace Liu,3,69.99,0.05,199.47,Bank Transfer,Shipped
+SO-10171,2025-03-15,2025-03-20,C0012,P016,Accessories,North,Alice Morgan,10,224.99,0.0,2249.9,Bank Transfer,Delivered
+SO-10172,2025-03-16,2025-03-20,C0005,P006,Electronics,North,Alice Morgan,4,184.99,0.0,739.96,Bank Transfer,Delivered
+SO-10173,2025-03-16,2025-03-17,C0029,P036,Office Supplies,North,Alice Morgan,21,114.99,0.0,2414.79,PayPal,Delivered
+SO-10174,2025-03-16,2025-03-18,C0050,P011,Accessories,East,Emma Brooks,11,24.99,0.0,274.89,Credit Card,Shipped
+SO-10175,2025-03-17,2025-03-20,C0167,P009,Electronics,East,Farhan Ali,1,284.99,0.1,256.49,Bank Transfer,Returned
+SO-10176,2025-03-17,2025-03-20,C0005,P020,Accessories,North,Alice Morgan,4,69.99,0.0,279.96,Credit Card,Delivered
+SO-10177,2025-03-17,2025-03-24,C0052,P003,Electronics,North,Brian Foster,1,869.99,0.1,782.99,Credit Card,Delivered
+SO-10178,2025-03-17,2025-03-19,C0044,P014,Accessories,North,Alice Morgan,4,89.99,0.05,341.96,Cash,Delivered
+SO-10179,2025-03-18,2025-03-20,C0163,P005,Electronics,West,Grace Liu,2,354.99,0.0,709.98,Credit Card,Delivered
+SO-10180,2025-03-18,2025-03-19,C0090,P003,Electronics,North,Alice Morgan,4,869.99,0.0,3479.96,PayPal,Delivered
+SO-10181,2025-03-18,2025-03-21,C0158,P003,Electronics,East,Emma Brooks,3,869.99,0.0,2609.97,PayPal,Delivered
+SO-10182,2025-03-19,2025-03-20,C0112,P033,Office Supplies,South,Carmen Diaz,15,8.89,0.15,113.35,Credit Card,Delivered
+SO-10183,2025-03-20,2025-03-21,C0025,P011,Accessories,East,Farhan Ali,10,24.99,0.0,249.9,Credit Card,Delivered
+SO-10184,2025-03-20,2025-03-25,C0078,P031,Office Supplies,West,Grace Liu,19,42.29,0.0,803.51,Bank Transfer,Delivered
+SO-10185,2025-03-20,2025-03-23,C0017,P020,Accessories,South,David Okafor,2,69.99,0.0,139.98,Credit Card,Delivered
+SO-10186,2025-03-20,2025-03-27,C0040,P036,Office Supplies,North,Brian Foster,16,114.99,0.0,1839.84,Credit Card,Delivered
+SO-10187,2025-03-20,2025-03-27,C0007,P039,Office Supplies,East,Emma Brooks,2,49.99,0.0,99.98,Credit Card,Delivered
+SO-10188,2025-03-21,2025-03-24,C0191,P026,Furniture,West,Grace Liu,4,324.99,0.0,1299.96,Credit Card,Delivered
+SO-10189,2025-03-21,2025-03-24,C0007,P023,Furniture,East,Emma Brooks,1,234.99,0.1,211.49,Credit Card,Delivered
+SO-10190,2025-03-22,2025-03-28,C0065,P018,Accessories,West,Henry Walsh,11,29.99,0.0,329.89,Bank Transfer,Returned
+SO-10191,2025-03-22,2025-03-23,C0145,P010,Electronics,West,Grace Liu,4,129.99,0.0,519.96,Credit Card,Delivered
+SO-10192,2025-03-22,2025-03-25,C0118,P019,Accessories,North,Brian Foster,8,64.99,0.05,493.92,Credit Card,Delivered
+SO-10193,2025-03-23,2025-03-27,C0126,P005,Electronics,North,Alice Morgan,4,354.99,0.1,1277.96,Credit Card,Delivered
+SO-10194,2025-03-23,2025-03-26,C0182,P018,Accessories,North,Brian Foster,4,29.99,0.1,107.96,Credit Card,Delivered
+SO-10195,2025-03-24,2025-03-25,C0160,P005,Electronics,East,Farhan Ali,1,354.99,0.05,337.24,PayPal,Delivered
+SO-10196,2025-03-25,2025-04-01,C0045,P010,Electronics,South,David Okafor,1,129.99,0.1,116.99,Bank Transfer,Shipped
+SO-10197,2025-03-25,2025-03-26,C0132,P014,Accessories,East,Farhan Ali,9,89.99,0.0,809.91,Credit Card,Shipped
+SO-10198,2025-03-25,2025-03-31,C0074,P018,Accessories,West,Henry Walsh,6,29.99,0.0,179.94,Credit Card,Delivered
+SO-10199,2025-03-25,2025-03-28,C0096,P010,Electronics,East,Emma Brooks,2,129.99,0.0,259.98,Bank Transfer,Delivered
+SO-10200,2025-03-25,2025-03-28,C0053,P017,Accessories,North,Alice Morgan,2,169.99,0.05,322.98,Cash,Delivered
+SO-10201,2025-03-26,2025-04-02,C0142,P018,Accessories,West,Grace Liu,8,29.99,0.0,239.92,Credit Card,Delivered
+SO-10202,2025-03-26,2025-03-27,C0031,P022,Furniture,West,Grace Liu,1,329.99,0.05,313.49,PayPal,Delivered
+SO-10203,2025-03-26,2025-03-27,C0077,P013,Accessories,West,Henry Walsh,12,64.99,0.0,779.88,PayPal,Delivered
+SO-10204,2025-03-27,2025-04-02,C0164,P008,Electronics,North,Alice Morgan,4,459.99,0.0,1839.96,Credit Card,Delivered
+SO-10205,2025-03-28,2025-03-30,C0061,P036,Office Supplies,South,David Okafor,24,114.99,0.0,2759.76,Credit Card,Delivered
+SO-10206,2025-03-28,2025-03-30,C0028,P035,Office Supplies,East,Farhan Ali,8,21.19,0.0,169.52,Bank Transfer,Delivered
+SO-10207,2025-03-28,2025-04-02,C0199,P020,Accessories,East,Emma Brooks,5,69.99,0.05,332.45,Bank Transfer,Delivered
+SO-10208,2025-03-28,2025-04-03,C0098,P035,Office Supplies,South,Carmen Diaz,25,21.19,0.0,529.75,Credit Card,Delivered
+SO-10209,2025-03-29,2025-04-05,C0060,P036,Office Supplies,South,David Okafor,11,114.99,0.0,1264.89,Credit Card,Delivered
+SO-10210,2025-03-29,2025-03-30,C0104,P003,Electronics,South,David Okafor,4,869.99,0.0,3479.96,Credit Card,Delivered
+SO-10211,2025-03-29,2025-04-05,C0124,P033,Office Supplies,South,Carmen Diaz,18,8.89,0.05,152.02,Credit Card,Shipped
+SO-10212,2025-03-30,2025-04-02,C0144,P027,Furniture,South,Carmen Diaz,4,124.99,0.05,474.96,PayPal,Cancelled
+SO-10213,2025-03-30,2025-04-05,C0138,P017,Accessories,West,Grace Liu,2,169.99,0.15,288.98,Credit Card,Delivered
+SO-10214,2025-03-30,2025-04-03,C0132,P005,Electronics,East,Farhan Ali,3,354.99,0.05,1011.72,Credit Card,Shipped
+SO-10215,2025-03-30,2025-04-05,C0190,P025,Furniture,West,Henry Walsh,3,299.99,0.1,809.97,Credit Card,Delivered
+SO-10216,2025-04-01,2025-04-02,C0140,P010,Electronics,West,Henry Walsh,4,129.99,0.1,467.96,Credit Card,Returned
+SO-10217,2025-04-01,2025-04-02,C0029,P015,Accessories,North,Alice Morgan,11,179.99,0.05,1880.9,Bank Transfer,Delivered
+SO-10218,2025-04-01,2025-04-03,C0180,P001,Electronics,North,Brian Foster,1,1179.99,0.0,1179.99,Bank Transfer,Delivered
+SO-10219,2025-04-01,2025-04-04,C0170,P009,Electronics,North,Brian Foster,4,284.99,0.0,1139.96,PayPal,Delivered
+SO-10220,2025-04-03,2025-04-10,C0009,P027,Furniture,East,Farhan Ali,5,124.99,0.0,624.95,Bank Transfer,Delivered
+SO-10221,2025-04-04,2025-04-10,C0088,P001,Electronics,East,Farhan Ali,3,1179.99,0.0,3539.97,Bank Transfer,Shipped
+SO-10222,2025-04-04,2025-04-11,C0157,P039,Office Supplies,North,Alice Morgan,16,49.99,0.1,719.86,Bank Transfer,Delivered
+SO-10223,2025-04-05,2025-04-09,C0185,P031,Office Supplies,West,Henry Walsh,24,42.29,0.1,913.46,Credit Card,Delivered
+SO-10224,2025-04-05,2025-04-06,C0012,P013,Accessories,North,Brian Foster,7,64.99,0.0,454.93,Credit Card,Cancelled
+SO-10225,2025-04-05,2025-04-10,C0075,P001,Electronics,South,David Okafor,2,1179.99,0.05,2241.98,Credit Card,Delivered
+SO-10226,2025-04-06,2025-04-12,C0060,P032,Office Supplies,South,David Okafor,22,37.19,0.0,818.18,Credit Card,Delivered
+SO-10227,2025-04-06,2025-04-10,C0056,P012,Accessories,West,Henry Walsh,11,99.99,0.05,1044.9,PayPal,Delivered
+SO-10228,2025-04-06,2025-04-09,C0199,P034,Office Supplies,East,Emma Brooks,10,11.09,0.05,105.36,Credit Card,Delivered
+SO-10229,2025-04-06,2025-04-10,C0168,P034,Office Supplies,West,Grace Liu,24,11.09,0.05,252.85,Credit Card,Delivered
+SO-10230,2025-04-07,2025-04-09,C0136,P005,Electronics,West,Henry Walsh,1,354.99,0.05,337.24,Credit Card,Shipped
+SO-10231,2025-04-07,2025-04-11,C0192,P019,Accessories,East,Emma Brooks,6,64.99,0.1,350.95,Bank Transfer,Delivered
+SO-10232,2025-04-08,2025-04-11,C0067,P019,Accessories,South,Carmen Diaz,9,64.99,0.05,555.66,Credit Card,Delivered
+SO-10233,2025-04-08,2025-04-14,C0165,P032,Office Supplies,East,Emma Brooks,21,37.19,0.1,702.89,Credit Card,Delivered
+SO-10234,2025-04-08,2025-04-10,C0198,P011,Accessories,West,Henry Walsh,1,24.99,0.0,24.99,Bank Transfer,Delivered
+SO-10235,2025-04-09,2025-04-14,C0181,P033,Office Supplies,West,Grace Liu,20,8.89,0.0,177.8,Credit Card,Delivered
+SO-10236,2025-04-09,2025-04-11,C0041,P018,Accessories,East,Emma Brooks,11,29.99,0.0,329.89,Credit Card,Delivered
+SO-10237,2025-04-10,2025-04-15,C0176,P023,Furniture,East,Emma Brooks,3,234.99,0.0,704.97,Credit Card,Cancelled
+SO-10238,2025-04-11,2025-04-13,C0037,P003,Electronics,West,Henry Walsh,4,869.99,0.0,3479.96,Credit Card,Delivered
+SO-10239,2025-04-11,2025-04-13,C0112,P022,Furniture,South,Carmen Diaz,1,329.99,0.0,329.99,PayPal,Delivered
+SO-10240,2025-04-11,2025-04-15,C0066,P028,Furniture,East,Farhan Ali,1,129.99,0.1,116.99,Bank Transfer,Delivered
+SO-10241,2025-04-11,2025-04-13,C0088,P007,Electronics,East,Emma Brooks,2,699.99,0.1,1259.98,Bank Transfer,Delivered
+SO-10242,2025-04-12,2025-04-19,C0142,P015,Accessories,West,Grace Liu,7,179.99,0.05,1196.93,PayPal,Delivered
+SO-10243,2025-04-12,2025-04-18,C0021,P031,Office Supplies,East,Farhan Ali,9,42.29,0.05,361.58,Credit Card,Delivered
+SO-10244,2025-04-12,2025-04-19,C0006,P018,Accessories,East,Farhan Ali,2,29.99,0.05,56.98,Bank Transfer,Delivered
+SO-10245,2025-04-13,2025-04-14,C0175,P014,Accessories,South,David Okafor,10,89.99,0.0,899.9,Credit Card,Delivered
+SO-10246,2025-04-13,2025-04-16,C0194,P029,Furniture,South,Carmen Diaz,3,144.99,0.05,413.22,Credit Card,Delivered
+SO-10247,2025-04-14,2025-04-17,C0072,P017,Accessories,South,David Okafor,2,169.99,0.1,305.98,Credit Card,Delivered
+SO-10248,2025-04-14,2025-04-20,C0180,P030,Office Supplies,North,Alice Morgan,3,29.59,0.1,79.89,Credit Card,Delivered
+SO-10249,2025-04-14,2025-04-18,C0072,P016,Accessories,South,David Okafor,10,224.99,0.0,2249.9,Credit Card,Delivered
+SO-10250,2025-04-14,2025-04-18,C0103,P030,Office Supplies,West,Grace Liu,20,29.59,0.1,532.62,Credit Card,Delivered
+SO-10251,2025-04-15,2025-04-20,C0140,P037,Office Supplies,West,Henry Walsh,25,99.99,0.05,2374.76,Bank Transfer,Delivered
+SO-10252,2025-04-15,2025-04-16,C0111,P004,Electronics,West,Henry Walsh,3,209.99,0.0,629.97,Credit Card,Delivered
+SO-10253,2025-04-15,2025-04-16,C0121,P034,Office Supplies,North,Brian Foster,8,11.09,0.0,88.72,Bank Transfer,Delivered
+SO-10254,2025-04-15,2025-04-16,C0123,P010,Electronics,South,Carmen Diaz,1,129.99,0.05,123.49,Credit Card,Delivered
+SO-10255,2025-04-16,2025-04-17,C0034,P017,Accessories,North,Alice Morgan,5,169.99,0.15,722.46,Credit Card,Delivered
+SO-10256,2025-04-16,2025-04-20,C0193,P023,Furniture,North,Alice Morgan,3,234.99,0.0,704.97,Bank Transfer,Delivered
+SO-10257,2025-04-16,2025-04-23,C0059,P038,Office Supplies,East,Emma Brooks,3,144.99,0.1,391.47,Credit Card,Delivered
+SO-10258,2025-04-17,2025-04-18,C0009,P001,Electronics,East,Farhan Ali,4,1179.99,0.05,4483.96,Credit Card,Shipped
+SO-10259,2025-04-19,2025-04-26,C0113,P022,Furniture,North,Brian Foster,4,329.99,0.0,1319.96,Credit Card,Delivered
+SO-10260,2025-04-19,2025-04-26,C0153,P031,Office Supplies,East,Farhan Ali,17,42.29,0.1,647.04,PayPal,Delivered
+SO-10261,2025-04-19,2025-04-22,C0054,P019,Accessories,West,Henry Walsh,7,64.99,0.1,409.44,Bank Transfer,Delivered
+SO-10262,2025-04-19,2025-04-24,C0101,P035,Office Supplies,West,Henry Walsh,17,21.19,0.0,360.23,Credit Card,Delivered
+SO-10263,2025-04-19,2025-04-22,C0093,P020,Accessories,East,Emma Brooks,10,69.99,0.0,699.9,Credit Card,Delivered
+SO-10264,2025-04-20,2025-04-21,C0047,P039,Office Supplies,East,Farhan Ali,3,49.99,0.0,149.97,Credit Card,Delivered
+SO-10265,2025-04-20,2025-04-22,C0180,P035,Office Supplies,North,Brian Foster,25,21.19,0.05,503.26,Cash,Delivered
+SO-10266,2025-04-20,2025-04-26,C0167,P013,Accessories,East,Farhan Ali,2,64.99,0.0,129.98,Credit Card,Delivered
+SO-10267,2025-04-20,2025-04-22,C0034,P037,Office Supplies,North,Brian Foster,4,99.99,0.0,399.96,PayPal,Shipped
+SO-10268,2025-04-20,2025-04-25,C0122,P009,Electronics,East,Farhan Ali,1,284.99,0.0,284.99,Bank Transfer,Delivered
+SO-10269,2025-04-22,2025-04-28,C0026,P007,Electronics,East,Emma Brooks,4,699.99,0.15,2379.97,Bank Transfer,Delivered
+SO-10270,2025-04-22,2025-04-29,C0111,P014,Accessories,West,Grace Liu,3,89.99,0.05,256.47,Bank Transfer,Delivered
+SO-10271,2025-04-22,2025-04-23,C0094,P004,Electronics,North,Brian Foster,2,209.99,0.0,419.98,Credit Card,Delivered
+SO-10272,2025-04-23,2025-04-26,C0064,P031,Office Supplies,South,David Okafor,6,42.29,0.0,253.74,Credit Card,Delivered
+SO-10273,2025-04-24,2025-04-25,C0048,P003,Electronics,North,Brian Foster,3,869.99,0.0,2609.97,PayPal,Delivered
+SO-10274,2025-04-25,2025-05-02,C0149,P038,Office Supplies,East,Farhan Ali,15,144.99,0.0,2174.85,Bank Transfer,Shipped
+SO-10275,2025-04-26,2025-04-27,C0155,P025,Furniture,West,Henry Walsh,5,299.99,0.1,1349.96,Credit Card,Delivered
+SO-10276,2025-04-26,2025-04-29,C0171,P020,Accessories,West,Grace Liu,10,69.99,0.0,699.9,Credit Card,Delivered
+SO-10277,2025-04-26,2025-05-03,C0175,P006,Electronics,South,David Okafor,1,184.99,0.0,184.99,Bank Transfer,Delivered
+SO-10278,2025-04-27,2025-04-28,C0108,P001,Electronics,North,Alice Morgan,1,1179.99,0.0,1179.99,PayPal,Delivered
+SO-10279,2025-04-27,2025-04-29,C0185,P006,Electronics,West,Henry Walsh,2,184.99,0.05,351.48,Cash,Delivered
+SO-10280,2025-04-27,2025-04-29,C0132,P031,Office Supplies,East,Farhan Ali,20,42.29,0.0,845.8,Bank Transfer,Delivered
+SO-10281,2025-04-27,2025-05-03,C0176,P026,Furniture,East,Emma Brooks,5,324.99,0.0,1624.95,Bank Transfer,Delivered
+SO-10282,2025-04-28,2025-04-30,C0187,P026,Furniture,South,Carmen Diaz,4,324.99,0.05,1234.96,Credit Card,Delivered
+SO-10283,2025-04-28,2025-05-04,C0180,P010,Electronics,North,Brian Foster,3,129.99,0.0,389.97,Credit Card,Shipped
+SO-10284,2025-04-29,2025-05-01,C0147,P031,Office Supplies,East,Farhan Ali,7,42.29,0.05,281.23,Bank Transfer,Delivered
+SO-10285,2025-04-29,2025-05-03,C0025,P028,Furniture,East,Farhan Ali,4,129.99,0.15,441.97,Credit Card,Shipped
+SO-10286,2025-04-29,2025-05-01,C0141,P030,Office Supplies,North,Alice Morgan,10,29.59,0.05,281.1,Bank Transfer,Delivered
+SO-10287,2025-04-29,2025-05-05,C0162,P036,Office Supplies,West,Henry Walsh,24,114.99,0.0,2759.76,Bank Transfer,Shipped
+SO-10288,2025-04-30,2025-05-01,C0172,P029,Furniture,South,David Okafor,5,144.99,0.0,724.95,Bank Transfer,Delivered
+SO-10289,2025-04-30,2025-05-01,C0091,P006,Electronics,East,Emma Brooks,1,184.99,0.15,157.24,Credit Card,Delivered
+SO-10290,2025-05-01,2025-05-05,C0067,P035,Office Supplies,South,Carmen Diaz,8,21.19,0.0,169.52,Credit Card,Delivered
+SO-10291,2025-05-01,2025-05-04,C0007,P036,Office Supplies,East,Farhan Ali,13,114.99,0.0,1494.87,Credit Card,Delivered
+SO-10292,2025-05-01,2025-05-05,C0007,P014,Accessories,East,Farhan Ali,5,89.99,0.15,382.46,Bank Transfer,Delivered
+SO-10293,2025-05-01,2025-05-02,C0011,P032,Office Supplies,East,Farhan Ali,15,37.19,0.1,502.06,Credit Card,Delivered
+SO-10294,2025-05-02,2025-05-07,C0184,P010,Electronics,North,Brian Foster,2,129.99,0.1,233.98,PayPal,Shipped
+SO-10295,2025-05-02,2025-05-08,C0056,P016,Accessories,West,Grace Liu,10,224.99,0.1,2024.91,Credit Card,Delivered
+SO-10296,2025-05-02,2025-05-05,C0158,P002,Electronics,East,Emma Brooks,2,1154.99,0.0,2309.98,Credit Card,Delivered
+SO-10297,2025-05-02,2025-05-03,C0023,P037,Office Supplies,East,Emma Brooks,16,99.99,0.0,1599.84,Bank Transfer,Delivered
+SO-10298,2025-05-03,2025-05-05,C0059,P009,Electronics,East,Emma Brooks,2,284.99,0.05,541.48,Bank Transfer,Delivered
+SO-10299,2025-05-04,2025-05-09,C0042,P034,Office Supplies,North,Brian Foster,23,11.09,0.05,242.32,Bank Transfer,Delivered
+SO-10300,2025-05-06,2025-05-12,C0180,P007,Electronics,North,Alice Morgan,3,699.99,0.0,2099.97,Credit Card,Returned
+SO-10301,2025-05-06,2025-05-09,C0062,P011,Accessories,East,Farhan Ali,11,24.99,0.1,247.4,Credit Card,Delivered
+SO-10302,2025-05-06,2025-05-12,C0086,P010,Electronics,East,Farhan Ali,3,129.99,0.1,350.97,Bank Transfer,Delivered
+SO-10303,2025-05-06,2025-05-08,C0122,P016,Accessories,East,Farhan Ali,5,224.99,0.1,1012.46,Cash,Delivered
+SO-10304,2025-05-08,2025-05-14,C0172,P001,Electronics,South,David Okafor,3,1179.99,0.0,3539.97,Credit Card,Delivered
+SO-10305,2025-05-08,2025-05-15,C0169,P026,Furniture,West,Grace Liu,2,324.99,0.0,649.98,Bank Transfer,Returned
+SO-10306,2025-05-08,2025-05-13,C0195,P016,Accessories,East,Farhan Ali,5,224.99,0.0,1124.95,Bank Transfer,Delivered
+SO-10307,2025-05-08,2025-05-12,C0050,P019,Accessories,East,Emma Brooks,5,64.99,0.05,308.7,Credit Card,Delivered
+SO-10308,2025-05-09,2025-05-10,C0179,P007,Electronics,North,Brian Foster,2,699.99,0.1,1259.98,Bank Transfer,Delivered
+SO-10309,2025-05-10,2025-05-11,C0078,P001,Electronics,West,Grace Liu,2,1179.99,0.1,2123.98,Credit Card,Returned
+SO-10310,2025-05-10,2025-05-16,C0182,P003,Electronics,North,Alice Morgan,2,869.99,0.0,1739.98,Credit Card,Cancelled
+SO-10311,2025-05-10,2025-05-14,C0075,P005,Electronics,South,David Okafor,3,354.99,0.05,1011.72,Credit Card,Delivered
+SO-10312,2025-05-10,2025-05-12,C0051,P005,Electronics,West,Grace Liu,4,354.99,0.1,1277.96,Credit Card,Delivered
+SO-10313,2025-05-12,2025-05-17,C0141,P029,Furniture,North,Alice Morgan,2,144.99,0.0,289.98,Credit Card,Delivered
+SO-10314,2025-05-12,2025-05-13,C0092,P011,Accessories,South,David Okafor,6,24.99,0.0,149.94,Credit Card,Delivered
+SO-10315,2025-05-12,2025-05-14,C0035,P008,Electronics,West,Grace Liu,4,459.99,0.0,1839.96,Credit Card,Delivered
+SO-10316,2025-05-13,2025-05-19,C0039,P006,Electronics,South,Carmen Diaz,2,184.99,0.0,369.98,Credit Card,Delivered
+SO-10317,2025-05-13,2025-05-17,C0092,P033,Office Supplies,South,David Okafor,16,8.89,0.05,135.13,Credit Card,Delivered
+SO-10318,2025-05-13,2025-05-20,C0125,P003,Electronics,North,Alice Morgan,2,869.99,0.05,1652.98,PayPal,Delivered
+SO-10319,2025-05-13,2025-05-19,C0114,P007,Electronics,North,Brian Foster,2,699.99,0.0,1399.98,Credit Card,Delivered
+SO-10320,2025-05-13,2025-05-17,C0098,P008,Electronics,South,Carmen Diaz,1,459.99,0.0,459.99,Credit Card,Shipped
+SO-10321,2025-05-14,2025-05-21,C0105,P003,Electronics,West,Henry Walsh,3,869.99,0.1,2348.97,Credit Card,Delivered
+SO-10322,2025-05-14,2025-05-21,C0152,P017,Accessories,South,David Okafor,1,169.99,0.0,169.99,Bank Transfer,Delivered
+SO-10323,2025-05-15,2025-05-22,C0104,P003,Electronics,South,David Okafor,4,869.99,0.0,3479.96,Bank Transfer,Cancelled
+SO-10324,2025-05-15,2025-05-22,C0104,P006,Electronics,South,Carmen Diaz,1,184.99,0.1,166.49,Bank Transfer,Delivered
+SO-10325,2025-05-15,2025-05-22,C0065,P028,Furniture,West,Grace Liu,2,129.99,0.1,233.98,Bank Transfer,Cancelled
+SO-10326,2025-05-15,2025-05-21,C0190,P011,Accessories,West,Grace Liu,8,24.99,0.0,199.92,Credit Card,Delivered
+SO-10327,2025-05-15,2025-05-21,C0031,P038,Office Supplies,West,Grace Liu,5,144.99,0.0,724.95,Cash,Shipped
+SO-10328,2025-05-16,2025-05-18,C0112,P007,Electronics,South,David Okafor,2,699.99,0.0,1399.98,Bank Transfer,Delivered
+SO-10329,2025-05-16,2025-05-19,C0128,P014,Accessories,East,Emma Brooks,8,89.99,0.0,719.92,Credit Card,Returned
+SO-10330,2025-05-16,2025-05-22,C0173,P005,Electronics,West,Grace Liu,4,354.99,0.1,1277.96,Credit Card,Delivered
+SO-10331,2025-05-17,2025-05-21,C0065,P024,Furniture,West,Grace Liu,2,409.99,0.0,819.98,Credit Card,Delivered
+SO-10332,2025-05-17,2025-05-20,C0025,P036,Office Supplies,East,Emma Brooks,4,114.99,0.1,413.96,PayPal,Delivered
+SO-10333,2025-05-17,2025-05-19,C0155,P002,Electronics,West,Grace Liu,2,1154.99,0.0,2309.98,Credit Card,Delivered
+SO-10334,2025-05-17,2025-05-19,C0001,P011,Accessories,North,Alice Morgan,12,24.99,0.05,284.89,Credit Card,Shipped
+SO-10335,2025-05-17,2025-05-20,C0009,P018,Accessories,East,Emma Brooks,11,29.99,0.0,329.89,Credit Card,Delivered
+SO-10336,2025-05-17,2025-05-18,C0013,P005,Electronics,East,Farhan Ali,3,354.99,0.0,1064.97,Credit Card,Delivered
+SO-10337,2025-05-18,2025-05-23,C0096,P032,Office Supplies,East,Farhan Ali,20,37.19,0.0,743.8,Bank Transfer,Delivered
+SO-10338,2025-05-18,2025-05-25,C0006,P005,Electronics,East,Emma Brooks,1,354.99,0.0,354.99,Credit Card,Delivered
+SO-10339,2025-05-18,2025-05-23,C0183,P010,Electronics,South,Carmen Diaz,1,129.99,0.05,123.49,PayPal,Delivered
+SO-10340,2025-05-19,2025-05-25,C0081,P008,Electronics,West,Grace Liu,2,459.99,0.0,919.98,Cash,Delivered
+SO-10341,2025-05-21,2025-05-26,C0102,P020,Accessories,West,Henry Walsh,9,69.99,0.0,629.91,Credit Card,Delivered
+SO-10342,2025-05-21,2025-05-28,C0011,P023,Furniture,East,Emma Brooks,2,234.99,0.0,469.98,PayPal,Returned
+SO-10343,2025-05-22,2025-05-26,C0001,P023,Furniture,North,Brian Foster,5,234.99,0.0,1174.95,Credit Card,Delivered
+SO-10344,2025-05-22,2025-05-25,C0090,P020,Accessories,North,Alice Morgan,2,69.99,0.05,132.98,Credit Card,Delivered
+SO-10345,2025-05-23,2025-05-30,C0104,P012,Accessories,South,David Okafor,4,99.99,0.1,359.96,Bank Transfer,Cancelled
+SO-10346,2025-05-24,2025-05-28,C0195,P039,Office Supplies,East,Emma Brooks,21,49.99,0.0,1049.79,Credit Card,Shipped
+SO-10347,2025-05-24,2025-05-28,C0087,P015,Accessories,North,Alice Morgan,6,179.99,0.0,1079.94,Credit Card,Delivered
+SO-10348,2025-05-26,2025-05-30,C0157,P003,Electronics,North,Brian Foster,1,869.99,0.1,782.99,Bank Transfer,Delivered
+SO-10349,2025-05-26,2025-05-27,C0015,P020,Accessories,South,David Okafor,8,69.99,0.05,531.92,Credit Card,Delivered
+SO-10350,2025-05-26,2025-05-28,C0093,P022,Furniture,East,Farhan Ali,2,329.99,0.0,659.98,Credit Card,Delivered
+SO-10351,2025-05-27,2025-05-29,C0030,P015,Accessories,South,David Okafor,1,179.99,0.0,179.99,PayPal,Delivered
+SO-10352,2025-05-27,2025-05-29,C0100,P014,Accessories,West,Grace Liu,4,89.99,0.1,323.96,Credit Card,Delivered
+SO-10353,2025-05-28,2025-06-01,C0126,P012,Accessories,North,Brian Foster,12,99.99,0.0,1199.88,PayPal,Delivered
+SO-10354,2025-05-29,2025-06-01,C0187,P016,Accessories,South,Carmen Diaz,11,224.99,0.0,2474.89,Bank Transfer,Delivered
+SO-10355,2025-05-29,2025-06-04,C0066,P001,Electronics,East,Farhan Ali,3,1179.99,0.0,3539.97,Bank Transfer,Delivered
+SO-10356,2025-05-30,2025-05-31,C0087,P025,Furniture,North,Alice Morgan,3,299.99,0.05,854.97,Credit Card,Delivered
+SO-10357,2025-05-30,2025-06-01,C0193,P027,Furniture,North,Alice Morgan,5,124.99,0.0,624.95,PayPal,Delivered
+SO-10358,2025-05-31,2025-06-03,C0027,P022,Furniture,West,Grace Liu,3,329.99,0.05,940.47,Credit Card,Delivered
+SO-10359,2025-05-31,2025-06-04,C0153,P039,Office Supplies,East,Farhan Ali,18,49.99,0.05,854.83,Bank Transfer,Delivered
+SO-10360,2025-05-31,2025-06-07,C0125,P008,Electronics,North,Brian Foster,2,459.99,0.0,919.98,Bank Transfer,Delivered
+SO-10361,2025-05-31,2025-06-01,C0022,P026,Furniture,East,Farhan Ali,4,324.99,0.0,1299.96,Credit Card,Delivered
+SO-10362,2025-05-31,2025-06-01,C0148,P039,Office Supplies,West,Grace Liu,17,49.99,0.0,849.83,Credit Card,Delivered
+SO-10363,2025-05-31,2025-06-03,C0111,P039,Office Supplies,West,Henry Walsh,15,49.99,0.0,749.85,Bank Transfer,Shipped
+SO-10364,2025-05-31,2025-06-05,C0031,P037,Office Supplies,West,Grace Liu,15,99.99,0.0,1499.85,PayPal,Cancelled
+SO-10365,2025-05-31,2025-06-01,C0085,P035,Office Supplies,North,Brian Foster,22,21.19,0.0,466.18,Bank Transfer,Delivered
+SO-10366,2025-05-31,2025-06-04,C0180,P019,Accessories,North,Brian Foster,10,64.99,0.0,649.9,Bank Transfer,Delivered
+SO-10367,2025-06-01,2025-06-07,C0046,P004,Electronics,West,Henry Walsh,2,209.99,0.0,419.98,Credit Card,Shipped
+SO-10368,2025-06-01,2025-06-07,C0083,P039,Office Supplies,North,Alice Morgan,11,49.99,0.1,494.9,Credit Card,Delivered
+SO-10369,2025-06-02,2025-06-05,C0050,P020,Accessories,East,Farhan Ali,10,69.99,0.05,664.9,Credit Card,Delivered
+SO-10370,2025-06-03,2025-06-07,C0128,P039,Office Supplies,East,Emma Brooks,2,49.99,0.05,94.98,Bank Transfer,Delivered
+SO-10371,2025-06-03,2025-06-05,C0087,P032,Office Supplies,North,Brian Foster,14,37.19,0.05,494.63,Credit Card,Delivered
+SO-10372,2025-06-04,2025-06-09,C0010,P031,Office Supplies,West,Henry Walsh,9,42.29,0.05,361.58,Credit Card,Shipped
+SO-10373,2025-06-05,2025-06-11,C0107,P010,Electronics,East,Emma Brooks,2,129.99,0.1,233.98,Bank Transfer,Cancelled
+SO-10374,2025-06-05,2025-06-10,C0193,P038,Office Supplies,North,Alice Morgan,14,144.99,0.0,2029.86,PayPal,Cancelled
+SO-10375,2025-06-05,2025-06-06,C0151,P035,Office Supplies,South,Carmen Diaz,9,21.19,0.0,190.71,Credit Card,Delivered
+SO-10376,2025-06-05,2025-06-06,C0165,P004,Electronics,East,Emma Brooks,3,209.99,0.05,598.47,Credit Card,Delivered
+SO-10377,2025-06-07,2025-06-08,C0074,P013,Accessories,West,Grace Liu,1,64.99,0.0,64.99,PayPal,Delivered
+SO-10378,2025-06-08,2025-06-13,C0131,P018,Accessories,North,Brian Foster,12,29.99,0.0,359.88,Credit Card,Delivered
+SO-10379,2025-06-08,2025-06-10,C0002,P017,Accessories,East,Emma Brooks,4,169.99,0.05,645.96,Credit Card,Delivered
+SO-10380,2025-06-09,2025-06-13,C0176,P021,Furniture,East,Emma Brooks,3,449.99,0.0,1349.97,Credit Card,Delivered
+SO-10381,2025-06-09,2025-06-13,C0062,P011,Accessories,East,Farhan Ali,4,24.99,0.0,99.96,Bank Transfer,Delivered
+SO-10382,2025-06-09,2025-06-10,C0175,P033,Office Supplies,South,David Okafor,2,8.89,0.05,16.89,Credit Card,Delivered
+SO-10383,2025-06-09,2025-06-14,C0113,P033,Office Supplies,North,Alice Morgan,22,8.89,0.0,195.58,Credit Card,Delivered
+SO-10384,2025-06-09,2025-06-14,C0025,P038,Office Supplies,East,Farhan Ali,11,144.99,0.05,1515.15,Bank Transfer,Delivered
+SO-10385,2025-06-10,2025-06-17,C0120,P025,Furniture,East,Emma Brooks,3,299.99,0.05,854.97,Bank Transfer,Delivered
+SO-10386,2025-06-10,2025-06-11,C0010,P008,Electronics,West,Henry Walsh,2,459.99,0.05,873.98,Credit Card,Delivered
+SO-10387,2025-06-12,2025-06-13,C0159,P020,Accessories,North,Brian Foster,9,69.99,0.05,598.41,Bank Transfer,Delivered
+SO-10388,2025-06-13,2025-06-17,C0025,P002,Electronics,East,Farhan Ali,3,1154.99,0.0,3464.97,PayPal,Delivered
+SO-10389,2025-06-13,2025-06-17,C0033,P011,Accessories,South,David Okafor,3,24.99,0.0,74.97,Credit Card,Delivered
+SO-10390,2025-06-13,2025-06-19,C0167,P004,Electronics,East,Farhan Ali,1,209.99,0.05,199.49,Bank Transfer,Delivered
+SO-10391,2025-06-13,2025-06-20,C0077,P001,Electronics,West,Grace Liu,2,1179.99,0.0,2359.98,Bank Transfer,Delivered
+SO-10392,2025-06-13,2025-06-14,C0019,P037,Office Supplies,North,Alice Morgan,22,99.99,0.1,1979.8,Credit Card,Delivered
+SO-10393,2025-06-15,2025-06-22,C0148,P012,Accessories,West,Grace Liu,10,99.99,0.0,999.9,Bank Transfer,Delivered
+SO-10394,2025-06-16,2025-06-19,C0026,P026,Furniture,East,Emma Brooks,1,324.99,0.1,292.49,Bank Transfer,Delivered
+SO-10395,2025-06-16,2025-06-22,C0125,P018,Accessories,North,Brian Foster,2,29.99,0.05,56.98,Credit Card,Cancelled
+SO-10396,2025-06-16,2025-06-21,C0052,P009,Electronics,North,Brian Foster,3,284.99,0.05,812.22,PayPal,Delivered
+SO-10397,2025-06-16,2025-06-21,C0046,P002,Electronics,West,Henry Walsh,2,1154.99,0.0,2309.98,Credit Card,Delivered
+SO-10398,2025-06-17,2025-06-23,C0157,P032,Office Supplies,North,Alice Morgan,9,37.19,0.15,284.5,PayPal,Delivered
+SO-10399,2025-06-17,2025-06-20,C0162,P009,Electronics,West,Henry Walsh,3,284.99,0.0,854.97,Credit Card,Delivered
+SO-10400,2025-06-17,2025-06-23,C0076,P033,Office Supplies,North,Alice Morgan,15,8.89,0.0,133.35,Cash,Delivered
+SO-10401,2025-06-17,2025-06-24,C0058,P020,Accessories,East,Emma Brooks,8,69.99,0.1,503.93,PayPal,Delivered
+SO-10402,2025-06-17,2025-06-23,C0171,P008,Electronics,West,Henry Walsh,1,459.99,0.05,436.99,Credit Card,Delivered
+SO-10403,2025-06-18,2025-06-24,C0098,P027,Furniture,South,Carmen Diaz,5,124.99,0.05,593.7,Bank Transfer,Delivered
+SO-10404,2025-06-19,2025-06-25,C0024,P012,Accessories,North,Alice Morgan,11,99.99,0.0,1099.89,PayPal,Delivered
+SO-10405,2025-06-19,2025-06-21,C0013,P018,Accessories,East,Emma Brooks,8,29.99,0.0,239.92,Bank Transfer,Delivered
+SO-10406,2025-06-19,2025-06-22,C0131,P038,Office Supplies,North,Alice Morgan,25,144.99,0.05,3443.51,Bank Transfer,Delivered
+SO-10407,2025-06-20,2025-06-21,C0154,P005,Electronics,East,Emma Brooks,1,354.99,0.05,337.24,Credit Card,Delivered
+SO-10408,2025-06-20,2025-06-21,C0119,P009,Electronics,South,David Okafor,4,284.99,0.0,1139.96,Credit Card,Delivered
+SO-10409,2025-06-20,2025-06-24,C0144,P024,Furniture,South,Carmen Diaz,4,409.99,0.0,1639.96,PayPal,Delivered
+SO-10410,2025-06-20,2025-06-23,C0052,P019,Accessories,North,Brian Foster,11,64.99,0.0,714.89,Credit Card,Delivered
+SO-10411,2025-06-20,2025-06-26,C0188,P016,Accessories,South,David Okafor,8,224.99,0.05,1709.92,Bank Transfer,Delivered
+SO-10412,2025-06-21,2025-06-24,C0008,P037,Office Supplies,North,Alice Morgan,7,99.99,0.0,699.93,Credit Card,Delivered
+SO-10413,2025-06-21,2025-06-24,C0071,P012,Accessories,North,Alice Morgan,3,99.99,0.05,284.97,Bank Transfer,Delivered
+SO-10414,2025-06-21,2025-06-28,C0135,P011,Accessories,North,Alice Morgan,4,24.99,0.0,99.96,Credit Card,Returned
+SO-10415,2025-06-21,2025-06-23,C0200,P025,Furniture,North,Alice Morgan,3,299.99,0.0,899.97,Bank Transfer,Delivered
+SO-10416,2025-06-21,2025-06-28,C0085,P037,Office Supplies,North,Brian Foster,9,99.99,0.15,764.92,Credit Card,Delivered
+SO-10417,2025-06-23,2025-06-28,C0147,P008,Electronics,East,Farhan Ali,1,459.99,0.0,459.99,Credit Card,Delivered
+SO-10418,2025-06-23,2025-06-24,C0146,P022,Furniture,South,David Okafor,2,329.99,0.05,626.98,PayPal,Delivered
+SO-10419,2025-06-24,2025-06-30,C0126,P019,Accessories,North,Alice Morgan,9,64.99,0.0,584.91,Cash,Delivered
+SO-10420,2025-06-24,2025-07-01,C0170,P016,Accessories,North,Brian Foster,9,224.99,0.15,1721.17,Credit Card,Delivered
+SO-10421,2025-06-24,2025-06-27,C0188,P020,Accessories,South,David Okafor,10,69.99,0.0,699.9,Bank Transfer,Delivered
+SO-10422,2025-06-24,2025-06-29,C0104,P011,Accessories,South,David Okafor,10,24.99,0.0,249.9,Bank Transfer,Cancelled
+SO-10423,2025-06-25,2025-07-01,C0024,P035,Office Supplies,North,Alice Morgan,19,21.19,0.05,382.48,Bank Transfer,Delivered
+SO-10424,2025-06-25,2025-06-26,C0051,P030,Office Supplies,West,Henry Walsh,17,29.59,0.1,452.73,Credit Card,Shipped
+SO-10425,2025-06-25,2025-07-01,C0120,P011,Accessories,East,Farhan Ali,11,24.99,0.05,261.15,Credit Card,Delivered
+SO-10426,2025-06-25,2025-06-28,C0112,P031,Office Supplies,South,David Okafor,4,42.29,0.0,169.16,Bank Transfer,Delivered
+SO-10427,2025-06-26,2025-06-29,C0028,P008,Electronics,East,Emma Brooks,2,459.99,0.05,873.98,Credit Card,Cancelled
+SO-10428,2025-06-26,2025-06-28,C0057,P023,Furniture,East,Emma Brooks,1,234.99,0.05,223.24,Credit Card,Delivered
+SO-10429,2025-06-27,2025-07-03,C0170,P035,Office Supplies,North,Brian Foster,16,21.19,0.0,339.04,Credit Card,Delivered
+SO-10430,2025-06-28,2025-06-30,C0002,P031,Office Supplies,East,Farhan Ali,12,42.29,0.1,456.73,Bank Transfer,Delivered
+SO-10431,2025-06-29,2025-06-30,C0075,P032,Office Supplies,South,David Okafor,21,37.19,0.0,780.99,Bank Transfer,Returned
+SO-10432,2025-06-29,2025-07-02,C0157,P034,Office Supplies,North,Brian Foster,3,11.09,0.05,31.61,Bank Transfer,Delivered
+SO-10433,2025-06-29,2025-07-02,C0175,P027,Furniture,South,David Okafor,3,124.99,0.05,356.22,Credit Card,Delivered
+SO-10434,2025-06-30,2025-07-06,C0188,P016,Accessories,South,David Okafor,9,224.99,0.0,2024.91,Credit Card,Delivered
+SO-10435,2025-06-30,2025-07-04,C0028,P002,Electronics,East,Emma Brooks,3,1154.99,0.0,3464.97,PayPal,Delivered
+SO-10436,2025-07-01,2025-07-06,C0055,P038,Office Supplies,West,Henry Walsh,15,144.99,0.0,2174.85,PayPal,Delivered
+SO-10437,2025-07-02,2025-07-08,C0170,P017,Accessories,North,Alice Morgan,8,169.99,0.0,1359.92,Credit Card,Delivered
+SO-10438,2025-07-03,2025-07-10,C0115,P034,Office Supplies,East,Farhan Ali,10,11.09,0.0,110.9,PayPal,Delivered
+SO-10439,2025-07-03,2025-07-05,C0149,P007,Electronics,East,Farhan Ali,1,699.99,0.0,699.99,PayPal,Delivered
+SO-10440,2025-07-04,2025-07-06,C0108,P001,Electronics,North,Brian Foster,4,1179.99,0.0,4719.96,Credit Card,Delivered
+SO-10441,2025-07-04,2025-07-06,C0023,P039,Office Supplies,East,Emma Brooks,2,49.99,0.05,94.98,Bank Transfer,Delivered
+SO-10442,2025-07-04,2025-07-08,C0147,P015,Accessories,East,Farhan Ali,10,179.99,0.05,1709.9,PayPal,Delivered
+SO-10443,2025-07-05,2025-07-07,C0022,P013,Accessories,East,Farhan Ali,2,64.99,0.1,116.98,Credit Card,Delivered
+SO-10444,2025-07-05,2025-07-09,C0145,P003,Electronics,West,Henry Walsh,1,869.99,0.0,869.99,PayPal,Delivered
+SO-10445,2025-07-05,2025-07-06,C0060,P011,Accessories,South,Carmen Diaz,9,24.99,0.0,224.91,Credit Card,Delivered
+SO-10446,2025-07-05,2025-07-06,C0044,P018,Accessories,North,Alice Morgan,8,29.99,0.0,239.92,Credit Card,Delivered
+SO-10447,2025-07-06,2025-07-10,C0011,P008,Electronics,East,Emma Brooks,1,459.99,0.05,436.99,PayPal,Delivered
+SO-10448,2025-07-06,2025-07-11,C0017,P017,Accessories,South,Carmen Diaz,2,169.99,0.05,322.98,Credit Card,Delivered
+SO-10449,2025-07-07,2025-07-10,C0134,P007,Electronics,East,Emma Brooks,3,699.99,0.0,2099.97,Bank Transfer,Delivered
+SO-10450,2025-07-07,2025-07-14,C0031,P032,Office Supplies,West,Grace Liu,19,37.19,0.0,706.61,PayPal,Delivered
+SO-10451,2025-07-08,2025-07-15,C0065,P008,Electronics,West,Henry Walsh,3,459.99,0.1,1241.97,Bank Transfer,Returned
+SO-10452,2025-07-08,2025-07-12,C0188,P011,Accessories,South,Carmen Diaz,2,24.99,0.0,49.98,Bank Transfer,Delivered
+SO-10453,2025-07-08,2025-07-11,C0045,P003,Electronics,South,David Okafor,3,869.99,0.0,2609.97,Credit Card,Shipped
+SO-10454,2025-07-08,2025-07-12,C0102,P037,Office Supplies,West,Grace Liu,9,99.99,0.0,899.91,Bank Transfer,Shipped
+SO-10455,2025-07-09,2025-07-13,C0078,P030,Office Supplies,West,Grace Liu,2,29.59,0.0,59.18,Bank Transfer,Delivered
+SO-10456,2025-07-09,2025-07-11,C0171,P004,Electronics,West,Henry Walsh,3,209.99,0.0,629.97,Bank Transfer,Cancelled
+SO-10457,2025-07-09,2025-07-13,C0075,P032,Office Supplies,South,Carmen Diaz,11,37.19,0.15,347.73,Credit Card,Returned
+SO-10458,2025-07-09,2025-07-14,C0139,P009,Electronics,East,Emma Brooks,2,284.99,0.05,541.48,Bank Transfer,Delivered
+SO-10459,2025-07-09,2025-07-11,C0196,P038,Office Supplies,North,Alice Morgan,2,144.99,0.0,289.98,Credit Card,Delivered
+SO-10460,2025-07-09,2025-07-10,C0184,P010,Electronics,North,Alice Morgan,2,129.99,0.0,259.98,Credit Card,Delivered
+SO-10461,2025-07-09,2025-07-12,C0190,P004,Electronics,West,Henry Walsh,2,209.99,0.1,377.98,PayPal,Delivered
+SO-10462,2025-07-10,2025-07-14,C0147,P026,Furniture,East,Farhan Ali,5,324.99,0.1,1462.46,Bank Transfer,Cancelled
+SO-10463,2025-07-10,2025-07-15,C0070,P037,Office Supplies,South,David Okafor,9,99.99,0.05,854.91,Bank Transfer,Delivered
+SO-10464,2025-07-11,2025-07-16,C0030,P036,Office Supplies,South,David Okafor,19,114.99,0.0,2184.81,Bank Transfer,Delivered
+SO-10465,2025-07-11,2025-07-16,C0175,P016,Accessories,South,David Okafor,3,224.99,0.0,674.97,PayPal,Delivered
+SO-10466,2025-07-12,2025-07-15,C0007,P016,Accessories,East,Emma Brooks,9,224.99,0.1,1822.42,PayPal,Delivered
+SO-10467,2025-07-13,2025-07-18,C0009,P020,Accessories,East,Farhan Ali,7,69.99,0.15,416.44,Credit Card,Delivered
+SO-10468,2025-07-14,2025-07-16,C0150,P006,Electronics,North,Alice Morgan,2,184.99,0.0,369.98,Credit Card,Delivered
+SO-10469,2025-07-14,2025-07-17,C0021,P024,Furniture,East,Farhan Ali,2,409.99,0.05,778.98,Credit Card,Shipped
+SO-10470,2025-07-14,2025-07-15,C0183,P037,Office Supplies,South,David Okafor,25,99.99,0.05,2374.76,Credit Card,Returned
+SO-10471,2025-07-14,2025-07-16,C0027,P024,Furniture,West,Henry Walsh,5,409.99,0.0,2049.95,Bank Transfer,Delivered
+SO-10472,2025-07-14,2025-07-16,C0120,P004,Electronics,East,Emma Brooks,1,209.99,0.0,209.99,Cash,Delivered
+SO-10473,2025-07-15,2025-07-17,C0127,P006,Electronics,West,Grace Liu,4,184.99,0.05,702.96,Bank Transfer,Delivered
+SO-10474,2025-07-15,2025-07-18,C0135,P038,Office Supplies,North,Brian Foster,9,144.99,0.05,1239.66,Bank Transfer,Delivered
+SO-10475,2025-07-17,2025-07-19,C0123,P016,Accessories,South,Carmen Diaz,6,224.99,0.1,1214.95,Credit Card,Shipped
+SO-10476,2025-07-17,2025-07-20,C0017,P035,Office Supplies,South,Carmen Diaz,12,21.19,0.1,228.85,Cash,Delivered
+SO-10477,2025-07-17,2025-07-19,C0194,P034,Office Supplies,South,David Okafor,8,11.09,0.0,88.72,Bank Transfer,Delivered
+SO-10478,2025-07-18,2025-07-24,C0121,P034,Office Supplies,North,Alice Morgan,13,11.09,0.15,122.54,Credit Card,Delivered
+SO-10479,2025-07-18,2025-07-23,C0023,P010,Electronics,East,Farhan Ali,2,129.99,0.0,259.98,Credit Card,Delivered
+SO-10480,2025-07-18,2025-07-22,C0163,P016,Accessories,West,Henry Walsh,12,224.99,0.1,2429.89,PayPal,Cancelled
+SO-10481,2025-07-20,2025-07-27,C0037,P004,Electronics,West,Henry Walsh,2,209.99,0.0,419.98,PayPal,Returned
+SO-10482,2025-07-20,2025-07-27,C0026,P012,Accessories,East,Farhan Ali,11,99.99,0.0,1099.89,Credit Card,Delivered
+SO-10483,2025-07-20,2025-07-24,C0044,P009,Electronics,North,Alice Morgan,1,284.99,0.1,256.49,Credit Card,Cancelled
+SO-10484,2025-07-21,2025-07-23,C0155,P031,Office Supplies,West,Henry Walsh,15,42.29,0.0,634.35,Credit Card,Returned
+SO-10485,2025-07-21,2025-07-24,C0188,P012,Accessories,South,Carmen Diaz,10,99.99,0.0,999.9,Credit Card,Delivered
+SO-10486,2025-07-22,2025-07-24,C0186,P001,Electronics,East,Emma Brooks,4,1179.99,0.0,4719.96,PayPal,Delivered
+SO-10487,2025-07-22,2025-07-25,C0113,P032,Office Supplies,North,Brian Foster,17,37.19,0.0,632.23,Bank Transfer,Cancelled
+SO-10488,2025-07-22,2025-07-26,C0164,P014,Accessories,North,Alice Morgan,10,89.99,0.0,899.9,PayPal,Cancelled
+SO-10489,2025-07-23,2025-07-28,C0068,P034,Office Supplies,South,Carmen Diaz,14,11.09,0.1,139.73,Cash,Delivered
+SO-10490,2025-07-23,2025-07-30,C0101,P019,Accessories,West,Henry Walsh,3,64.99,0.15,165.72,Bank Transfer,Delivered
+SO-10491,2025-07-24,2025-07-30,C0019,P038,Office Supplies,North,Brian Foster,8,144.99,0.0,1159.92,Bank Transfer,Shipped
+SO-10492,2025-07-24,2025-07-30,C0132,P016,Accessories,East,Farhan Ali,7,224.99,0.0,1574.93,Credit Card,Delivered
+SO-10493,2025-07-24,2025-07-26,C0026,P021,Furniture,East,Emma Brooks,4,449.99,0.0,1799.96,Bank Transfer,Delivered
+SO-10494,2025-07-25,2025-07-31,C0009,P014,Accessories,East,Emma Brooks,8,89.99,0.0,719.92,Credit Card,Delivered
+SO-10495,2025-07-25,2025-07-29,C0044,P032,Office Supplies,North,Brian Foster,22,37.19,0.0,818.18,Bank Transfer,Delivered
+SO-10496,2025-07-25,2025-07-30,C0123,P020,Accessories,South,David Okafor,2,69.99,0.1,125.98,Credit Card,Delivered
+SO-10497,2025-07-25,2025-07-27,C0143,P017,Accessories,South,David Okafor,10,169.99,0.0,1699.9,Credit Card,Returned
+SO-10498,2025-07-26,2025-08-01,C0167,P010,Electronics,East,Farhan Ali,3,129.99,0.0,389.97,Credit Card,Delivered
+SO-10499,2025-07-26,2025-08-02,C0171,P034,Office Supplies,West,Henry Walsh,7,11.09,0.0,77.63,Credit Card,Delivered
+SO-10500,2025-07-27,2025-08-01,C0100,P033,Office Supplies,West,Henry Walsh,14,8.89,0.05,118.24,PayPal,Delivered
+SO-10501,2025-07-27,2025-07-29,C0046,P026,Furniture,West,Henry Walsh,2,324.99,0.0,649.98,Credit Card,Delivered
+SO-10502,2025-07-28,2025-08-01,C0171,P004,Electronics,West,Grace Liu,4,209.99,0.0,839.96,Credit Card,Delivered
+SO-10503,2025-07-28,2025-08-03,C0156,P015,Accessories,North,Brian Foster,3,179.99,0.15,458.97,Credit Card,Delivered
+SO-10504,2025-07-28,2025-07-30,C0138,P010,Electronics,West,Henry Walsh,2,129.99,0.1,233.98,Credit Card,Delivered
+SO-10505,2025-07-29,2025-08-04,C0176,P011,Accessories,East,Emma Brooks,9,24.99,0.0,224.91,Bank Transfer,Shipped
+SO-10506,2025-07-29,2025-08-03,C0003,P011,Accessories,West,Henry Walsh,3,24.99,0.0,74.97,Credit Card,Delivered
+SO-10507,2025-07-29,2025-08-02,C0179,P031,Office Supplies,North,Alice Morgan,22,42.29,0.1,837.34,Bank Transfer,Delivered
+SO-10508,2025-07-30,2025-08-02,C0176,P014,Accessories,East,Farhan Ali,7,89.99,0.0,629.93,PayPal,Shipped
+SO-10509,2025-07-30,2025-08-01,C0008,P007,Electronics,North,Brian Foster,1,699.99,0.05,664.99,Credit Card,Delivered
+SO-10510,2025-07-30,2025-08-06,C0107,P004,Electronics,East,Emma Brooks,2,209.99,0.1,377.98,Credit Card,Delivered
+SO-10511,2025-07-30,2025-08-06,C0127,P024,Furniture,West,Henry Walsh,1,409.99,0.0,409.99,PayPal,Delivered
+SO-10512,2025-07-31,2025-08-07,C0026,P039,Office Supplies,East,Emma Brooks,21,49.99,0.0,1049.79,Credit Card,Delivered
+SO-10513,2025-07-31,2025-08-06,C0102,P019,Accessories,West,Henry Walsh,4,64.99,0.1,233.96,Credit Card,Delivered
+SO-10514,2025-07-31,2025-08-03,C0023,P032,Office Supplies,East,Emma Brooks,19,37.19,0.0,706.61,Bank Transfer,Delivered
+SO-10515,2025-07-31,2025-08-06,C0125,P021,Furniture,North,Brian Foster,2,449.99,0.05,854.98,Bank Transfer,Delivered
+SO-10516,2025-08-01,2025-08-03,C0160,P037,Office Supplies,East,Farhan Ali,12,99.99,0.0,1199.88,Credit Card,Delivered
+SO-10517,2025-08-01,2025-08-06,C0077,P006,Electronics,West,Henry Walsh,4,184.99,0.0,739.96,Credit Card,Delivered
+SO-10518,2025-08-01,2025-08-05,C0049,P012,Accessories,West,Henry Walsh,9,99.99,0.0,899.91,Credit Card,Delivered
+SO-10519,2025-08-01,2025-08-08,C0015,P033,Office Supplies,South,David Okafor,10,8.89,0.1,80.01,Bank Transfer,Delivered
+SO-10520,2025-08-01,2025-08-06,C0143,P038,Office Supplies,South,David Okafor,14,144.99,0.1,1826.87,Credit Card,Shipped
+SO-10521,2025-08-01,2025-08-06,C0157,P001,Electronics,North,Brian Foster,4,1179.99,0.0,4719.96,PayPal,Delivered
+SO-10522,2025-08-01,2025-08-02,C0196,P020,Accessories,North,Brian Foster,6,69.99,0.0,419.94,Credit Card,Delivered
+SO-10523,2025-08-02,2025-08-03,C0139,P032,Office Supplies,East,Emma Brooks,13,37.19,0.0,483.47,Bank Transfer,Delivered
+SO-10524,2025-08-02,2025-08-05,C0168,P033,Office Supplies,West,Henry Walsh,15,8.89,0.0,133.35,Credit Card,Returned
+SO-10525,2025-08-03,2025-08-06,C0083,P003,Electronics,North,Alice Morgan,3,869.99,0.15,2218.47,PayPal,Delivered
+SO-10526,2025-08-03,2025-08-07,C0158,P021,Furniture,East,Farhan Ali,3,449.99,0.0,1349.97,Credit Card,Delivered
+SO-10527,2025-08-04,2025-08-10,C0192,P034,Office Supplies,East,Emma Brooks,25,11.09,0.0,277.25,Bank Transfer,Delivered
+SO-10528,2025-08-04,2025-08-09,C0111,P038,Office Supplies,West,Grace Liu,4,144.99,0.0,579.96,Credit Card,Delivered
+SO-10529,2025-08-04,2025-08-10,C0165,P024,Furniture,East,Farhan Ali,5,409.99,0.0,2049.95,Bank Transfer,Delivered
+SO-10530,2025-08-05,2025-08-06,C0030,P002,Electronics,South,Carmen Diaz,2,1154.99,0.0,2309.98,Cash,Delivered
+SO-10531,2025-08-05,2025-08-06,C0145,P004,Electronics,West,Grace Liu,3,209.99,0.0,629.97,Bank Transfer,Delivered
+SO-10532,2025-08-05,2025-08-09,C0072,P017,Accessories,South,Carmen Diaz,7,169.99,0.05,1130.43,Credit Card,Delivered
+SO-10533,2025-08-06,2025-08-09,C0127,P022,Furniture,West,Grace Liu,4,329.99,0.05,1253.96,Bank Transfer,Returned
+SO-10534,2025-08-06,2025-08-13,C0185,P007,Electronics,West,Grace Liu,4,699.99,0.0,2799.96,PayPal,Delivered
+SO-10535,2025-08-06,2025-08-11,C0191,P039,Office Supplies,West,Henry Walsh,14,49.99,0.15,594.88,Cash,Delivered
+SO-10536,2025-08-06,2025-08-07,C0152,P033,Office Supplies,South,Carmen Diaz,5,8.89,0.1,40.01,Credit Card,Delivered
+SO-10537,2025-08-07,2025-08-11,C0043,P037,Office Supplies,South,Carmen Diaz,18,99.99,0.0,1799.82,Bank Transfer,Delivered
+SO-10538,2025-08-07,2025-08-09,C0008,P035,Office Supplies,North,Brian Foster,16,21.19,0.0,339.04,PayPal,Delivered
+SO-10539,2025-08-07,2025-08-12,C0094,P015,Accessories,North,Alice Morgan,9,179.99,0.05,1538.91,Bank Transfer,Cancelled
+SO-10540,2025-08-08,2025-08-09,C0103,P003,Electronics,West,Henry Walsh,4,869.99,0.0,3479.96,Credit Card,Delivered
+SO-10541,2025-08-08,2025-08-10,C0064,P007,Electronics,South,Carmen Diaz,2,699.99,0.0,1399.98,Bank Transfer,Delivered
+SO-10542,2025-08-08,2025-08-14,C0089,P039,Office Supplies,West,Henry Walsh,12,49.99,0.0,599.88,Credit Card,Shipped
+SO-10543,2025-08-09,2025-08-16,C0010,P006,Electronics,West,Grace Liu,4,184.99,0.0,739.96,PayPal,Delivered
+SO-10544,2025-08-09,2025-08-10,C0124,P020,Accessories,South,David Okafor,3,69.99,0.0,209.97,PayPal,Delivered
+SO-10545,2025-08-09,2025-08-13,C0040,P011,Accessories,North,Brian Foster,12,24.99,0.0,299.88,Bank Transfer,Delivered
+SO-10546,2025-08-10,2025-08-16,C0034,P039,Office Supplies,North,Alice Morgan,17,49.99,0.0,849.83,Credit Card,Returned
+SO-10547,2025-08-10,2025-08-17,C0186,P014,Accessories,East,Emma Brooks,12,89.99,0.05,1025.89,PayPal,Delivered
+SO-10548,2025-08-11,2025-08-17,C0102,P008,Electronics,West,Grace Liu,3,459.99,0.0,1379.97,Cash,Shipped
+SO-10549,2025-08-11,2025-08-17,C0016,P029,Furniture,South,Carmen Diaz,1,144.99,0.15,123.24,Bank Transfer,Delivered
+SO-10550,2025-08-11,2025-08-15,C0074,P023,Furniture,West,Henry Walsh,3,234.99,0.15,599.22,Bank Transfer,Delivered
+SO-10551,2025-08-11,2025-08-17,C0042,P007,Electronics,North,Brian Foster,1,699.99,0.0,699.99,PayPal,Delivered
+SO-10552,2025-08-13,2025-08-18,C0008,P005,Electronics,North,Brian Foster,1,354.99,0.0,354.99,Credit Card,Delivered
+SO-10553,2025-08-13,2025-08-18,C0053,P003,Electronics,North,Alice Morgan,4,869.99,0.0,3479.96,Credit Card,Delivered
+SO-10554,2025-08-14,2025-08-20,C0141,P026,Furniture,North,Alice Morgan,5,324.99,0.1,1462.46,Credit Card,Delivered
+SO-10555,2025-08-14,2025-08-15,C0118,P018,Accessories,North,Brian Foster,4,29.99,0.0,119.96,Credit Card,Delivered
+SO-10556,2025-08-14,2025-08-19,C0048,P014,Accessories,North,Alice Morgan,10,89.99,0.15,764.92,Credit Card,Returned
+SO-10557,2025-08-14,2025-08-16,C0107,P003,Electronics,East,Farhan Ali,2,869.99,0.0,1739.98,Credit Card,Shipped
+SO-10558,2025-08-15,2025-08-16,C0084,P010,Electronics,East,Emma Brooks,3,129.99,0.05,370.47,Credit Card,Delivered
+SO-10559,2025-08-15,2025-08-21,C0107,P024,Furniture,East,Emma Brooks,3,409.99,0.15,1045.47,Credit Card,Delivered
+SO-10560,2025-08-15,2025-08-19,C0191,P001,Electronics,West,Henry Walsh,4,1179.99,0.0,4719.96,PayPal,Delivered
+SO-10561,2025-08-15,2025-08-20,C0162,P019,Accessories,West,Henry Walsh,2,64.99,0.0,129.98,PayPal,Delivered
+SO-10562,2025-08-15,2025-08-20,C0179,P018,Accessories,North,Alice Morgan,4,29.99,0.0,119.96,Credit Card,Delivered
+SO-10563,2025-08-16,2025-08-19,C0108,P019,Accessories,North,Alice Morgan,3,64.99,0.0,194.97,Credit Card,Shipped
+SO-10564,2025-08-16,2025-08-17,C0065,P003,Electronics,West,Henry Walsh,3,869.99,0.05,2479.47,Bank Transfer,Shipped
+SO-10565,2025-08-16,2025-08-20,C0106,P020,Accessories,East,Farhan Ali,10,69.99,0.0,699.9,PayPal,Delivered
+SO-10566,2025-08-17,2025-08-19,C0097,P021,Furniture,West,Henry Walsh,2,449.99,0.1,809.98,Bank Transfer,Delivered
+SO-10567,2025-08-17,2025-08-20,C0096,P012,Accessories,East,Emma Brooks,9,99.99,0.0,899.91,Cash,Delivered
+SO-10568,2025-08-17,2025-08-21,C0153,P017,Accessories,East,Emma Brooks,9,169.99,0.0,1529.91,Credit Card,Returned
+SO-10569,2025-08-17,2025-08-19,C0130,P002,Electronics,South,Carmen Diaz,2,1154.99,0.05,2194.48,Bank Transfer,Returned
+SO-10570,2025-08-17,2025-08-24,C0014,P039,Office Supplies,South,David Okafor,11,49.99,0.05,522.4,Bank Transfer,Shipped
+SO-10571,2025-08-18,2025-08-19,C0153,P016,Accessories,East,Farhan Ali,1,224.99,0.15,191.24,Credit Card,Delivered
+SO-10572,2025-08-18,2025-08-19,C0031,P017,Accessories,West,Grace Liu,5,169.99,0.05,807.45,Credit Card,Delivered
+SO-10573,2025-08-18,2025-08-19,C0179,P011,Accessories,North,Alice Morgan,6,24.99,0.0,149.94,PayPal,Delivered
+SO-10574,2025-08-19,2025-08-26,C0003,P009,Electronics,West,Grace Liu,4,284.99,0.0,1139.96,Credit Card,Delivered
+SO-10575,2025-08-19,2025-08-25,C0176,P012,Accessories,East,Farhan Ali,12,99.99,0.0,1199.88,Credit Card,Delivered
+SO-10576,2025-08-19,2025-08-24,C0171,P011,Accessories,West,Grace Liu,9,24.99,0.1,202.42,PayPal,Delivered
+SO-10577,2025-08-20,2025-08-26,C0199,P038,Office Supplies,East,Farhan Ali,16,144.99,0.0,2319.84,PayPal,Delivered
+SO-10578,2025-08-20,2025-08-26,C0046,P001,Electronics,West,Grace Liu,1,1179.99,0.1,1061.99,Bank Transfer,Delivered
+SO-10579,2025-08-20,2025-08-25,C0119,P006,Electronics,South,David Okafor,2,184.99,0.1,332.98,Credit Card,Delivered
+SO-10580,2025-08-21,2025-08-28,C0032,P038,Office Supplies,South,David Okafor,13,144.99,0.1,1696.38,Bank Transfer,Delivered
+SO-10581,2025-08-22,2025-08-25,C0169,P030,Office Supplies,West,Grace Liu,5,29.59,0.0,147.95,PayPal,Delivered
+SO-10582,2025-08-22,2025-08-28,C0026,P028,Furniture,East,Farhan Ali,1,129.99,0.0,129.99,Credit Card,Returned
+SO-10583,2025-08-22,2025-08-27,C0153,P002,Electronics,East,Emma Brooks,3,1154.99,0.0,3464.97,Credit Card,Delivered
+SO-10584,2025-08-22,2025-08-26,C0048,P001,Electronics,North,Alice Morgan,3,1179.99,0.0,3539.97,Credit Card,Delivered
+SO-10585,2025-08-22,2025-08-25,C0028,P025,Furniture,East,Farhan Ali,2,299.99,0.05,569.98,Cash,Shipped
+SO-10586,2025-08-22,2025-08-26,C0195,P036,Office Supplies,East,Emma Brooks,9,114.99,0.0,1034.91,Credit Card,Delivered
+SO-10587,2025-08-22,2025-08-27,C0013,P030,Office Supplies,East,Emma Brooks,6,29.59,0.1,159.79,Cash,Delivered
+SO-10588,2025-08-23,2025-08-27,C0009,P020,Accessories,East,Farhan Ali,12,69.99,0.15,713.9,Bank Transfer,Delivered
+SO-10589,2025-08-23,2025-08-29,C0197,P020,Accessories,South,Carmen Diaz,8,69.99,0.0,559.92,Credit Card,Delivered
+SO-10590,2025-08-23,2025-08-28,C0095,P017,Accessories,East,Farhan Ali,4,169.99,0.1,611.96,Bank Transfer,Delivered
+SO-10591,2025-08-23,2025-08-28,C0062,P013,Accessories,East,Farhan Ali,10,64.99,0.0,649.9,Bank Transfer,Delivered
+SO-10592,2025-08-24,2025-08-27,C0156,P008,Electronics,North,Brian Foster,3,459.99,0.0,1379.97,Credit Card,Delivered
+SO-10593,2025-08-24,2025-08-29,C0144,P031,Office Supplies,South,Carmen Diaz,15,42.29,0.05,602.63,PayPal,Delivered
+SO-10594,2025-08-24,2025-08-26,C0188,P018,Accessories,South,David Okafor,7,29.99,0.15,178.44,Credit Card,Delivered
+SO-10595,2025-08-24,2025-08-29,C0163,P008,Electronics,West,Grace Liu,3,459.99,0.0,1379.97,Credit Card,Delivered
+SO-10596,2025-08-24,2025-08-27,C0027,P019,Accessories,West,Grace Liu,9,64.99,0.05,555.66,Bank Transfer,Delivered
+SO-10597,2025-08-25,2025-08-28,C0066,P026,Furniture,East,Farhan Ali,1,324.99,0.15,276.24,Bank Transfer,Delivered
+SO-10598,2025-08-26,2025-08-28,C0099,P028,Furniture,North,Brian Foster,2,129.99,0.15,220.98,PayPal,Delivered
+SO-10599,2025-08-26,2025-09-01,C0007,P001,Electronics,East,Emma Brooks,2,1179.99,0.05,2241.98,Bank Transfer,Delivered
+SO-10600,2025-08-26,2025-08-31,C0184,P005,Electronics,North,Brian Foster,3,354.99,0.0,1064.97,Bank Transfer,Shipped
+SO-10601,2025-08-26,2025-08-29,C0144,P036,Office Supplies,South,David Okafor,21,114.99,0.15,2052.57,Credit Card,Delivered
+SO-10602,2025-08-26,2025-08-30,C0176,P015,Accessories,East,Emma Brooks,9,179.99,0.0,1619.91,PayPal,Delivered
+SO-10603,2025-08-26,2025-08-29,C0084,P023,Furniture,East,Farhan Ali,1,234.99,0.0,234.99,PayPal,Delivered
+SO-10604,2025-08-26,2025-08-31,C0199,P019,Accessories,East,Farhan Ali,5,64.99,0.0,324.95,Credit Card,Returned
+SO-10605,2025-08-27,2025-08-31,C0157,P034,Office Supplies,North,Alice Morgan,2,11.09,0.0,22.18,Credit Card,Delivered
+SO-10606,2025-08-27,2025-08-28,C0010,P004,Electronics,West,Grace Liu,1,209.99,0.0,209.99,PayPal,Delivered
+SO-10607,2025-08-27,2025-08-30,C0017,P004,Electronics,South,Carmen Diaz,2,209.99,0.0,419.98,Bank Transfer,Delivered
+SO-10608,2025-08-27,2025-08-31,C0103,P022,Furniture,West,Grace Liu,2,329.99,0.0,659.98,Credit Card,Delivered
+SO-10609,2025-08-27,2025-09-02,C0109,P011,Accessories,West,Henry Walsh,9,24.99,0.0,224.91,Bank Transfer,Delivered
+SO-10610,2025-08-28,2025-08-31,C0138,P024,Furniture,West,Grace Liu,2,409.99,0.0,819.98,Credit Card,Delivered
+SO-10611,2025-08-29,2025-09-04,C0130,P033,Office Supplies,South,David Okafor,8,8.89,0.1,64.01,Credit Card,Delivered
+SO-10612,2025-08-29,2025-09-03,C0172,P034,Office Supplies,South,Carmen Diaz,16,11.09,0.1,159.7,PayPal,Shipped
+SO-10613,2025-08-29,2025-09-01,C0191,P029,Furniture,West,Grace Liu,5,144.99,0.1,652.46,PayPal,Delivered
+SO-10614,2025-08-30,2025-09-02,C0078,P009,Electronics,West,Grace Liu,4,284.99,0.05,1082.96,Credit Card,Delivered
+SO-10615,2025-08-31,2025-09-03,C0141,P035,Office Supplies,North,Alice Morgan,5,21.19,0.15,90.06,Credit Card,Delivered
+SO-10616,2025-08-31,2025-09-07,C0174,P008,Electronics,South,David Okafor,1,459.99,0.0,459.99,Bank Transfer,Delivered
+SO-10617,2025-08-31,2025-09-07,C0119,P038,Office Supplies,South,Carmen Diaz,5,144.99,0.0,724.95,PayPal,Delivered
+SO-10618,2025-08-31,2025-09-01,C0159,P020,Accessories,North,Brian Foster,10,69.99,0.05,664.9,Credit Card,Delivered
+SO-10619,2025-08-31,2025-09-06,C0127,P023,Furniture,West,Henry Walsh,1,234.99,0.0,234.99,PayPal,Shipped
+SO-10620,2025-09-01,2025-09-07,C0084,P002,Electronics,East,Emma Brooks,1,1154.99,0.0,1154.99,Credit Card,Delivered
+SO-10621,2025-09-01,2025-09-05,C0029,P018,Accessories,North,Brian Foster,7,29.99,0.05,199.43,Bank Transfer,Shipped
+SO-10622,2025-09-01,2025-09-07,C0142,P005,Electronics,West,Henry Walsh,2,354.99,0.0,709.98,Credit Card,Delivered
+SO-10623,2025-09-02,2025-09-07,C0129,P010,Electronics,North,Brian Foster,3,129.99,0.05,370.47,PayPal,Delivered
+SO-10624,2025-09-05,2025-09-07,C0136,P031,Office Supplies,West,Henry Walsh,16,42.29,0.0,676.64,Credit Card,Delivered
+SO-10625,2025-09-06,2025-09-10,C0011,P012,Accessories,East,Farhan Ali,10,99.99,0.1,899.91,PayPal,Cancelled
+SO-10626,2025-09-06,2025-09-09,C0102,P036,Office Supplies,West,Grace Liu,16,114.99,0.15,1563.86,Credit Card,Delivered
+SO-10627,2025-09-06,2025-09-10,C0002,P013,Accessories,East,Farhan Ali,11,64.99,0.15,607.66,Bank Transfer,Delivered
+SO-10628,2025-09-06,2025-09-13,C0005,P006,Electronics,North,Alice Morgan,2,184.99,0.05,351.48,PayPal,Delivered
+SO-10629,2025-09-07,2025-09-14,C0004,P011,Accessories,West,Grace Liu,7,24.99,0.0,174.93,Bank Transfer,Delivered
+SO-10630,2025-09-07,2025-09-11,C0146,P007,Electronics,South,Carmen Diaz,2,699.99,0.15,1189.98,Credit Card,Delivered
+SO-10631,2025-09-07,2025-09-12,C0058,P001,Electronics,East,Farhan Ali,3,1179.99,0.05,3362.97,PayPal,Delivered
+SO-10632,2025-09-08,2025-09-15,C0024,P004,Electronics,North,Brian Foster,1,209.99,0.0,209.99,Credit Card,Delivered
+SO-10633,2025-09-08,2025-09-12,C0133,P020,Accessories,South,Carmen Diaz,9,69.99,0.1,566.92,Credit Card,Delivered
+SO-10634,2025-09-08,2025-09-11,C0185,P002,Electronics,West,Grace Liu,3,1154.99,0.0,3464.97,Bank Transfer,Delivered
+SO-10635,2025-09-08,2025-09-09,C0109,P031,Office Supplies,West,Henry Walsh,14,42.29,0.0,592.06,Credit Card,Delivered
+SO-10636,2025-09-09,2025-09-14,C0097,P014,Accessories,West,Grace Liu,12,89.99,0.0,1079.88,Credit Card,Delivered
+SO-10637,2025-09-09,2025-09-15,C0027,P006,Electronics,West,Henry Walsh,3,184.99,0.0,554.97,PayPal,Delivered
+SO-10638,2025-09-09,2025-09-15,C0153,P004,Electronics,East,Farhan Ali,4,209.99,0.05,797.96,Bank Transfer,Shipped
+SO-10639,2025-09-10,2025-09-14,C0017,P004,Electronics,South,Carmen Diaz,4,209.99,0.05,797.96,Bank Transfer,Returned
+SO-10640,2025-09-10,2025-09-14,C0008,P022,Furniture,North,Brian Foster,4,329.99,0.0,1319.96,Bank Transfer,Cancelled
+SO-10641,2025-09-10,2025-09-12,C0103,P014,Accessories,West,Henry Walsh,5,89.99,0.0,449.95,PayPal,Delivered
+SO-10642,2025-09-10,2025-09-15,C0027,P009,Electronics,West,Grace Liu,3,284.99,0.1,769.47,Credit Card,Shipped
+SO-10643,2025-09-10,2025-09-11,C0170,P030,Office Supplies,North,Alice Morgan,23,29.59,0.05,646.54,Cash,Delivered
+SO-10644,2025-09-12,2025-09-19,C0181,P008,Electronics,West,Grace Liu,1,459.99,0.0,459.99,Credit Card,Delivered
+SO-10645,2025-09-12,2025-09-18,C0191,P031,Office Supplies,West,Henry Walsh,4,42.29,0.0,169.16,Credit Card,Returned
+SO-10646,2025-09-13,2025-09-17,C0178,P025,Furniture,North,Brian Foster,3,299.99,0.0,899.97,Credit Card,Delivered
+SO-10647,2025-09-13,2025-09-18,C0009,P035,Office Supplies,East,Farhan Ali,25,21.19,0.0,529.75,Bank Transfer,Delivered
+SO-10648,2025-09-13,2025-09-18,C0003,P003,Electronics,West,Henry Walsh,1,869.99,0.0,869.99,Cash,Delivered
+SO-10649,2025-09-13,2025-09-20,C0023,P008,Electronics,East,Emma Brooks,4,459.99,0.05,1747.96,Credit Card,Delivered
+SO-10650,2025-09-13,2025-09-18,C0104,P018,Accessories,South,David Okafor,10,29.99,0.15,254.91,Credit Card,Delivered
+SO-10651,2025-09-13,2025-09-16,C0050,P034,Office Supplies,East,Farhan Ali,21,11.09,0.0,232.89,Cash,Delivered
+SO-10652,2025-09-14,2025-09-18,C0162,P029,Furniture,West,Henry Walsh,5,144.99,0.1,652.46,PayPal,Delivered
+SO-10653,2025-09-14,2025-09-16,C0092,P002,Electronics,South,David Okafor,2,1154.99,0.0,2309.98,Credit Card,Delivered
+SO-10654,2025-09-14,2025-09-16,C0154,P020,Accessories,East,Emma Brooks,3,69.99,0.05,199.47,Credit Card,Delivered
+SO-10655,2025-09-15,2025-09-18,C0114,P034,Office Supplies,North,Brian Foster,17,11.09,0.0,188.53,Cash,Delivered
+SO-10656,2025-09-15,2025-09-18,C0020,P026,Furniture,East,Emma Brooks,3,324.99,0.0,974.97,PayPal,Delivered
+SO-10657,2025-09-15,2025-09-22,C0200,P017,Accessories,North,Alice Morgan,10,169.99,0.1,1529.91,Cash,Delivered
+SO-10658,2025-09-15,2025-09-19,C0031,P021,Furniture,West,Grace Liu,1,449.99,0.0,449.99,Bank Transfer,Delivered
+SO-10659,2025-09-15,2025-09-19,C0046,P002,Electronics,West,Grace Liu,3,1154.99,0.05,3291.72,Bank Transfer,Shipped
+SO-10660,2025-09-16,2025-09-22,C0054,P028,Furniture,West,Henry Walsh,5,129.99,0.1,584.96,Credit Card,Delivered
+SO-10661,2025-09-16,2025-09-21,C0183,P032,Office Supplies,South,Carmen Diaz,10,37.19,0.1,334.71,Bank Transfer,Returned
+SO-10662,2025-09-16,2025-09-21,C0127,P025,Furniture,West,Grace Liu,5,299.99,0.0,1499.95,Credit Card,Shipped
+SO-10663,2025-09-16,2025-09-23,C0133,P012,Accessories,South,Carmen Diaz,3,99.99,0.05,284.97,Credit Card,Shipped
+SO-10664,2025-09-16,2025-09-21,C0104,P013,Accessories,South,David Okafor,4,64.99,0.0,259.96,Credit Card,Delivered
+SO-10665,2025-09-17,2025-09-21,C0195,P006,Electronics,East,Emma Brooks,2,184.99,0.05,351.48,PayPal,Shipped
+SO-10666,2025-09-17,2025-09-20,C0066,P032,Office Supplies,East,Farhan Ali,20,37.19,0.1,669.42,Bank Transfer,Delivered
+SO-10667,2025-09-18,2025-09-23,C0061,P029,Furniture,South,Carmen Diaz,3,144.99,0.05,413.22,Credit Card,Delivered
+SO-10668,2025-09-18,2025-09-23,C0119,P025,Furniture,South,David Okafor,2,299.99,0.15,509.98,PayPal,Returned
+SO-10669,2025-09-18,2025-09-19,C0150,P019,Accessories,North,Alice Morgan,7,64.99,0.1,409.44,Credit Card,Delivered
+SO-10670,2025-09-18,2025-09-23,C0047,P010,Electronics,East,Emma Brooks,2,129.99,0.0,259.98,Bank Transfer,Delivered
+SO-10671,2025-09-19,2025-09-25,C0056,P011,Accessories,West,Henry Walsh,10,24.99,0.0,249.9,Credit Card,Delivered
+SO-10672,2025-09-19,2025-09-21,C0075,P020,Accessories,South,Carmen Diaz,1,69.99,0.0,69.99,Credit Card,Delivered
+SO-10673,2025-09-19,2025-09-25,C0077,P022,Furniture,West,Grace Liu,5,329.99,0.0,1649.95,Bank Transfer,Shipped
+SO-10674,2025-09-19,2025-09-21,C0033,P005,Electronics,South,David Okafor,3,354.99,0.05,1011.72,PayPal,Delivered
+SO-10675,2025-09-19,2025-09-22,C0046,P006,Electronics,West,Grace Liu,2,184.99,0.1,332.98,PayPal,Delivered
+SO-10676,2025-09-19,2025-09-26,C0118,P014,Accessories,North,Brian Foster,12,89.99,0.05,1025.89,Credit Card,Delivered
+SO-10677,2025-09-19,2025-09-26,C0154,P011,Accessories,East,Farhan Ali,10,24.99,0.0,249.9,Credit Card,Delivered
+SO-10678,2025-09-20,2025-09-21,C0032,P021,Furniture,South,David Okafor,3,449.99,0.0,1349.97,Credit Card,Delivered
+SO-10679,2025-09-20,2025-09-26,C0025,P032,Office Supplies,East,Emma Brooks,22,37.19,0.0,818.18,Credit Card,Returned
+SO-10680,2025-09-20,2025-09-25,C0155,P015,Accessories,West,Grace Liu,6,179.99,0.05,1025.94,Bank Transfer,Delivered
+SO-10681,2025-09-20,2025-09-22,C0163,P003,Electronics,West,Grace Liu,4,869.99,0.0,3479.96,Bank Transfer,Delivered
+SO-10682,2025-09-21,2025-09-23,C0088,P010,Electronics,East,Emma Brooks,4,129.99,0.1,467.96,PayPal,Delivered
+SO-10683,2025-09-21,2025-09-22,C0038,P013,Accessories,South,Carmen Diaz,12,64.99,0.05,740.89,Credit Card,Returned
+SO-10684,2025-09-22,2025-09-29,C0158,P026,Furniture,East,Farhan Ali,5,324.99,0.15,1381.21,Bank Transfer,Delivered
+SO-10685,2025-09-22,2025-09-24,C0057,P018,Accessories,East,Emma Brooks,5,29.99,0.0,149.95,Credit Card,Delivered
+SO-10686,2025-09-22,2025-09-28,C0084,P020,Accessories,East,Farhan Ali,4,69.99,0.0,279.96,Bank Transfer,Delivered
+SO-10687,2025-09-22,2025-09-29,C0083,P022,Furniture,North,Brian Foster,2,329.99,0.15,560.98,Bank Transfer,Shipped
+SO-10688,2025-09-22,2025-09-26,C0169,P012,Accessories,West,Grace Liu,8,99.99,0.0,799.92,Credit Card,Delivered
+SO-10689,2025-09-24,2025-09-30,C0165,P008,Electronics,East,Farhan Ali,4,459.99,0.0,1839.96,Credit Card,Delivered
+SO-10690,2025-09-24,2025-09-27,C0130,P039,Office Supplies,South,David Okafor,17,49.99,0.05,807.34,Credit Card,Delivered
+SO-10691,2025-09-24,2025-09-27,C0041,P032,Office Supplies,East,Emma Brooks,5,37.19,0.0,185.95,Credit Card,Returned
+SO-10692,2025-09-25,2025-10-01,C0191,P008,Electronics,West,Grace Liu,2,459.99,0.0,919.98,PayPal,Shipped
+SO-10693,2025-09-25,2025-10-02,C0009,P007,Electronics,East,Farhan Ali,3,699.99,0.1,1889.97,Credit Card,Delivered
+SO-10694,2025-09-26,2025-10-01,C0128,P034,Office Supplies,East,Farhan Ali,22,11.09,0.1,219.58,Credit Card,Delivered
+SO-10695,2025-09-27,2025-10-02,C0039,P008,Electronics,South,Carmen Diaz,4,459.99,0.0,1839.96,Credit Card,Delivered
+SO-10696,2025-09-27,2025-09-29,C0131,P009,Electronics,North,Brian Foster,4,284.99,0.1,1025.96,PayPal,Delivered
+SO-10697,2025-09-27,2025-10-01,C0117,P006,Electronics,South,Carmen Diaz,4,184.99,0.0,739.96,Credit Card,Delivered
+SO-10698,2025-09-27,2025-10-04,C0004,P032,Office Supplies,West,Henry Walsh,2,37.19,0.0,74.38,Credit Card,Delivered
+SO-10699,2025-09-27,2025-10-03,C0139,P002,Electronics,East,Emma Brooks,3,1154.99,0.15,2945.22,Bank Transfer,Delivered
+SO-10700,2025-09-28,2025-10-03,C0161,P032,Office Supplies,West,Henry Walsh,15,37.19,0.0,557.85,Bank Transfer,Delivered
+SO-10701,2025-09-28,2025-10-03,C0067,P028,Furniture,South,Carmen Diaz,2,129.99,0.0,259.98,Credit Card,Delivered
+SO-10702,2025-09-29,2025-10-03,C0018,P036,Office Supplies,East,Emma Brooks,24,114.99,0.0,2759.76,PayPal,Returned
+SO-10703,2025-09-29,2025-10-05,C0050,P005,Electronics,East,Farhan Ali,1,354.99,0.0,354.99,Credit Card,Delivered
+SO-10704,2025-09-30,2025-10-03,C0015,P004,Electronics,South,Carmen Diaz,4,209.99,0.05,797.96,PayPal,Delivered
+SO-10705,2025-09-30,2025-10-02,C0116,P014,Accessories,South,David Okafor,7,89.99,0.15,535.44,Cash,Delivered
+SO-10706,2025-09-30,2025-10-05,C0125,P009,Electronics,North,Brian Foster,1,284.99,0.05,270.74,Cash,Cancelled
+SO-10707,2025-09-30,2025-10-04,C0131,P011,Accessories,North,Brian Foster,1,24.99,0.0,24.99,PayPal,Cancelled
+SO-10708,2025-09-30,2025-10-07,C0083,P024,Furniture,North,Alice Morgan,4,409.99,0.05,1557.96,Credit Card,Delivered
+SO-10709,2025-09-30,2025-10-06,C0151,P031,Office Supplies,South,David Okafor,14,42.29,0.0,592.06,Cash,Returned
+SO-10710,2025-09-30,2025-10-07,C0029,P008,Electronics,North,Brian Foster,4,459.99,0.0,1839.96,PayPal,Delivered
+SO-10711,2025-10-01,2025-10-07,C0137,P005,Electronics,East,Farhan Ali,4,354.99,0.0,1419.96,Credit Card,Delivered
+SO-10712,2025-10-01,2025-10-03,C0174,P023,Furniture,South,David Okafor,4,234.99,0.0,939.96,PayPal,Shipped
+SO-10713,2025-10-01,2025-10-02,C0100,P027,Furniture,West,Henry Walsh,3,124.99,0.0,374.97,Credit Card,Delivered
+SO-10714,2025-10-01,2025-10-06,C0130,P004,Electronics,South,David Okafor,3,209.99,0.0,629.97,Bank Transfer,Delivered
+SO-10715,2025-10-02,2025-10-06,C0060,P034,Office Supplies,South,David Okafor,20,11.09,0.0,221.8,PayPal,Delivered
+SO-10716,2025-10-02,2025-10-03,C0145,P008,Electronics,West,Grace Liu,3,459.99,0.15,1172.97,PayPal,Delivered
+SO-10717,2025-10-02,2025-10-03,C0079,P039,Office Supplies,North,Brian Foster,19,49.99,0.0,949.81,Credit Card,Delivered
+SO-10718,2025-10-02,2025-10-05,C0179,P003,Electronics,North,Alice Morgan,2,869.99,0.05,1652.98,Credit Card,Cancelled
+SO-10719,2025-10-03,2025-10-04,C0090,P021,Furniture,North,Alice Morgan,3,449.99,0.0,1349.97,Bank Transfer,Delivered
+SO-10720,2025-10-03,2025-10-05,C0185,P009,Electronics,West,Henry Walsh,1,284.99,0.05,270.74,Credit Card,Shipped
+SO-10721,2025-10-03,2025-10-07,C0150,P024,Furniture,North,Brian Foster,3,409.99,0.0,1229.97,Credit Card,Delivered
+SO-10722,2025-10-03,2025-10-06,C0025,P019,Accessories,East,Emma Brooks,2,64.99,0.1,116.98,PayPal,Delivered
+SO-10723,2025-10-03,2025-10-05,C0126,P005,Electronics,North,Alice Morgan,4,354.99,0.05,1348.96,Bank Transfer,Delivered
+SO-10724,2025-10-03,2025-10-05,C0083,P022,Furniture,North,Brian Foster,5,329.99,0.0,1649.95,Credit Card,Delivered
+SO-10725,2025-10-03,2025-10-08,C0190,P003,Electronics,West,Henry Walsh,3,869.99,0.0,2609.97,Credit Card,Delivered
+SO-10726,2025-10-04,2025-10-11,C0177,P032,Office Supplies,East,Emma Brooks,23,37.19,0.15,727.06,Credit Card,Delivered
+SO-10727,2025-10-05,2025-10-07,C0078,P035,Office Supplies,West,Grace Liu,4,21.19,0.05,80.52,Credit Card,Delivered
+SO-10728,2025-10-06,2025-10-13,C0030,P005,Electronics,South,Carmen Diaz,4,354.99,0.0,1419.96,Credit Card,Shipped
+SO-10729,2025-10-06,2025-10-12,C0063,P004,Electronics,East,Emma Brooks,2,209.99,0.05,398.98,Credit Card,Delivered
+SO-10730,2025-10-06,2025-10-10,C0111,P028,Furniture,West,Grace Liu,2,129.99,0.05,246.98,Credit Card,Delivered
+SO-10731,2025-10-07,2025-10-09,C0143,P006,Electronics,South,Carmen Diaz,4,184.99,0.1,665.96,Bank Transfer,Delivered
+SO-10732,2025-10-07,2025-10-08,C0153,P039,Office Supplies,East,Emma Brooks,6,49.99,0.1,269.95,PayPal,Returned
+SO-10733,2025-10-07,2025-10-09,C0151,P035,Office Supplies,South,Carmen Diaz,7,21.19,0.05,140.91,Bank Transfer,Delivered
+SO-10734,2025-10-09,2025-10-16,C0139,P001,Electronics,East,Emma Brooks,4,1179.99,0.05,4483.96,Credit Card,Delivered
+SO-10735,2025-10-10,2025-10-16,C0167,P001,Electronics,East,Farhan Ali,2,1179.99,0.05,2241.98,Credit Card,Delivered
+SO-10736,2025-10-10,2025-10-11,C0193,P001,Electronics,North,Brian Foster,2,1179.99,0.05,2241.98,PayPal,Delivered
+SO-10737,2025-10-10,2025-10-17,C0057,P006,Electronics,East,Farhan Ali,2,184.99,0.1,332.98,Credit Card,Delivered
+SO-10738,2025-10-10,2025-10-13,C0027,P026,Furniture,West,Grace Liu,2,324.99,0.05,617.48,Credit Card,Delivered
+SO-10739,2025-10-11,2025-10-14,C0064,P031,Office Supplies,South,David Okafor,21,42.29,0.0,888.09,Credit Card,Delivered
+SO-10740,2025-10-12,2025-10-17,C0163,P032,Office Supplies,West,Henry Walsh,16,37.19,0.0,595.04,Cash,Delivered
+SO-10741,2025-10-12,2025-10-19,C0119,P013,Accessories,South,Carmen Diaz,7,64.99,0.0,454.93,Bank Transfer,Shipped
+SO-10742,2025-10-13,2025-10-17,C0007,P014,Accessories,East,Farhan Ali,3,89.99,0.0,269.97,Bank Transfer,Delivered
+SO-10743,2025-10-13,2025-10-14,C0008,P006,Electronics,North,Brian Foster,2,184.99,0.0,369.98,Credit Card,Delivered
+SO-10744,2025-10-13,2025-10-16,C0195,P019,Accessories,East,Emma Brooks,5,64.99,0.05,308.7,PayPal,Delivered
+SO-10745,2025-10-14,2025-10-16,C0151,P023,Furniture,South,David Okafor,1,234.99,0.15,199.74,Bank Transfer,Delivered
+SO-10746,2025-10-14,2025-10-19,C0035,P015,Accessories,West,Henry Walsh,7,179.99,0.05,1196.93,PayPal,Delivered
+SO-10747,2025-10-15,2025-10-17,C0114,P031,Office Supplies,North,Brian Foster,9,42.29,0.05,361.58,Bank Transfer,Delivered
+SO-10748,2025-10-15,2025-10-16,C0072,P003,Electronics,South,Carmen Diaz,1,869.99,0.0,869.99,Credit Card,Delivered
+SO-10749,2025-10-15,2025-10-17,C0042,P004,Electronics,North,Brian Foster,4,209.99,0.0,839.96,Credit Card,Delivered
+SO-10750,2025-10-15,2025-10-22,C0111,P037,Office Supplies,West,Henry Walsh,6,99.99,0.15,509.95,PayPal,Delivered
+SO-10751,2025-10-15,2025-10-19,C0070,P003,Electronics,South,Carmen Diaz,1,869.99,0.0,869.99,Bank Transfer,Shipped
+SO-10752,2025-10-15,2025-10-19,C0004,P031,Office Supplies,West,Henry Walsh,15,42.29,0.0,634.35,PayPal,Cancelled
+SO-10753,2025-10-16,2025-10-20,C0004,P008,Electronics,West,Grace Liu,1,459.99,0.0,459.99,Cash,Delivered
+SO-10754,2025-10-16,2025-10-17,C0057,P022,Furniture,East,Farhan Ali,5,329.99,0.0,1649.95,Cash,Shipped
+SO-10755,2025-10-16,2025-10-23,C0060,P012,Accessories,South,David Okafor,10,99.99,0.15,849.92,PayPal,Shipped
+SO-10756,2025-10-17,2025-10-21,C0043,P039,Office Supplies,South,David Okafor,25,49.99,0.05,1187.26,PayPal,Delivered
+SO-10757,2025-10-17,2025-10-19,C0169,P034,Office Supplies,West,Grace Liu,4,11.09,0.15,37.71,Bank Transfer,Delivered
+SO-10758,2025-10-17,2025-10-21,C0009,P012,Accessories,East,Emma Brooks,9,99.99,0.0,899.91,Bank Transfer,Delivered
+SO-10759,2025-10-17,2025-10-18,C0068,P001,Electronics,South,David Okafor,4,1179.99,0.0,4719.96,PayPal,Delivered
+SO-10760,2025-10-17,2025-10-18,C0052,P006,Electronics,North,Brian Foster,4,184.99,0.0,739.96,Credit Card,Delivered
+SO-10761,2025-10-18,2025-10-19,C0098,P026,Furniture,South,Carmen Diaz,5,324.99,0.05,1543.7,PayPal,Delivered
+SO-10762,2025-10-18,2025-10-20,C0008,P031,Office Supplies,North,Alice Morgan,8,42.29,0.05,321.4,Credit Card,Delivered
+SO-10763,2025-10-18,2025-10-19,C0012,P037,Office Supplies,North,Alice Morgan,10,99.99,0.0,999.9,Credit Card,Delivered
+SO-10764,2025-10-18,2025-10-22,C0061,P039,Office Supplies,South,Carmen Diaz,6,49.99,0.1,269.95,Bank Transfer,Delivered
+SO-10765,2025-10-18,2025-10-25,C0078,P007,Electronics,West,Henry Walsh,4,699.99,0.0,2799.96,Cash,Delivered
+SO-10766,2025-10-18,2025-10-19,C0147,P009,Electronics,East,Emma Brooks,2,284.99,0.05,541.48,Credit Card,Delivered
+SO-10767,2025-10-18,2025-10-21,C0094,P007,Electronics,North,Alice Morgan,1,699.99,0.0,699.99,Credit Card,Delivered
+SO-10768,2025-10-18,2025-10-24,C0114,P017,Accessories,North,Alice Morgan,6,169.99,0.0,1019.94,Credit Card,Delivered
+SO-10769,2025-10-19,2025-10-23,C0090,P033,Office Supplies,North,Brian Foster,7,8.89,0.0,62.23,PayPal,Shipped
+SO-10770,2025-10-19,2025-10-22,C0138,P008,Electronics,West,Henry Walsh,3,459.99,0.0,1379.97,Credit Card,Delivered
+SO-10771,2025-10-19,2025-10-20,C0115,P033,Office Supplies,East,Emma Brooks,23,8.89,0.0,204.47,Bank Transfer,Delivered
+SO-10772,2025-10-19,2025-10-25,C0129,P014,Accessories,North,Brian Foster,11,89.99,0.0,989.89,Credit Card,Delivered
+SO-10773,2025-10-20,2025-10-25,C0088,P031,Office Supplies,East,Farhan Ali,8,42.29,0.1,304.49,Credit Card,Delivered
+SO-10774,2025-10-20,2025-10-23,C0048,P009,Electronics,North,Brian Foster,4,284.99,0.05,1082.96,PayPal,Delivered
+SO-10775,2025-10-20,2025-10-22,C0119,P033,Office Supplies,South,David Okafor,3,8.89,0.0,26.67,Credit Card,Delivered
+SO-10776,2025-10-20,2025-10-23,C0192,P022,Furniture,East,Farhan Ali,4,329.99,0.0,1319.96,Credit Card,Delivered
+SO-10777,2025-10-22,2025-10-28,C0153,P003,Electronics,East,Farhan Ali,3,869.99,0.05,2479.47,Bank Transfer,Delivered
+SO-10778,2025-10-22,2025-10-24,C0082,P023,Furniture,West,Grace Liu,2,234.99,0.0,469.98,Bank Transfer,Delivered
+SO-10779,2025-10-22,2025-10-27,C0011,P013,Accessories,East,Emma Brooks,1,64.99,0.15,55.24,Bank Transfer,Delivered
+SO-10780,2025-10-22,2025-10-26,C0149,P005,Electronics,East,Emma Brooks,3,354.99,0.0,1064.97,Credit Card,Delivered
+SO-10781,2025-10-22,2025-10-24,C0115,P038,Office Supplies,East,Farhan Ali,17,144.99,0.0,2464.83,Credit Card,Delivered
+SO-10782,2025-10-22,2025-10-24,C0187,P039,Office Supplies,South,David Okafor,19,49.99,0.0,949.81,Bank Transfer,Delivered
+SO-10783,2025-10-22,2025-10-27,C0073,P003,Electronics,East,Emma Brooks,4,869.99,0.15,2957.97,Bank Transfer,Delivered
+SO-10784,2025-10-22,2025-10-29,C0164,P011,Accessories,North,Alice Morgan,12,24.99,0.0,299.88,Credit Card,Delivered
+SO-10785,2025-10-23,2025-10-24,C0183,P012,Accessories,South,David Okafor,12,99.99,0.15,1019.9,Bank Transfer,Delivered
+SO-10786,2025-10-23,2025-10-27,C0099,P028,Furniture,North,Alice Morgan,2,129.99,0.0,259.98,Credit Card,Shipped
+SO-10787,2025-10-23,2025-10-30,C0148,P002,Electronics,West,Grace Liu,4,1154.99,0.0,4619.96,Credit Card,Delivered
+SO-10788,2025-10-24,2025-10-28,C0174,P006,Electronics,South,David Okafor,1,184.99,0.0,184.99,Bank Transfer,Returned
+SO-10789,2025-10-25,2025-10-26,C0144,P013,Accessories,South,David Okafor,2,64.99,0.05,123.48,Bank Transfer,Delivered
+SO-10790,2025-10-25,2025-10-27,C0126,P008,Electronics,North,Brian Foster,2,459.99,0.0,919.98,Credit Card,Delivered
+SO-10791,2025-10-26,2025-10-28,C0023,P023,Furniture,East,Emma Brooks,5,234.99,0.15,998.71,Credit Card,Delivered
+SO-10792,2025-10-27,2025-10-28,C0174,P015,Accessories,South,Carmen Diaz,6,179.99,0.1,971.95,Bank Transfer,Delivered
+SO-10793,2025-10-27,2025-11-02,C0189,P011,Accessories,West,Grace Liu,10,24.99,0.05,237.4,Bank Transfer,Delivered
+SO-10794,2025-10-27,2025-11-02,C0115,P016,Accessories,East,Farhan Ali,3,224.99,0.0,674.97,Bank Transfer,Delivered
+SO-10795,2025-10-28,2025-10-29,C0081,P009,Electronics,West,Henry Walsh,2,284.99,0.05,541.48,Credit Card,Delivered
+SO-10796,2025-10-28,2025-11-01,C0112,P034,Office Supplies,South,David Okafor,15,11.09,0.0,166.35,Credit Card,Delivered
+SO-10797,2025-10-28,2025-11-03,C0047,P011,Accessories,East,Emma Brooks,8,24.99,0.0,199.92,Credit Card,Delivered
+SO-10798,2025-10-29,2025-11-03,C0040,P011,Accessories,North,Brian Foster,11,24.99,0.05,261.15,Credit Card,Delivered
+SO-10799,2025-10-29,2025-10-31,C0175,P002,Electronics,South,David Okafor,1,1154.99,0.0,1154.99,Credit Card,Delivered
+SO-10800,2025-10-30,2025-10-31,C0063,P010,Electronics,East,Farhan Ali,3,129.99,0.0,389.97,PayPal,Delivered
+SO-10801,2025-10-30,2025-10-31,C0067,P036,Office Supplies,South,David Okafor,15,114.99,0.0,1724.85,Cash,Cancelled
+SO-10802,2025-10-31,2025-11-03,C0008,P038,Office Supplies,North,Alice Morgan,19,144.99,0.0,2754.81,Credit Card,Delivered
+SO-10803,2025-11-01,2025-11-08,C0004,P011,Accessories,West,Grace Liu,1,24.99,0.0,24.99,Credit Card,Delivered
+SO-10804,2025-11-01,2025-11-02,C0161,P034,Office Supplies,West,Grace Liu,17,11.09,0.05,179.1,PayPal,Delivered
+SO-10805,2025-11-02,2025-11-05,C0063,P005,Electronics,East,Farhan Ali,3,354.99,0.05,1011.72,Cash,Delivered
+SO-10806,2025-11-02,2025-11-04,C0162,P036,Office Supplies,West,Henry Walsh,10,114.99,0.0,1149.9,Credit Card,Delivered
+SO-10807,2025-11-03,2025-11-07,C0076,P010,Electronics,North,Alice Morgan,3,129.99,0.0,389.97,PayPal,Delivered
+SO-10808,2025-11-03,2025-11-05,C0096,P023,Furniture,East,Farhan Ali,4,234.99,0.0,939.96,PayPal,Delivered
+SO-10809,2025-11-05,2025-11-09,C0059,P020,Accessories,East,Emma Brooks,5,69.99,0.1,314.96,Bank Transfer,Delivered
+SO-10810,2025-11-05,2025-11-08,C0135,P030,Office Supplies,North,Brian Foster,16,29.59,0.0,473.44,Credit Card,Delivered
+SO-10811,2025-11-06,2025-11-07,C0184,P014,Accessories,North,Brian Foster,7,89.99,0.0,629.93,Credit Card,Delivered
+SO-10812,2025-11-06,2025-11-13,C0104,P002,Electronics,South,Carmen Diaz,4,1154.99,0.0,4619.96,Credit Card,Delivered
+SO-10813,2025-11-06,2025-11-08,C0105,P038,Office Supplies,West,Grace Liu,7,144.99,0.0,1014.93,PayPal,Delivered
+SO-10814,2025-11-07,2025-11-08,C0101,P011,Accessories,West,Grace Liu,5,24.99,0.15,106.21,Bank Transfer,Delivered
+SO-10815,2025-11-07,2025-11-10,C0081,P038,Office Supplies,West,Grace Liu,8,144.99,0.1,1043.93,Bank Transfer,Returned
+SO-10816,2025-11-07,2025-11-14,C0052,P003,Electronics,North,Brian Foster,2,869.99,0.05,1652.98,PayPal,Cancelled
+SO-10817,2025-11-07,2025-11-12,C0037,P018,Accessories,West,Henry Walsh,12,29.99,0.0,359.88,Bank Transfer,Returned
+SO-10818,2025-11-08,2025-11-09,C0049,P008,Electronics,West,Grace Liu,2,459.99,0.0,919.98,PayPal,Delivered
+SO-10819,2025-11-09,2025-11-13,C0075,P008,Electronics,South,David Okafor,4,459.99,0.1,1655.96,Bank Transfer,Delivered
+SO-10820,2025-11-09,2025-11-15,C0197,P006,Electronics,South,Carmen Diaz,3,184.99,0.1,499.47,Credit Card,Delivered
+SO-10821,2025-11-09,2025-11-14,C0161,P039,Office Supplies,West,Grace Liu,16,49.99,0.0,799.84,Bank Transfer,Delivered
+SO-10822,2025-11-10,2025-11-12,C0159,P005,Electronics,North,Alice Morgan,3,354.99,0.0,1064.97,Credit Card,Delivered
+SO-10823,2025-11-10,2025-11-11,C0169,P005,Electronics,West,Henry Walsh,4,354.99,0.05,1348.96,Credit Card,Delivered
+SO-10824,2025-11-11,2025-11-13,C0101,P023,Furniture,West,Grace Liu,2,234.99,0.0,469.98,Credit Card,Delivered
+SO-10825,2025-11-11,2025-11-17,C0116,P021,Furniture,South,David Okafor,1,449.99,0.1,404.99,Bank Transfer,Delivered
+SO-10826,2025-11-11,2025-11-18,C0072,P014,Accessories,South,Carmen Diaz,11,89.99,0.0,989.89,Bank Transfer,Returned
+SO-10827,2025-11-11,2025-11-14,C0123,P008,Electronics,South,Carmen Diaz,1,459.99,0.0,459.99,Credit Card,Returned
+SO-10828,2025-11-12,2025-11-19,C0084,P001,Electronics,East,Emma Brooks,2,1179.99,0.0,2359.98,Credit Card,Returned
+SO-10829,2025-11-13,2025-11-18,C0171,P037,Office Supplies,West,Grace Liu,22,99.99,0.0,2199.78,PayPal,Delivered
+SO-10830,2025-11-13,2025-11-20,C0034,P038,Office Supplies,North,Alice Morgan,25,144.99,0.0,3624.75,Credit Card,Delivered
+SO-10831,2025-11-13,2025-11-15,C0077,P039,Office Supplies,West,Henry Walsh,13,49.99,0.0,649.87,Credit Card,Delivered
+SO-10832,2025-11-14,2025-11-15,C0169,P011,Accessories,West,Henry Walsh,7,24.99,0.0,174.93,Bank Transfer,Delivered
+SO-10833,2025-11-14,2025-11-16,C0193,P003,Electronics,North,Alice Morgan,1,869.99,0.15,739.49,Credit Card,Delivered
+SO-10834,2025-11-14,2025-11-15,C0036,P014,Accessories,South,Carmen Diaz,2,89.99,0.0,179.98,Credit Card,Delivered
+SO-10835,2025-11-14,2025-11-16,C0170,P026,Furniture,North,Alice Morgan,3,324.99,0.15,828.72,Bank Transfer,Delivered
+SO-10836,2025-11-15,2025-11-19,C0128,P006,Electronics,East,Farhan Ali,2,184.99,0.0,369.98,Credit Card,Delivered
+SO-10837,2025-11-15,2025-11-21,C0076,P004,Electronics,North,Brian Foster,1,209.99,0.0,209.99,PayPal,Cancelled
+SO-10838,2025-11-15,2025-11-21,C0145,P006,Electronics,West,Grace Liu,2,184.99,0.0,369.98,Credit Card,Delivered
+SO-10839,2025-11-16,2025-11-17,C0144,P003,Electronics,South,Carmen Diaz,3,869.99,0.05,2479.47,Credit Card,Delivered
+SO-10840,2025-11-16,2025-11-20,C0079,P033,Office Supplies,North,Alice Morgan,4,8.89,0.0,35.56,Credit Card,Delivered
+SO-10841,2025-11-18,2025-11-25,C0130,P007,Electronics,South,Carmen Diaz,2,699.99,0.05,1329.98,PayPal,Shipped
+SO-10842,2025-11-18,2025-11-19,C0148,P016,Accessories,West,Henry Walsh,8,224.99,0.0,1799.92,Credit Card,Delivered
+SO-10843,2025-11-18,2025-11-23,C0176,P002,Electronics,East,Emma Brooks,4,1154.99,0.0,4619.96,PayPal,Delivered
+SO-10844,2025-11-18,2025-11-19,C0012,P014,Accessories,North,Brian Foster,10,89.99,0.1,809.91,Bank Transfer,Delivered
+SO-10845,2025-11-18,2025-11-19,C0048,P038,Office Supplies,North,Alice Morgan,18,144.99,0.1,2348.84,Bank Transfer,Delivered
+SO-10846,2025-11-18,2025-11-19,C0157,P038,Office Supplies,North,Alice Morgan,3,144.99,0.0,434.97,PayPal,Delivered
+SO-10847,2025-11-18,2025-11-22,C0164,P011,Accessories,North,Brian Foster,5,24.99,0.0,124.95,Credit Card,Delivered
+SO-10848,2025-11-19,2025-11-22,C0011,P004,Electronics,East,Emma Brooks,3,209.99,0.0,629.97,PayPal,Delivered
+SO-10849,2025-11-19,2025-11-23,C0117,P010,Electronics,South,David Okafor,1,129.99,0.1,116.99,Credit Card,Delivered
+SO-10850,2025-11-20,2025-11-24,C0184,P037,Office Supplies,North,Brian Foster,4,99.99,0.0,399.96,Credit Card,Delivered
+SO-10851,2025-11-21,2025-11-25,C0021,P014,Accessories,East,Emma Brooks,12,89.99,0.15,917.9,Bank Transfer,Delivered
+SO-10852,2025-11-21,2025-11-26,C0087,P018,Accessories,North,Alice Morgan,6,29.99,0.0,179.94,Bank Transfer,Returned
+SO-10853,2025-11-21,2025-11-23,C0090,P006,Electronics,North,Alice Morgan,3,184.99,0.0,554.97,Bank Transfer,Delivered
+SO-10854,2025-11-21,2025-11-25,C0101,P012,Accessories,West,Henry Walsh,5,99.99,0.1,449.96,Credit Card,Delivered
+SO-10855,2025-11-21,2025-11-27,C0045,P033,Office Supplies,South,Carmen Diaz,24,8.89,0.0,213.36,Cash,Delivered
+SO-10856,2025-11-21,2025-11-26,C0046,P032,Office Supplies,West,Henry Walsh,22,37.19,0.0,818.18,Credit Card,Delivered
+SO-10857,2025-11-22,2025-11-24,C0164,P038,Office Supplies,North,Alice Morgan,5,144.99,0.05,688.7,Credit Card,Delivered
+SO-10858,2025-11-22,2025-11-29,C0128,P013,Accessories,East,Emma Brooks,11,64.99,0.1,643.4,Credit Card,Delivered
+SO-10859,2025-11-23,2025-11-27,C0085,P014,Accessories,North,Alice Morgan,2,89.99,0.05,170.98,Credit Card,Delivered
+SO-10860,2025-11-23,2025-11-29,C0138,P034,Office Supplies,West,Henry Walsh,23,11.09,0.05,242.32,Credit Card,Delivered
+SO-10861,2025-11-23,2025-11-28,C0191,P002,Electronics,West,Henry Walsh,1,1154.99,0.05,1097.24,Credit Card,Delivered
+SO-10862,2025-11-23,2025-11-25,C0092,P001,Electronics,South,Carmen Diaz,1,1179.99,0.0,1179.99,Bank Transfer,Delivered
+SO-10863,2025-11-23,2025-11-24,C0026,P006,Electronics,East,Emma Brooks,2,184.99,0.0,369.98,Credit Card,Returned
+SO-10864,2025-11-23,2025-11-30,C0058,P019,Accessories,East,Emma Brooks,8,64.99,0.0,519.92,Credit Card,Delivered
+SO-10865,2025-11-23,2025-11-24,C0086,P030,Office Supplies,East,Farhan Ali,13,29.59,0.0,384.67,Credit Card,Delivered
+SO-10866,2025-11-24,2025-11-26,C0132,P027,Furniture,East,Emma Brooks,3,124.99,0.0,374.97,Bank Transfer,Cancelled
+SO-10867,2025-11-24,2025-11-28,C0073,P001,Electronics,East,Farhan Ali,4,1179.99,0.0,4719.96,Credit Card,Shipped
+SO-10868,2025-11-24,2025-11-30,C0071,P010,Electronics,North,Brian Foster,3,129.99,0.0,389.97,PayPal,Delivered
+SO-10869,2025-11-24,2025-11-29,C0087,P001,Electronics,North,Brian Foster,3,1179.99,0.15,3008.97,Credit Card,Delivered
+SO-10870,2025-11-25,2025-11-28,C0180,P012,Accessories,North,Brian Foster,11,99.99,0.0,1099.89,PayPal,Delivered
+SO-10871,2025-11-25,2025-11-27,C0045,P034,Office Supplies,South,David Okafor,23,11.09,0.0,255.07,Credit Card,Delivered
+SO-10872,2025-11-25,2025-11-30,C0024,P001,Electronics,North,Alice Morgan,2,1179.99,0.1,2123.98,Credit Card,Delivered
+SO-10873,2025-11-25,2025-11-30,C0100,P013,Accessories,West,Grace Liu,6,64.99,0.0,389.94,Credit Card,Delivered
+SO-10874,2025-11-26,2025-11-27,C0145,P001,Electronics,West,Henry Walsh,3,1179.99,0.0,3539.97,Credit Card,Delivered
+SO-10875,2025-11-26,2025-11-29,C0103,P023,Furniture,West,Henry Walsh,2,234.99,0.0,469.98,Credit Card,Delivered
+SO-10876,2025-11-27,2025-12-04,C0011,P009,Electronics,East,Farhan Ali,3,284.99,0.0,854.97,Credit Card,Returned
+SO-10877,2025-11-27,2025-12-02,C0144,P001,Electronics,South,Carmen Diaz,4,1179.99,0.0,4719.96,Credit Card,Delivered
+SO-10878,2025-11-27,2025-12-01,C0194,P005,Electronics,South,David Okafor,1,354.99,0.1,319.49,Credit Card,Shipped
+SO-10879,2025-11-27,2025-11-30,C0043,P019,Accessories,South,Carmen Diaz,1,64.99,0.0,64.99,Cash,Cancelled
+SO-10880,2025-11-28,2025-11-29,C0015,P024,Furniture,South,David Okafor,4,409.99,0.05,1557.96,Credit Card,Delivered
+SO-10881,2025-11-28,2025-11-29,C0048,P008,Electronics,North,Alice Morgan,2,459.99,0.0,919.98,PayPal,Delivered
+SO-10882,2025-11-28,2025-12-03,C0170,P033,Office Supplies,North,Brian Foster,9,8.89,0.05,76.01,Credit Card,Delivered
+SO-10883,2025-11-28,2025-12-03,C0014,P025,Furniture,South,David Okafor,3,299.99,0.0,899.97,PayPal,Delivered
+SO-10884,2025-11-28,2025-11-29,C0076,P039,Office Supplies,North,Brian Foster,8,49.99,0.0,399.92,Credit Card,Delivered
+SO-10885,2025-11-29,2025-11-30,C0002,P029,Furniture,East,Emma Brooks,1,144.99,0.0,144.99,Credit Card,Delivered
+SO-10886,2025-11-29,2025-11-30,C0129,P021,Furniture,North,Alice Morgan,2,449.99,0.05,854.98,Credit Card,Delivered
+SO-10887,2025-11-29,2025-12-06,C0125,P002,Electronics,North,Alice Morgan,1,1154.99,0.05,1097.24,Credit Card,Delivered
+SO-10888,2025-11-29,2025-12-06,C0162,P010,Electronics,West,Henry Walsh,1,129.99,0.1,116.99,Bank Transfer,Delivered
+SO-10889,2025-11-30,2025-12-06,C0033,P034,Office Supplies,South,David Okafor,15,11.09,0.0,166.35,Bank Transfer,Delivered
+SO-10890,2025-12-01,2025-12-07,C0021,P006,Electronics,East,Farhan Ali,1,184.99,0.0,184.99,Bank Transfer,Delivered
+SO-10891,2025-12-01,2025-12-02,C0050,P018,Accessories,East,Farhan Ali,1,29.99,0.0,29.99,Credit Card,Delivered
+SO-10892,2025-12-01,2025-12-07,C0011,P009,Electronics,East,Farhan Ali,1,284.99,0.1,256.49,Credit Card,Delivered
+SO-10893,2025-12-01,2025-12-05,C0094,P001,Electronics,North,Brian Foster,3,1179.99,0.15,3008.97,Bank Transfer,Delivered
+SO-10894,2025-12-02,2025-12-04,C0115,P012,Accessories,East,Farhan Ali,7,99.99,0.05,664.93,Credit Card,Delivered
+SO-10895,2025-12-02,2025-12-07,C0113,P039,Office Supplies,North,Alice Morgan,12,49.99,0.1,539.89,Credit Card,Delivered
+SO-10896,2025-12-02,2025-12-08,C0094,P026,Furniture,North,Alice Morgan,3,324.99,0.05,926.22,PayPal,Delivered
+SO-10897,2025-12-03,2025-12-06,C0130,P004,Electronics,South,David Okafor,4,209.99,0.0,839.96,Bank Transfer,Delivered
+SO-10898,2025-12-03,2025-12-07,C0196,P015,Accessories,North,Alice Morgan,5,179.99,0.0,899.95,Credit Card,Delivered
+SO-10899,2025-12-03,2025-12-08,C0055,P015,Accessories,West,Grace Liu,11,179.99,0.15,1682.91,Credit Card,Shipped
+SO-10900,2025-12-03,2025-12-07,C0169,P001,Electronics,West,Grace Liu,1,1179.99,0.0,1179.99,Bank Transfer,Delivered
+SO-10901,2025-12-04,2025-12-05,C0134,P031,Office Supplies,East,Emma Brooks,9,42.29,0.0,380.61,Credit Card,Delivered
+SO-10902,2025-12-04,2025-12-09,C0164,P018,Accessories,North,Brian Foster,7,29.99,0.0,209.93,Credit Card,Delivered
+SO-10903,2025-12-04,2025-12-11,C0116,P024,Furniture,South,David Okafor,1,409.99,0.1,368.99,PayPal,Returned
+SO-10904,2025-12-04,2025-12-07,C0116,P004,Electronics,South,David Okafor,4,209.99,0.0,839.96,Bank Transfer,Delivered
+SO-10905,2025-12-05,2025-12-09,C0153,P005,Electronics,East,Farhan Ali,1,354.99,0.15,301.74,Credit Card,Delivered
+SO-10906,2025-12-05,2025-12-07,C0142,P017,Accessories,West,Henry Walsh,2,169.99,0.05,322.98,Credit Card,Delivered
+SO-10907,2025-12-05,2025-12-08,C0071,P014,Accessories,North,Brian Foster,11,89.99,0.0,989.89,Bank Transfer,Delivered
+SO-10908,2025-12-06,2025-12-10,C0187,P007,Electronics,South,David Okafor,3,699.99,0.1,1889.97,Bank Transfer,Delivered
+SO-10909,2025-12-06,2025-12-09,C0129,P008,Electronics,North,Brian Foster,4,459.99,0.1,1655.96,PayPal,Delivered
+SO-10910,2025-12-06,2025-12-07,C0016,P024,Furniture,South,Carmen Diaz,2,409.99,0.1,737.98,PayPal,Delivered
+SO-10911,2025-12-06,2025-12-08,C0162,P024,Furniture,West,Grace Liu,3,409.99,0.0,1229.97,Credit Card,Delivered
+SO-10912,2025-12-07,2025-12-12,C0067,P019,Accessories,South,David Okafor,9,64.99,0.0,584.91,Credit Card,Delivered
+SO-10913,2025-12-07,2025-12-13,C0153,P019,Accessories,East,Emma Brooks,10,64.99,0.1,584.91,Credit Card,Delivered
+SO-10914,2025-12-07,2025-12-09,C0012,P032,Office Supplies,North,Brian Foster,6,37.19,0.05,211.98,Credit Card,Returned
+SO-10915,2025-12-08,2025-12-15,C0173,P037,Office Supplies,West,Henry Walsh,6,99.99,0.05,569.94,Bank Transfer,Delivered
+SO-10916,2025-12-08,2025-12-15,C0073,P030,Office Supplies,East,Farhan Ali,14,29.59,0.05,393.55,Bank Transfer,Delivered
+SO-10917,2025-12-08,2025-12-12,C0187,P031,Office Supplies,South,David Okafor,23,42.29,0.0,972.67,PayPal,Delivered
+SO-10918,2025-12-08,2025-12-15,C0199,P012,Accessories,East,Farhan Ali,11,99.99,0.0,1099.89,PayPal,Shipped
+SO-10919,2025-12-09,2025-12-14,C0175,P011,Accessories,South,David Okafor,10,24.99,0.0,249.9,Credit Card,Delivered
+SO-10920,2025-12-09,2025-12-15,C0040,P020,Accessories,North,Brian Foster,1,69.99,0.1,62.99,PayPal,Delivered
+SO-10921,2025-12-09,2025-12-11,C0035,P002,Electronics,West,Henry Walsh,4,1154.99,0.1,4157.96,Bank Transfer,Delivered
+SO-10922,2025-12-09,2025-12-12,C0067,P012,Accessories,South,David Okafor,2,99.99,0.05,189.98,Cash,Delivered
+SO-10923,2025-12-09,2025-12-15,C0094,P028,Furniture,North,Brian Foster,1,129.99,0.0,129.99,Bank Transfer,Delivered
+SO-10924,2025-12-10,2025-12-17,C0163,P029,Furniture,West,Grace Liu,1,144.99,0.15,123.24,PayPal,Delivered
+SO-10925,2025-12-10,2025-12-17,C0143,P005,Electronics,South,David Okafor,3,354.99,0.0,1064.97,PayPal,Delivered
+SO-10926,2025-12-10,2025-12-14,C0173,P017,Accessories,West,Henry Walsh,6,169.99,0.0,1019.94,Credit Card,Delivered
+SO-10927,2025-12-10,2025-12-13,C0148,P032,Office Supplies,West,Grace Liu,22,37.19,0.0,818.18,PayPal,Delivered
+SO-10928,2025-12-10,2025-12-11,C0106,P018,Accessories,East,Emma Brooks,6,29.99,0.0,179.94,Bank Transfer,Returned
+SO-10929,2025-12-10,2025-12-13,C0101,P017,Accessories,West,Henry Walsh,11,169.99,0.0,1869.89,Credit Card,Delivered
+SO-10930,2025-12-11,2025-12-12,C0130,P001,Electronics,South,David Okafor,3,1179.99,0.0,3539.97,Credit Card,Delivered
+SO-10931,2025-12-11,2025-12-14,C0165,P019,Accessories,East,Emma Brooks,11,64.99,0.0,714.89,Credit Card,Delivered
+SO-10932,2025-12-11,2025-12-16,C0050,P030,Office Supplies,East,Emma Brooks,8,29.59,0.05,224.88,PayPal,Delivered
+SO-10933,2025-12-11,2025-12-15,C0091,P002,Electronics,East,Farhan Ali,1,1154.99,0.0,1154.99,Credit Card,Delivered
+SO-10934,2025-12-11,2025-12-12,C0121,P003,Electronics,North,Alice Morgan,2,869.99,0.05,1652.98,Bank Transfer,Delivered
+SO-10935,2025-12-12,2025-12-19,C0125,P023,Furniture,North,Alice Morgan,3,234.99,0.0,704.97,Bank Transfer,Shipped
+SO-10936,2025-12-13,2025-12-14,C0179,P012,Accessories,North,Alice Morgan,9,99.99,0.0,899.91,Bank Transfer,Delivered
+SO-10937,2025-12-13,2025-12-18,C0064,P025,Furniture,South,David Okafor,5,299.99,0.0,1499.95,Credit Card,Delivered
+SO-10938,2025-12-13,2025-12-16,C0067,P001,Electronics,South,David Okafor,1,1179.99,0.0,1179.99,Credit Card,Shipped
+SO-10939,2025-12-14,2025-12-21,C0059,P004,Electronics,East,Emma Brooks,3,209.99,0.15,535.47,Bank Transfer,Delivered
+SO-10940,2025-12-14,2025-12-15,C0035,P030,Office Supplies,West,Grace Liu,6,29.59,0.05,168.66,Credit Card,Delivered
+SO-10941,2025-12-14,2025-12-16,C0102,P039,Office Supplies,West,Henry Walsh,2,49.99,0.0,99.98,PayPal,Delivered
+SO-10942,2025-12-14,2025-12-19,C0077,P030,Office Supplies,West,Henry Walsh,8,29.59,0.0,236.72,Credit Card,Delivered
+SO-10943,2025-12-15,2025-12-20,C0040,P013,Accessories,North,Alice Morgan,10,64.99,0.0,649.9,Credit Card,Delivered
+SO-10944,2025-12-15,2025-12-18,C0037,P030,Office Supplies,West,Grace Liu,7,29.59,0.0,207.13,Credit Card,Delivered
+SO-10945,2025-12-15,2025-12-20,C0023,P014,Accessories,East,Farhan Ali,9,89.99,0.0,809.91,Credit Card,Delivered
+SO-10946,2025-12-16,2025-12-18,C0090,P005,Electronics,North,Alice Morgan,1,354.99,0.15,301.74,Bank Transfer,Delivered
+SO-10947,2025-12-16,2025-12-18,C0099,P004,Electronics,North,Alice Morgan,1,209.99,0.0,209.99,Credit Card,Delivered
+SO-10948,2025-12-16,2025-12-20,C0101,P027,Furniture,West,Henry Walsh,2,124.99,0.0,249.98,Credit Card,Delivered
+SO-10949,2025-12-17,2025-12-19,C0070,P035,Office Supplies,South,David Okafor,15,21.19,0.0,317.85,Credit Card,Delivered
+SO-10950,2025-12-18,2025-12-20,C0086,P019,Accessories,East,Farhan Ali,5,64.99,0.0,324.95,PayPal,Delivered
+SO-10951,2025-12-18,2025-12-21,C0183,P036,Office Supplies,South,Carmen Diaz,19,114.99,0.15,1857.09,Credit Card,Delivered
+SO-10952,2025-12-18,2025-12-25,C0159,P011,Accessories,North,Brian Foster,6,24.99,0.0,149.94,Credit Card,Delivered
+SO-10953,2025-12-19,2025-12-21,C0146,P009,Electronics,South,David Okafor,4,284.99,0.1,1025.96,Credit Card,Delivered
+SO-10954,2025-12-19,2025-12-23,C0025,P013,Accessories,East,Emma Brooks,9,64.99,0.05,555.66,Credit Card,Delivered
+SO-10955,2025-12-19,2025-12-20,C0075,P030,Office Supplies,South,Carmen Diaz,15,29.59,0.0,443.85,Bank Transfer,Delivered
+SO-10956,2025-12-19,2025-12-25,C0021,P003,Electronics,East,Emma Brooks,3,869.99,0.0,2609.97,PayPal,Delivered
+SO-10957,2025-12-19,2025-12-20,C0144,P003,Electronics,South,David Okafor,4,869.99,0.15,2957.97,PayPal,Delivered
+SO-10958,2025-12-20,2025-12-21,C0057,P031,Office Supplies,East,Farhan Ali,22,42.29,0.15,790.82,Credit Card,Delivered
+SO-10959,2025-12-20,2025-12-23,C0045,P032,Office Supplies,South,David Okafor,14,37.19,0.1,468.59,Cash,Returned
+SO-10960,2025-12-20,2025-12-23,C0099,P019,Accessories,North,Brian Foster,2,64.99,0.0,129.98,Credit Card,Delivered
+SO-10961,2025-12-21,2025-12-22,C0077,P029,Furniture,West,Henry Walsh,2,144.99,0.05,275.48,Credit Card,Delivered
+SO-10962,2025-12-21,2025-12-28,C0136,P031,Office Supplies,West,Henry Walsh,23,42.29,0.0,972.67,Credit Card,Returned
+SO-10963,2025-12-21,2025-12-22,C0180,P037,Office Supplies,North,Brian Foster,9,99.99,0.15,764.92,Credit Card,Delivered
+SO-10964,2025-12-21,2025-12-24,C0122,P003,Electronics,East,Farhan Ali,4,869.99,0.0,3479.96,PayPal,Delivered
+SO-10965,2025-12-21,2025-12-25,C0028,P019,Accessories,East,Emma Brooks,1,64.99,0.05,61.74,Cash,Shipped
+SO-10966,2025-12-21,2025-12-27,C0075,P036,Office Supplies,South,David Okafor,24,114.99,0.05,2621.77,PayPal,Shipped
+SO-10967,2025-12-21,2025-12-24,C0071,P030,Office Supplies,North,Alice Morgan,8,29.59,0.0,236.72,Credit Card,Delivered
+SO-10968,2025-12-21,2025-12-23,C0161,P002,Electronics,West,Grace Liu,3,1154.99,0.1,3118.47,Credit Card,Delivered
+SO-10969,2025-12-22,2025-12-26,C0164,P034,Office Supplies,North,Brian Foster,17,11.09,0.0,188.53,Bank Transfer,Delivered
+SO-10970,2025-12-22,2025-12-26,C0114,P002,Electronics,North,Alice Morgan,1,1154.99,0.0,1154.99,Cash,Delivered
+SO-10971,2025-12-22,2025-12-26,C0143,P012,Accessories,South,Carmen Diaz,2,99.99,0.05,189.98,Credit Card,Delivered
+SO-10972,2025-12-22,2025-12-27,C0145,P027,Furniture,West,Grace Liu,1,124.99,0.1,112.49,Bank Transfer,Delivered
+SO-10973,2025-12-23,2025-12-27,C0131,P026,Furniture,North,Alice Morgan,5,324.99,0.05,1543.7,Bank Transfer,Delivered
+SO-10974,2025-12-24,2025-12-31,C0095,P029,Furniture,East,Farhan Ali,4,144.99,0.0,579.96,Bank Transfer,Delivered
+SO-10975,2025-12-24,2025-12-30,C0142,P005,Electronics,West,Grace Liu,1,354.99,0.05,337.24,Credit Card,Delivered
+SO-10976,2025-12-24,2025-12-30,C0184,P001,Electronics,North,Brian Foster,2,1179.99,0.0,2359.98,Credit Card,Returned
+SO-10977,2025-12-24,2025-12-31,C0015,P036,Office Supplies,South,Carmen Diaz,6,114.99,0.0,689.94,Bank Transfer,Delivered
+SO-10978,2025-12-24,2025-12-29,C0008,P038,Office Supplies,North,Brian Foster,18,144.99,0.0,2609.82,Cash,Shipped
+SO-10979,2025-12-25,2026-01-01,C0149,P008,Electronics,East,Farhan Ali,2,459.99,0.0,919.98,Credit Card,Delivered
+SO-10980,2025-12-25,2025-12-31,C0166,P039,Office Supplies,East,Farhan Ali,21,49.99,0.15,892.32,Credit Card,Shipped
+SO-10981,2025-12-26,2025-12-28,C0198,P009,Electronics,West,Henry Walsh,2,284.99,0.1,512.98,PayPal,Delivered
+SO-10982,2025-12-26,2026-01-02,C0109,P007,Electronics,West,Henry Walsh,2,699.99,0.05,1329.98,Credit Card,Returned
+SO-10983,2025-12-26,2026-01-01,C0050,P016,Accessories,East,Emma Brooks,5,224.99,0.15,956.21,Credit Card,Delivered
+SO-10984,2025-12-27,2025-12-30,C0044,P015,Accessories,North,Alice Morgan,3,179.99,0.15,458.97,Bank Transfer,Delivered
+SO-10985,2025-12-27,2026-01-02,C0102,P039,Office Supplies,West,Grace Liu,2,49.99,0.0,99.98,Bank Transfer,Delivered
+SO-10986,2025-12-27,2026-01-02,C0066,P032,Office Supplies,East,Emma Brooks,19,37.19,0.0,706.61,Credit Card,Returned
+SO-10987,2025-12-27,2025-12-30,C0152,P012,Accessories,South,Carmen Diaz,6,99.99,0.05,569.94,Credit Card,Delivered
+SO-10988,2025-12-28,2026-01-04,C0069,P014,Accessories,East,Farhan Ali,5,89.99,0.0,449.95,Credit Card,Delivered
+SO-10989,2025-12-29,2025-12-30,C0038,P003,Electronics,South,David Okafor,1,869.99,0.1,782.99,Bank Transfer,Delivered
+SO-10990,2025-12-29,2025-12-30,C0010,P009,Electronics,West,Henry Walsh,3,284.99,0.15,726.72,Bank Transfer,Delivered
+SO-10991,2025-12-29,2025-12-31,C0150,P008,Electronics,North,Brian Foster,1,459.99,0.0,459.99,Credit Card,Shipped
+SO-10992,2025-12-29,2025-12-30,C0019,P031,Office Supplies,North,Alice Morgan,2,42.29,0.0,84.58,Credit Card,Delivered
+SO-10993,2025-12-30,2026-01-01,C0002,P003,Electronics,East,Emma Brooks,1,869.99,0.05,826.49,Cash,Delivered
+SO-10994,2025-12-30,2026-01-06,C0018,P023,Furniture,East,Emma Brooks,2,234.99,0.15,399.48,Credit Card,Delivered
+SO-10995,2025-12-30,2026-01-01,C0183,P010,Electronics,South,Carmen Diaz,3,129.99,0.0,389.97,Bank Transfer,Delivered
+SO-10996,2025-12-30,2026-01-03,C0161,P022,Furniture,West,Grace Liu,1,329.99,0.0,329.99,Bank Transfer,Delivered
+SO-10997,2025-12-31,2026-01-07,C0171,P033,Office Supplies,West,Henry Walsh,24,8.89,0.0,213.36,Bank Transfer,Delivered
+SO-10998,2025-12-31,2026-01-02,C0118,P031,Office Supplies,North,Alice Morgan,6,42.29,0.0,253.74,Credit Card,Delivered
+SO-10999,2025-12-31,2026-01-02,C0085,P010,Electronics,North,Brian Foster,3,129.99,0.0,389.97,Credit Card,Delivered
+SO-11000,2025-12-31,2026-01-03,C0041,P002,Electronics,East,Emma Brooks,3,1154.99,0.05,3291.72,Credit Card,Delivered
