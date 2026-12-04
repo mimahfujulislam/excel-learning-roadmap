@@ -1,4 +1,4 @@
-# 📊 Complete Microsoft Excel Learning Roadmap
+# Complete Microsoft Excel Learning Roadmap
 
 **From absolute beginner to advanced professional — a self-study course with lessons, realistic datasets, 246 practice exercises with verified solutions, and 10 end-to-end projects.**
 
